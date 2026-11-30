@@ -482,6 +482,10 @@
    "published_at": "2026-09-18",
    "slug": "XingChen-AGI__Xing4.0-29B-A4B"
   },
+  "XingChen-AGI/Xing4.1-Preview-NVFP4": {
+   "published_at": "2026-11-30",
+   "slug": "XingChen-AGI__Xing4.1-Preview-NVFP4"
+  },
   "YuyaoTechnology/MatterSeek-New-Materials-Reverse-Design": {
    "published_at": "2026-11-22",
    "slug": "YuyaoTechnology__MatterSeek-New-Materials-Reverse-Design"
@@ -738,6 +742,10 @@
    "published_at": "2026-09-05",
    "slug": "ibm-granite__granite-4.2-8b"
   },
+  "ibm-granite/granite-docling-v2-2b": {
+   "published_at": "2026-11-30",
+   "slug": "ibm-granite__granite-docling-v2-2b"
+  },
   "ibm-granite/granite-speech-5.0-2b": {
    "published_at": "2026-10-21",
    "slug": "ibm-granite__granite-speech-5.0-2b"
@@ -877,6 +885,10 @@
   "mistralai/Mistral-Large-4-1T-A52B-NVFP4": {
    "published_at": "2026-10-29",
    "slug": "mistralai__Mistral-Large-4-1T-A52B-NVFP4"
+  },
+  "mistralai/Mistral-Multimodal-Embed-1B": {
+   "published_at": "2026-11-30",
+   "slug": "mistralai__Mistral-Multimodal-Embed-1B"
   },
   "mistralai/Timestral-123M": {
    "published_at": "2026-10-16",
