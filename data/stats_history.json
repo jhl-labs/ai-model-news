@@ -1,9 +1,5 @@
 {
  "Abiray/MiniMax-H3-Image-GGUF": {
-  "2026-11-17": {
-   "downloads": 190006,
-   "likes": 296
-  },
   "2026-11-18": {
    "downloads": 225215,
    "likes": 319
@@ -59,6 +55,10 @@
   "2026-12-01": {
    "downloads": 5660961,
    "likes": 396
+  },
+  "2026-12-02": {
+   "downloads": 6225731,
+   "likes": 385
   }
  },
  "Alissonerdx/Minimax-H3-ComfyUI": {
@@ -67,10 +67,26 @@
    "likes": 661
   }
  },
+ "Alissonerdx/TE-PK-Minimax-H3": {
+  "2026-12-02": {
+   "downloads": 20040,
+   "likes": 129
+  }
+ },
  "Amazon-FMR/Ergo": {
   "2026-12-01": {
    "downloads": 41,
    "likes": 422
+  },
+  "2026-12-02": {
+   "downloads": 3035,
+   "likes": 1531
+  }
+ },
+ "Ashmotv/H3-Style-Transfer-LoRA": {
+  "2026-12-02": {
+   "downloads": 10248,
+   "likes": 152
   }
  },
  "AtomicChat/Inkling-2-Mini-Uncensored-GGUF": {
@@ -117,6 +133,10 @@
   "2026-12-01": {
    "downloads": 1758702,
    "likes": 1244
+  },
+  "2026-12-02": {
+   "downloads": 1903528,
+   "likes": 1063
   }
  },
  "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF": {
@@ -142,10 +162,6 @@
   }
  },
  "BAAI/bge-base-en-v1.5": {
-  "2026-11-17": {
-   "downloads": 8594258,
-   "likes": 543
-  },
   "2026-11-18": {
    "downloads": 8597447,
    "likes": 544
@@ -201,13 +217,13 @@
   "2026-12-01": {
    "downloads": 8589656,
    "likes": 550
+  },
+  "2026-12-02": {
+   "downloads": 8614991,
+   "likes": 461
   }
  },
  "BAAI/bge-large-en-v1.5": {
-  "2026-11-17": {
-   "downloads": 7197373,
-   "likes": 787
-  },
   "2026-11-18": {
    "downloads": 7052271,
    "likes": 787
@@ -263,13 +279,13 @@
   "2026-12-01": {
    "downloads": 15466321,
    "likes": 789
+  },
+  "2026-12-02": {
+   "downloads": 15390873,
+   "likes": 698
   }
  },
  "BAAI/bge-m3": {
-  "2026-11-17": {
-   "downloads": 31076638,
-   "likes": 4015
-  },
   "2026-11-18": {
    "downloads": 31739114,
    "likes": 4020
@@ -325,13 +341,13 @@
   "2026-12-01": {
    "downloads": 37580814,
    "likes": 4053
+  },
+  "2026-12-02": {
+   "downloads": 37765038,
+   "likes": 3652
   }
  },
  "BAAI/bge-reranker-v2-m3": {
-  "2026-11-17": {
-   "downloads": 14767683,
-   "likes": 1308
-  },
   "2026-11-18": {
    "downloads": 14832806,
    "likes": 1311
@@ -387,13 +403,13 @@
   "2026-12-01": {
    "downloads": 14300099,
    "likes": 1331
+  },
+  "2026-12-02": {
+   "downloads": 14217134,
+   "likes": 1230
   }
  },
  "BAAI/bge-small-en-v1.5": {
-  "2026-11-17": {
-   "downloads": 44264187,
-   "likes": 677
-  },
   "2026-11-18": {
    "downloads": 43957042,
    "likes": 678
@@ -449,13 +465,13 @@
   "2026-12-01": {
    "downloads": 42048217,
    "likes": 692
+  },
+  "2026-12-02": {
+   "downloads": 41868153,
+   "likes": 571
   }
  },
  "Bingsu/adetailer": {
-  "2026-11-17": {
-   "downloads": 8219694,
-   "likes": 828
-  },
   "2026-11-18": {
    "downloads": 8158309,
    "likes": 828
@@ -511,13 +527,13 @@
   "2026-12-01": {
    "downloads": 7730048,
    "likes": 836
+  },
+  "2026-12-02": {
+   "downloads": 7655693,
+   "likes": 751
   }
  },
  "Cactus-Compute/mirage": {
-  "2026-11-17": {
-   "downloads": 35418,
-   "likes": 409
-  },
   "2026-11-18": {
    "downloads": 39750,
    "likes": 444
@@ -582,10 +598,6 @@
   }
  },
  "CohereLabs/North-Micro-Vision-Instruct": {
-  "2026-11-17": {
-   "downloads": 15529,
-   "likes": 154
-  },
   "2026-11-18": {
    "downloads": 15665,
    "likes": 154
@@ -641,13 +653,13 @@
   "2026-12-01": {
    "downloads": 17261,
    "likes": 155
+  },
+  "2026-12-02": {
+   "downloads": 17360,
+   "likes": 155
   }
  },
  "CohereLabs/North-Mini-Code-1.0": {
-  "2026-11-17": {
-   "downloads": 8355,
-   "likes": 588
-  },
   "2026-11-18": {
    "downloads": 8417,
    "likes": 588
@@ -703,13 +715,13 @@
   "2026-12-01": {
    "downloads": 7658,
    "likes": 592
+  },
+  "2026-12-02": {
+   "downloads": 7651,
+   "likes": 591
   }
  },
  "CohereLabs/North-Mini-Code-1.0-eagle": {
-  "2026-11-17": {
-   "downloads": 974,
-   "likes": 9
-  },
   "2026-11-18": {
    "downloads": 986,
    "likes": 9
@@ -765,13 +777,13 @@
   "2026-12-01": {
    "downloads": 1308,
    "likes": 9
+  },
+  "2026-12-02": {
+   "downloads": 1361,
+   "likes": 9
   }
  },
  "CohereLabs/North-Mini-Code-1.0-fp8": {
-  "2026-11-17": {
-   "downloads": 625,
-   "likes": 31
-  },
   "2026-11-18": {
    "downloads": 619,
    "likes": 31
@@ -827,13 +839,13 @@
   "2026-12-01": {
    "downloads": 824,
    "likes": 32
+  },
+  "2026-12-02": {
+   "downloads": 814,
+   "likes": 32
   }
  },
  "CohereLabs/North-Mini-Code-1.0-w4a16": {
-  "2026-11-17": {
-   "downloads": 670,
-   "likes": 61
-  },
   "2026-11-18": {
    "downloads": 666,
    "likes": 61
@@ -889,13 +901,13 @@
   "2026-12-01": {
    "downloads": 780,
    "likes": 61
+  },
+  "2026-12-02": {
+   "downloads": 770,
+   "likes": 61
   }
  },
  "CohereLabs/North-Small-Translate-1.0": {
-  "2026-11-17": {
-   "downloads": 27,
-   "likes": 67
-  },
   "2026-11-18": {
    "downloads": 31,
    "likes": 67
@@ -951,13 +963,13 @@
   "2026-12-01": {
    "downloads": 29,
    "likes": 68
+  },
+  "2026-12-02": {
+   "downloads": 48,
+   "likes": 68
   }
  },
  "CohereLabs/North-Small-Translate-1.0-fp8": {
-  "2026-11-17": {
-   "downloads": 91,
-   "likes": 8
-  },
   "2026-11-18": {
    "downloads": 89,
    "likes": 8
@@ -1013,13 +1025,13 @@
   "2026-12-01": {
    "downloads": 39,
    "likes": 9
+  },
+  "2026-12-02": {
+   "downloads": 41,
+   "likes": 9
   }
  },
  "CohereLabs/North-Small-Translate-1.0-w4a16": {
-  "2026-11-17": {
-   "downloads": 44,
-   "likes": 10
-  },
   "2026-11-18": {
    "downloads": 33,
    "likes": 10
@@ -1075,13 +1087,13 @@
   "2026-12-01": {
    "downloads": 24,
    "likes": 10
+  },
+  "2026-12-02": {
+   "downloads": 24,
+   "likes": 10
   }
  },
  "CohereLabs/cohere-transcribe-03-2026": {
-  "2026-11-17": {
-   "downloads": 93848,
-   "likes": 1245
-  },
   "2026-11-18": {
    "downloads": 91431,
    "likes": 1246
@@ -1137,13 +1149,13 @@
   "2026-12-01": {
    "downloads": 79122,
    "likes": 1261
+  },
+  "2026-12-02": {
+   "downloads": 79701,
+   "likes": 1260
   }
  },
  "CohereLabs/cohere-transcribe-arabic-07-2026": {
-  "2026-11-17": {
-   "downloads": 142714,
-   "likes": 250
-  },
   "2026-11-18": {
    "downloads": 140532,
    "likes": 250
@@ -1199,13 +1211,13 @@
   "2026-12-01": {
    "downloads": 99657,
    "likes": 276
+  },
+  "2026-12-02": {
+   "downloads": 110029,
+   "likes": 274
   }
  },
  "CohereLabs/command-a-plus-05-2026-bf16": {
-  "2026-11-17": {
-   "downloads": 14011,
-   "likes": 148
-  },
   "2026-11-18": {
    "downloads": 14182,
    "likes": 148
@@ -1261,13 +1273,13 @@
   "2026-12-01": {
    "downloads": 15377,
    "likes": 149
+  },
+  "2026-12-02": {
+   "downloads": 15472,
+   "likes": 142
   }
  },
  "CohereLabs/command-a-plus-05-2026-w4a4": {
-  "2026-11-17": {
-   "downloads": 9273,
-   "likes": 249
-  },
   "2026-11-18": {
    "downloads": 9135,
    "likes": 249
@@ -1323,13 +1335,13 @@
   "2026-12-01": {
    "downloads": 7027,
    "likes": 258
+  },
+  "2026-12-02": {
+   "downloads": 7022,
+   "likes": 252
   }
  },
  "CohereLabs/tiny-aya-base": {
-  "2026-11-17": {
-   "downloads": 3287,
-   "likes": 72
-  },
   "2026-11-18": {
    "downloads": 3289,
    "likes": 72
@@ -1385,13 +1397,13 @@
   "2026-12-01": {
    "downloads": 4918,
    "likes": 75
+  },
+  "2026-12-02": {
+   "downloads": 4887,
+   "likes": 74
   }
  },
  "CohereLabs/tiny-aya-base-32K": {
-  "2026-11-17": {
-   "downloads": 7,
-   "likes": 5
-  },
   "2026-11-18": {
    "downloads": 5,
    "likes": 5
@@ -1447,13 +1459,13 @@
   "2026-12-01": {
    "downloads": 9,
    "likes": 5
+  },
+  "2026-12-02": {
+   "downloads": 10,
+   "likes": 5
   }
  },
  "CohereLabs/tiny-aya-earth": {
-  "2026-11-17": {
-   "downloads": 6059,
-   "likes": 34
-  },
   "2026-11-18": {
    "downloads": 6097,
    "likes": 34
@@ -1509,13 +1521,13 @@
   "2026-12-01": {
    "downloads": 908,
    "likes": 34
+  },
+  "2026-12-02": {
+   "downloads": 912,
+   "likes": 34
   }
  },
  "CohereLabs/tiny-aya-en-thinker": {
-  "2026-11-17": {
-   "downloads": 287,
-   "likes": 12
-  },
   "2026-11-18": {
    "downloads": 287,
    "likes": 12
@@ -1571,13 +1583,13 @@
   "2026-12-01": {
    "downloads": 243,
    "likes": 13
+  },
+  "2026-12-02": {
+   "downloads": 243,
+   "likes": 13
   }
  },
  "CohereLabs/tiny-aya-fire": {
-  "2026-11-17": {
-   "downloads": 1614,
-   "likes": 32
-  },
   "2026-11-18": {
    "downloads": 1641,
    "likes": 32
@@ -1633,13 +1645,13 @@
   "2026-12-01": {
    "downloads": 1763,
    "likes": 33
+  },
+  "2026-12-02": {
+   "downloads": 1698,
+   "likes": 33
   }
  },
  "CohereLabs/tiny-aya-global": {
-  "2026-11-17": {
-   "downloads": 31652,
-   "likes": 210
-  },
   "2026-11-18": {
    "downloads": 32388,
    "likes": 211
@@ -1695,13 +1707,13 @@
   "2026-12-01": {
    "downloads": 31582,
    "likes": 217
+  },
+  "2026-12-02": {
+   "downloads": 31239,
+   "likes": 213
   }
  },
  "CohereLabs/tiny-aya-l2-thinker": {
-  "2026-11-17": {
-   "downloads": 329,
-   "likes": 16
-  },
   "2026-11-18": {
    "downloads": 329,
    "likes": 16
@@ -1757,13 +1769,13 @@
   "2026-12-01": {
    "downloads": 137,
    "likes": 17
+  },
+  "2026-12-02": {
+   "downloads": 124,
+   "likes": 17
   }
  },
  "CohereLabs/tiny-aya-water": {
-  "2026-11-17": {
-   "downloads": 565,
-   "likes": 49
-  },
   "2026-11-18": {
    "downloads": 595,
    "likes": 49
@@ -1819,13 +1831,13 @@
   "2026-12-01": {
    "downloads": 727,
    "likes": 50
+  },
+  "2026-12-02": {
+   "downloads": 717,
+   "likes": 50
   }
  },
  "Comfy-Org/Krea-2": {
-  "2026-11-17": {
-   "downloads": 4518213,
-   "likes": 837
-  },
   "2026-11-18": {
    "downloads": 4510397,
    "likes": 846
@@ -1881,13 +1893,13 @@
   "2026-12-01": {
    "downloads": 4972218,
    "likes": 939
+  },
+  "2026-12-02": {
+   "downloads": 5021849,
+   "likes": 897
   }
  },
  "Comfy-Org/MOSS-Image": {
-  "2026-11-17": {
-   "downloads": 6460250,
-   "likes": 708
-  },
   "2026-11-18": {
    "downloads": 6356810,
    "likes": 729
@@ -1943,13 +1955,13 @@
   "2026-12-01": {
    "downloads": 4809915,
    "likes": 785
+  },
+  "2026-12-02": {
+   "downloads": 4739834,
+   "likes": 715
   }
  },
  "Comfy-Org/MiniMax-H3": {
-  "2026-11-17": {
-   "downloads": 33151088,
-   "likes": 2739
-  },
   "2026-11-18": {
    "downloads": 33040522,
    "likes": 2764
@@ -2005,13 +2017,13 @@
   "2026-12-01": {
    "downloads": 32713228,
    "likes": 2920
+  },
+  "2026-12-02": {
+   "downloads": 32232963,
+   "likes": 2701
   }
  },
  "Comfy-Org/MiniMax-H3-Image": {
-  "2026-11-17": {
-   "downloads": 2660341,
-   "likes": 517
-  },
   "2026-11-18": {
    "downloads": 2950724,
    "likes": 553
@@ -2067,13 +2079,13 @@
   "2026-12-01": {
    "downloads": 5520829,
    "likes": 854
+  },
+  "2026-12-02": {
+   "downloads": 5720892,
+   "likes": 534
   }
  },
  "Comfy-Org/Qwen-Image-2.1": {
-  "2026-11-17": {
-   "downloads": 9607028,
-   "likes": 1339
-  },
   "2026-11-18": {
    "downloads": 9550345,
    "likes": 1343
@@ -2129,13 +2141,13 @@
   "2026-12-01": {
    "downloads": 8775507,
    "likes": 1393
+  },
+  "2026-12-02": {
+   "downloads": 8815260,
+   "likes": 1336
   }
  },
  "Comfy-Org/Wan-2.1": {
-  "2026-11-17": {
-   "downloads": 4965998,
-   "likes": 1047
-  },
   "2026-11-18": {
    "downloads": 5020179,
    "likes": 1048
@@ -2191,13 +2203,13 @@
   "2026-12-01": {
    "downloads": 5574821,
    "likes": 1062
+  },
+  "2026-12-02": {
+   "downloads": 5627703,
+   "likes": 1047
   }
  },
  "Comfy-Org/Wan-2.2": {
-  "2026-11-17": {
-   "downloads": 9825742,
-   "likes": 1036
-  },
   "2026-11-18": {
    "downloads": 9837533,
    "likes": 1039
@@ -2253,13 +2265,13 @@
   "2026-12-01": {
    "downloads": 11074315,
    "likes": 1083
+  },
+  "2026-12-02": {
+   "downloads": 11147398,
+   "likes": 1047
   }
  },
  "Comfy-Org/Z-Image-Turbo": {
-  "2026-11-17": {
-   "downloads": 9716886,
-   "likes": 1042
-  },
   "2026-11-18": {
    "downloads": 9726303,
    "likes": 1045
@@ -2315,13 +2327,13 @@
   "2026-12-01": {
    "downloads": 11161281,
    "likes": 1079
+  },
+  "2026-12-02": {
+   "downloads": 11312413,
+   "likes": 1056
   }
  },
  "CompVis/stable-diffusion-v-1-4-original": {
-  "2026-11-17": {
-   "downloads": 4,
-   "likes": 2901
-  },
   "2026-11-18": {
    "downloads": 4,
    "likes": 2901
@@ -2377,13 +2389,13 @@
   "2026-12-01": {
    "downloads": 4,
    "likes": 2901
+  },
+  "2026-12-02": {
+   "downloads": 4,
+   "likes": 2858
   }
  },
  "CompVis/stable-diffusion-v1-4": {
-  "2026-11-17": {
-   "downloads": 437621,
-   "likes": 7149
-  },
   "2026-11-18": {
    "downloads": 451248,
    "likes": 7150
@@ -2439,13 +2451,13 @@
   "2026-12-01": {
    "downloads": 426101,
    "likes": 7152
+  },
+  "2026-12-02": {
+   "downloads": 427576,
+   "likes": 7063
   }
  },
  "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF": {
-  "2026-11-17": {
-   "downloads": 2187411,
-   "likes": 1871
-  },
   "2026-11-18": {
    "downloads": 2193878,
    "likes": 1915
@@ -2487,11 +2499,13 @@
    "likes": 2256
   }
  },
+ "DavidAU/Qwen3.6-27B-Fable-Fusion-711-Uncensored-Heretic-NM-DAU-NEO-MAX-MTP-GGUF": {
+  "2026-12-02": {
+   "downloads": 278299,
+   "likes": 2466
+  }
+ },
  "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF": {
-  "2026-11-17": {
-   "downloads": 1759757,
-   "likes": 3284
-  },
   "2026-11-18": {
    "downloads": 1773418,
    "likes": 3346
@@ -2547,13 +2561,13 @@
   "2026-12-01": {
    "downloads": 2002786,
    "likes": 4647
+  },
+  "2026-12-02": {
+   "downloads": 2031010,
+   "likes": 3466
   }
  },
  "Edge0/Edge0-145B-NVFP4": {
-  "2026-11-17": {
-   "downloads": 61591,
-   "likes": 494
-  },
   "2026-11-18": {
    "downloads": 73309,
    "likes": 525
@@ -2571,11 +2585,13 @@
    "likes": 671
   }
  },
+ "Ekam/Libra-TTS": {
+  "2026-12-02": {
+   "downloads": 2125,
+   "likes": 123
+  }
+ },
  "FacebookAI/roberta-base": {
-  "2026-11-17": {
-   "downloads": 5958715,
-   "likes": 706
-  },
   "2026-11-18": {
    "downloads": 5988812,
    "likes": 706
@@ -2631,13 +2647,13 @@
   "2026-12-01": {
    "downloads": 6950441,
    "likes": 711
+  },
+  "2026-12-02": {
+   "downloads": 6888519,
+   "likes": 612
   }
  },
  "FacebookAI/roberta-large": {
-  "2026-11-17": {
-   "downloads": 5141095,
-   "likes": 348
-  },
   "2026-11-18": {
    "downloads": 4965465,
    "likes": 347
@@ -2693,13 +2709,13 @@
   "2026-12-01": {
    "downloads": 4170920,
    "likes": 350
+  },
+  "2026-12-02": {
+   "downloads": 4063699,
+   "likes": 287
   }
  },
  "FacebookAI/xlm-roberta-base": {
-  "2026-11-17": {
-   "downloads": 8625580,
-   "likes": 973
-  },
   "2026-11-18": {
    "downloads": 8521370,
    "likes": 976
@@ -2755,6 +2771,10 @@
   "2026-12-01": {
    "downloads": 7584666,
    "likes": 988
+  },
+  "2026-12-02": {
+   "downloads": 7542559,
+   "likes": 892
   }
  },
  "FacebookAI/xlm-roberta-large": {
@@ -2769,6 +2789,10 @@
   "2026-12-01": {
    "downloads": 3895870,
    "likes": 558
+  },
+  "2026-12-02": {
+   "downloads": 3922158,
+   "likes": 535
   }
  },
  "FluidVoice-Labs/fluid-speech-pro": {
@@ -2777,23 +2801,17 @@
    "likes": 68
   }
  },
- "HauhauCS/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive": {
-  "2026-11-17": {
-   "downloads": 344171,
-   "likes": 862
-  }
- },
  "HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive": {
   "2026-11-21": {
    "downloads": 662722,
    "likes": 2565
+  },
+  "2026-12-02": {
+   "downloads": 633608,
+   "likes": 2603
   }
  },
  "HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive": {
-  "2026-11-17": {
-   "downloads": 1412545,
-   "likes": 4191
-  },
   "2026-11-18": {
    "downloads": 1439202,
    "likes": 4197
@@ -2849,13 +2867,13 @@
   "2026-12-01": {
    "downloads": 1413273,
    "likes": 4283
+  },
+  "2026-12-02": {
+   "downloads": 1396225,
+   "likes": 4175
   }
  },
  "HauhauCS/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF": {
-  "2026-11-17": {
-   "downloads": 1693838,
-   "likes": 2657
-  },
   "2026-11-18": {
    "downloads": 1659691,
    "likes": 2680
@@ -2902,10 +2920,6 @@
   }
  },
  "HuggingFaceTB/FineMath-Llama-3B": {
-  "2026-11-17": {
-   "downloads": 146,
-   "likes": 23
-  },
   "2026-11-18": {
    "downloads": 144,
    "likes": 23
@@ -2961,13 +2975,13 @@
   "2026-12-01": {
    "downloads": 180,
    "likes": 23
+  },
+  "2026-12-02": {
+   "downloads": 184,
+   "likes": 23
   }
  },
  "HuggingFaceTB/SmolLM-1.7B-Instruct": {
-  "2026-11-17": {
-   "downloads": 8423,
-   "likes": 124
-  },
   "2026-11-18": {
    "downloads": 8584,
    "likes": 124
@@ -3023,13 +3037,13 @@
   "2026-12-01": {
    "downloads": 11677,
    "likes": 125
+  },
+  "2026-12-02": {
+   "downloads": 12088,
+   "likes": 124
   }
  },
  "HuggingFaceTB/SmolLM-135M-Instruct": {
-  "2026-11-17": {
-   "downloads": 21791,
-   "likes": 147
-  },
   "2026-11-18": {
    "downloads": 22345,
    "likes": 147
@@ -3085,13 +3099,13 @@
   "2026-12-01": {
    "downloads": 29261,
    "likes": 147
+  },
+  "2026-12-02": {
+   "downloads": 28787,
+   "likes": 147
   }
  },
  "HuggingFaceTB/SmolLM-360M-Instruct": {
-  "2026-11-17": {
-   "downloads": 8044,
-   "likes": 89
-  },
   "2026-11-18": {
    "downloads": 7954,
    "likes": 89
@@ -3147,13 +3161,13 @@
   "2026-12-01": {
    "downloads": 8266,
    "likes": 90
+  },
+  "2026-12-02": {
+   "downloads": 8361,
+   "likes": 90
   }
  },
  "HuggingFaceTB/SmolLM2-135M-Instruct": {
-  "2026-11-17": {
-   "downloads": 783076,
-   "likes": 474
-  },
   "2026-11-18": {
    "downloads": 781467,
    "likes": 475
@@ -3209,13 +3223,13 @@
   "2026-12-01": {
    "downloads": 768493,
    "likes": 486
+  },
+  "2026-12-02": {
+   "downloads": 800828,
+   "likes": 472
   }
  },
  "HuggingFaceTB/SmolLM2-360M-Instruct": {
-  "2026-11-17": {
-   "downloads": 227031,
-   "likes": 248
-  },
   "2026-11-18": {
    "downloads": 225089,
    "likes": 248
@@ -3271,13 +3285,13 @@
   "2026-12-01": {
    "downloads": 229643,
    "likes": 251
+  },
+  "2026-12-02": {
+   "downloads": 228976,
+   "likes": 252
   }
  },
  "HuggingFaceTB/SmolLM3-3B": {
-  "2026-11-17": {
-   "downloads": 199580,
-   "likes": 1083
-  },
   "2026-11-18": {
    "downloads": 185277,
    "likes": 1083
@@ -3333,13 +3347,13 @@
   "2026-12-01": {
    "downloads": 137849,
    "likes": 1098
+  },
+  "2026-12-02": {
+   "downloads": 139021,
+   "likes": 1085
   }
  },
  "HuggingFaceTB/SmolLM3-3B-Base": {
-  "2026-11-17": {
-   "downloads": 94264,
-   "likes": 181
-  },
   "2026-11-18": {
    "downloads": 96527,
    "likes": 182
@@ -3395,13 +3409,13 @@
   "2026-12-01": {
    "downloads": 114781,
    "likes": 186
+  },
+  "2026-12-02": {
+   "downloads": 115136,
+   "likes": 183
   }
  },
  "HuggingFaceTB/SmolLM3-3B-GSM8K-SFT": {
-  "2026-11-17": {
-   "downloads": 1636,
-   "likes": 2
-  },
   "2026-11-18": {
    "downloads": 1701,
    "likes": 2
@@ -3457,13 +3471,13 @@
   "2026-12-01": {
    "downloads": 1847,
    "likes": 2
+  },
+  "2026-12-02": {
+   "downloads": 1846,
+   "likes": 2
   }
  },
  "HuggingFaceTB/SmolLM3-3B-ONNX": {
-  "2026-11-17": {
-   "downloads": 759,
-   "likes": 28
-  },
   "2026-11-18": {
    "downloads": 759,
    "likes": 28
@@ -3519,13 +3533,13 @@
   "2026-12-01": {
    "downloads": 596,
    "likes": 29
+  },
+  "2026-12-02": {
+   "downloads": 616,
+   "likes": 29
   }
  },
  "HuggingFaceTB/SmolLM3-3B-checkpoints": {
-  "2026-11-17": {
-   "downloads": 3017,
-   "likes": 26
-  },
   "2026-11-18": {
    "downloads": 2993,
    "likes": 26
@@ -3581,13 +3595,13 @@
   "2026-12-01": {
    "downloads": 3488,
    "likes": 28
+  },
+  "2026-12-02": {
+   "downloads": 4051,
+   "likes": 28
   }
  },
  "HuggingFaceTB/SmolVLM-256M-Instruct": {
-  "2026-11-17": {
-   "downloads": 213326,
-   "likes": 428
-  },
   "2026-11-18": {
    "downloads": 216963,
    "likes": 429
@@ -3643,13 +3657,13 @@
   "2026-12-01": {
    "downloads": 260684,
    "likes": 431
+  },
+  "2026-12-02": {
+   "downloads": 264940,
+   "likes": 428
   }
  },
  "HuggingFaceTB/SmolVLM-500M-Instruct": {
-  "2026-11-17": {
-   "downloads": 269422,
-   "likes": 200
-  },
   "2026-11-18": {
    "downloads": 270047,
    "likes": 200
@@ -3705,13 +3719,13 @@
   "2026-12-01": {
    "downloads": 193391,
    "likes": 202
+  },
+  "2026-12-02": {
+   "downloads": 194872,
+   "likes": 202
   }
  },
  "HuggingFaceTB/SmolVLM-Instruct": {
-  "2026-11-17": {
-   "downloads": 17193,
-   "likes": 602
-  },
   "2026-11-18": {
    "downloads": 16954,
    "likes": 602
@@ -3767,13 +3781,13 @@
   "2026-12-01": {
    "downloads": 17106,
    "likes": 603
+  },
+  "2026-12-02": {
+   "downloads": 16962,
+   "likes": 603
   }
  },
  "HuggingFaceTB/SmolVLM2-2.2B-Instruct": {
-  "2026-11-17": {
-   "downloads": 71784,
-   "likes": 341
-  },
   "2026-11-18": {
    "downloads": 73985,
    "likes": 341
@@ -3829,13 +3843,13 @@
   "2026-12-01": {
    "downloads": 196772,
    "likes": 344
+  },
+  "2026-12-02": {
+   "downloads": 196630,
+   "likes": 344
   }
  },
  "HuggingFaceTB/SmolVLM2-256M-Video-Instruct": {
-  "2026-11-17": {
-   "downloads": 43016,
-   "likes": 130
-  },
   "2026-11-18": {
    "downloads": 43594,
    "likes": 210
@@ -3891,13 +3905,13 @@
   "2026-12-01": {
    "downloads": 46473,
    "likes": 452
+  },
+  "2026-12-02": {
+   "downloads": 47479,
+   "likes": 282
   }
  },
  "HuggingFaceTB/SmolVLM2-500M-Video-Instruct": {
-  "2026-11-17": {
-   "downloads": 1718397,
-   "likes": 207
-  },
   "2026-11-18": {
    "downloads": 1714116,
    "likes": 209
@@ -3953,13 +3967,13 @@
   "2026-12-01": {
    "downloads": 1649800,
    "likes": 212
+  },
+  "2026-12-02": {
+   "downloads": 1622975,
+   "likes": 199
   }
  },
  "HuggingFaceTB/nanowhale-100m": {
-  "2026-11-17": {
-   "downloads": 808,
-   "likes": 71
-  },
   "2026-11-18": {
    "downloads": 774,
    "likes": 71
@@ -4015,13 +4029,13 @@
   "2026-12-01": {
    "downloads": 925,
    "likes": 72
+  },
+  "2026-12-02": {
+   "downloads": 947,
+   "likes": 72
   }
  },
  "HuggingFaceTB/nanowhale-100m-base": {
-  "2026-11-17": {
-   "downloads": 2307,
-   "likes": 25
-  },
   "2026-11-18": {
    "downloads": 2379,
    "likes": 25
@@ -4077,13 +4091,13 @@
   "2026-12-01": {
    "downloads": 2738,
    "likes": 26
+  },
+  "2026-12-02": {
+   "downloads": 2708,
+   "likes": 26
   }
  },
  "HuggingFaceTB/qwen3-1.7b-gsm8k-sft": {
-  "2026-11-17": {
-   "downloads": 1257,
-   "likes": 3
-  },
   "2026-11-18": {
    "downloads": 1270,
    "likes": 3
@@ -4139,13 +4153,13 @@
   "2026-12-01": {
    "downloads": 1467,
    "likes": 3
+  },
+  "2026-12-02": {
+   "downloads": 1481,
+   "likes": 3
   }
  },
  "IFM/PAN2": {
-  "2026-11-17": {
-   "downloads": 427,
-   "likes": 216
-  },
   "2026-11-19": {
    "downloads": 528,
    "likes": 320
@@ -4156,10 +4170,6 @@
   }
  },
  "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF": {
-  "2026-11-17": {
-   "downloads": 4322841,
-   "likes": 676
-  },
   "2026-11-18": {
    "downloads": 4388749,
    "likes": 679
@@ -4205,13 +4215,13 @@
   "2026-12-01": {
    "downloads": 201798,
    "likes": 539
+  },
+  "2026-12-02": {
+   "downloads": 230289,
+   "likes": 454
   }
  },
  "ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF": {
-  "2026-11-17": {
-   "downloads": 1355691,
-   "likes": 2933
-  },
   "2026-11-18": {
    "downloads": 1354499,
    "likes": 2936
@@ -4267,13 +4277,13 @@
   "2026-12-01": {
    "downloads": 1317780,
    "likes": 2908
+  },
+  "2026-12-02": {
+   "downloads": 1320871,
+   "likes": 2587
   }
  },
  "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF": {
-  "2026-11-17": {
-   "downloads": 7236306,
-   "likes": 1284
-  },
   "2026-11-18": {
    "downloads": 7298936,
    "likes": 1306
@@ -4329,6 +4339,10 @@
   "2026-12-01": {
    "downloads": 8033253,
    "likes": 1373
+  },
+  "2026-12-02": {
+   "downloads": 8116701,
+   "likes": 1222
   }
  },
  "InfiX-ai/InfiX-V1-base": {
@@ -4338,10 +4352,6 @@
   }
  },
  "Jackrong/Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled": {
-  "2026-11-17": {
-   "downloads": 10404,
-   "likes": 2969
-  },
   "2026-11-18": {
    "downloads": 12378,
    "likes": 2969
@@ -4397,13 +4407,13 @@
   "2026-12-01": {
    "downloads": 39083,
    "likes": 2968
+  },
+  "2026-12-02": {
+   "downloads": 41105,
+   "likes": 2910
   }
  },
  "KORMo-VL/KORMo-Web-11B": {
-  "2026-11-17": {
-   "downloads": 26,
-   "likes": 72
-  },
   "2026-11-18": {
    "downloads": 277,
    "likes": 105
@@ -4460,10 +4470,6 @@
   }
  },
  "Kijai/WanVideo_comfy": {
-  "2026-11-17": {
-   "downloads": 1739109,
-   "likes": 2592
-  },
   "2026-11-18": {
    "downloads": 1752929,
    "likes": 2595
@@ -4491,6 +4497,10 @@
   "2026-11-24": {
    "downloads": 1822859,
    "likes": 2599
+  },
+  "2026-12-02": {
+   "downloads": 1862775,
+   "likes": 2571
   }
  },
  "Lakonik/pi-H3": {
@@ -4532,10 +4542,6 @@
   }
  },
  "Lightricks/LTX-2.5": {
-  "2026-11-17": {
-   "downloads": 2828071,
-   "likes": 12383
-  },
   "2026-11-18": {
    "downloads": 2871190,
    "likes": 12537
@@ -4591,6 +4597,10 @@
   "2026-12-01": {
    "downloads": 3075785,
    "likes": 14253
+  },
+  "2026-12-02": {
+   "downloads": 3059203,
+   "likes": 13765
   }
  },
  "LiquidAI/LFM3-1.7B": {
@@ -4601,6 +4611,12 @@
   "2026-11-29": {
    "downloads": 137727,
    "likes": 2011
+  }
+ },
+ "LumineResearch/Lumine2": {
+  "2026-12-02": {
+   "downloads": 39,
+   "likes": 174
   }
  },
  "MemTensor/MemT-1.0-Pro": {
@@ -4630,20 +4646,12 @@
   }
  },
  "MicksHF/Qwen-Image-2.1-Anime-Fusal": {
-  "2026-11-17": {
-   "downloads": 9268,
-   "likes": 180
-  },
   "2026-11-18": {
    "downloads": 9999,
    "likes": 197
   }
  },
  "MiniMaxAI/MiniMax-H3": {
-  "2026-11-17": {
-   "downloads": 5707740,
-   "likes": 7055
-  },
   "2026-11-18": {
    "downloads": 5713769,
    "likes": 7084
@@ -4699,13 +4707,13 @@
   "2026-12-01": {
    "downloads": 5630177,
    "likes": 7585
+  },
+  "2026-12-02": {
+   "downloads": 5446995,
+   "likes": 6710
   }
  },
  "MiniMaxAI/MiniMax-H3-Image": {
-  "2026-11-17": {
-   "downloads": 727110,
-   "likes": 1432
-  },
   "2026-11-18": {
    "downloads": 759661,
    "likes": 1576
@@ -4759,17 +4767,7 @@
    "likes": 2711
   }
  },
- "MoonMath-ai/DeepSeek-V4.1-Flash-1017-uncensored": {
-  "2026-11-17": {
-   "downloads": 1683,
-   "likes": 144
-  }
- },
  "NeoQuasar/Kronos-Tokenizer-base": {
-  "2026-11-17": {
-   "downloads": 4330353,
-   "likes": 121
-  },
   "2026-11-18": {
    "downloads": 4363027,
    "likes": 122
@@ -4825,13 +4823,13 @@
   "2026-12-01": {
    "downloads": 4006119,
    "likes": 123
+  },
+  "2026-12-02": {
+   "downloads": 3934091,
+   "likes": 97
   }
  },
  "NousResearch/Arete-27B": {
-  "2026-11-17": {
-   "downloads": 10670,
-   "likes": 682
-  },
   "2026-11-18": {
    "downloads": 12167,
    "likes": 710
@@ -4875,16 +4873,22 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 271
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 164
   }
  },
  "OliviaRossi/Minimax-h3_Singularity-x-10Eros-Max_PRISM": {
-  "2026-11-17": {
-   "downloads": 512570,
-   "likes": 338
-  },
   "2026-11-18": {
    "downloads": 523654,
    "likes": 357
+  }
+ },
+ "OpenUncensored/Ergo-Uncensored": {
+  "2026-12-02": {
+   "downloads": 303,
+   "likes": 150
   }
  },
  "OpenUncensored/Inkling-2-Mini-Uncensored": {
@@ -4918,10 +4922,6 @@
   }
  },
  "Phr00t/Qwen-Image-Edit-Rapid-AIO": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 2652
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 2653
@@ -4977,13 +4977,19 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 2677
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 2647
+  }
+ },
+ "PramaLLC/BEN3": {
+  "2026-12-02": {
+   "downloads": 201,
+   "likes": 117
   }
  },
  "Qwen/QwQ-32B": {
-  "2026-11-17": {
-   "downloads": 30166,
-   "likes": 2971
-  },
   "2026-11-18": {
    "downloads": 30567,
    "likes": 2971
@@ -5039,13 +5045,13 @@
   "2026-12-01": {
    "downloads": 29219,
    "likes": 2974
+  },
+  "2026-12-02": {
+   "downloads": 29562,
+   "likes": 2919
   }
  },
  "Qwen/Qwen-Drive-1.0-4B": {
-  "2026-11-17": {
-   "downloads": 7311,
-   "likes": 259
-  },
   "2026-11-18": {
    "downloads": 7366,
    "likes": 259
@@ -5056,10 +5062,6 @@
   }
  },
  "Qwen/Qwen-Image": {
-  "2026-11-17": {
-   "downloads": 367966,
-   "likes": 2698
-  },
   "2026-11-18": {
    "downloads": 373868,
    "likes": 2699
@@ -5115,13 +5117,13 @@
   "2026-12-01": {
    "downloads": 405114,
    "likes": 2709
+  },
+  "2026-12-02": {
+   "downloads": 404344,
+   "likes": 2684
   }
  },
  "Qwen/Qwen-Image-2.1": {
-  "2026-11-17": {
-   "downloads": 286817,
-   "likes": 3669
-  },
   "2026-11-18": {
    "downloads": 288581,
    "likes": 3685
@@ -5177,13 +5179,13 @@
   "2026-12-01": {
    "downloads": 291277,
    "likes": 3817
+  },
+  "2026-12-02": {
+   "downloads": 288479,
+   "likes": 3711
   }
  },
  "Qwen/Qwen-Image-2.1-PE-I2I": {
-  "2026-11-17": {
-   "downloads": 6867,
-   "likes": 74
-  },
   "2026-11-18": {
    "downloads": 6591,
    "likes": 74
@@ -5239,13 +5241,13 @@
   "2026-12-01": {
    "downloads": 6146,
    "likes": 76
+  },
+  "2026-12-02": {
+   "downloads": 6224,
+   "likes": 70
   }
  },
  "Qwen/Qwen-Image-2.1-PE-T2I": {
-  "2026-11-17": {
-   "downloads": 4616,
-   "likes": 79
-  },
   "2026-11-18": {
    "downloads": 4333,
    "likes": 79
@@ -5256,10 +5258,6 @@
   }
  },
  "Qwen/Qwen-Image-2.1-Turbo": {
-  "2026-11-17": {
-   "downloads": 32447,
-   "likes": 1145
-  },
   "2026-11-18": {
    "downloads": 30481,
    "likes": 1146
@@ -5315,13 +5313,13 @@
   "2026-12-01": {
    "downloads": 29701,
    "likes": 1173
+  },
+  "2026-12-02": {
+   "downloads": 29746,
+   "likes": 1099
   }
  },
  "Qwen/Qwen-Image-Edit": {
-  "2026-11-17": {
-   "downloads": 148234,
-   "likes": 2584
-  },
   "2026-11-18": {
    "downloads": 150355,
    "likes": 2585
@@ -5333,6 +5331,10 @@
   "2026-11-22": {
    "downloads": 152776,
    "likes": 2591
+  },
+  "2026-12-02": {
+   "downloads": 156312,
+   "likes": 2569
   }
  },
  "Qwen/Qwen2-1.5B-Instruct": {
@@ -5383,6 +5385,10 @@
   "2026-12-01": {
    "downloads": 71471,
    "likes": 176
+  },
+  "2026-12-02": {
+   "downloads": 71307,
+   "likes": 168
   }
  },
  "Qwen/Qwen2-VL-2B-Instruct": {
@@ -5433,13 +5439,13 @@
   "2026-12-01": {
    "downloads": 896107,
    "likes": 534
+  },
+  "2026-12-02": {
+   "downloads": 882433,
+   "likes": 525
   }
  },
  "Qwen/Qwen2.5-0.5B-Instruct": {
-  "2026-11-17": {
-   "downloads": 4119701,
-   "likes": 748
-  },
   "2026-11-18": {
    "downloads": 4098275,
    "likes": 752
@@ -5462,10 +5468,6 @@
   }
  },
  "Qwen/Qwen2.5-1.5B-Instruct": {
-  "2026-11-17": {
-   "downloads": 5006553,
-   "likes": 947
-  },
   "2026-11-18": {
    "downloads": 4991225,
    "likes": 947
@@ -5521,13 +5523,13 @@
   "2026-12-01": {
    "downloads": 4398910,
    "likes": 964
+  },
+  "2026-12-02": {
+   "downloads": 4356949,
+   "likes": 905
   }
  },
  "Qwen/Qwen2.5-7B-Instruct": {
-  "2026-11-17": {
-   "downloads": 6595075,
-   "likes": 2501
-  },
   "2026-11-18": {
    "downloads": 6522736,
    "likes": 2503
@@ -5583,13 +5585,13 @@
   "2026-12-01": {
    "downloads": 5820814,
    "likes": 2516
+  },
+  "2026-12-02": {
+   "downloads": 5575403,
+   "likes": 1599
   }
  },
  "Qwen/Qwen2.5-VL-7B-Instruct": {
-  "2026-11-17": {
-   "downloads": 5418618,
-   "likes": 1775
-  },
   "2026-11-18": {
    "downloads": 5362120,
    "likes": 1778
@@ -5648,10 +5650,6 @@
   }
  },
  "Qwen/Qwen3-0.6B": {
-  "2026-11-17": {
-   "downloads": 16465919,
-   "likes": 1911
-  },
   "2026-11-18": {
    "downloads": 16044059,
    "likes": 1917
@@ -5707,13 +5705,13 @@
   "2026-12-01": {
    "downloads": 12852598,
    "likes": 1955
+  },
+  "2026-12-02": {
+   "downloads": 12758756,
+   "likes": 1843
   }
  },
  "Qwen/Qwen3-14B": {
-  "2026-11-17": {
-   "downloads": 13086912,
-   "likes": 547
-  },
   "2026-11-18": {
    "downloads": 13223290,
    "likes": 548
@@ -5769,6 +5767,10 @@
   "2026-12-01": {
    "downloads": 13356073,
    "likes": 563
+  },
+  "2026-12-02": {
+   "downloads": 13292108,
+   "likes": 548
   }
  },
  "Qwen/Qwen3-32B": {
@@ -5791,6 +5793,10 @@
   "2026-12-01": {
    "downloads": 3936978,
    "likes": 801
+  },
+  "2026-12-02": {
+   "downloads": 4004538,
+   "likes": 761
   }
  },
  "Qwen/Qwen3-4B-Instruct-2507": {
@@ -5837,13 +5843,13 @@
   "2026-12-01": {
    "downloads": 15653870,
    "likes": 1084
+  },
+  "2026-12-02": {
+   "downloads": 16901693,
+   "likes": 1054
   }
  },
  "Qwen/Qwen3-8B": {
-  "2026-11-17": {
-   "downloads": 6051320,
-   "likes": 2193
-  },
   "2026-11-18": {
    "downloads": 6060361,
    "likes": 2198
@@ -5899,13 +5905,13 @@
   "2026-12-01": {
    "downloads": 5410511,
    "likes": 2229
+  },
+  "2026-12-02": {
+   "downloads": 5362652,
+   "likes": 1547
   }
  },
  "Qwen/Qwen3-ASR-0.6B-hf": {
-  "2026-11-17": {
-   "downloads": 526992,
-   "likes": 97
-  },
   "2026-11-18": {
    "downloads": 527694,
    "likes": 99
@@ -5916,10 +5922,6 @@
   }
  },
  "Qwen/Qwen3-ASR-1.7B-hf": {
-  "2026-11-17": {
-   "downloads": 321637,
-   "likes": 168
-  },
   "2026-11-18": {
    "downloads": 330000,
    "likes": 168
@@ -5930,10 +5932,6 @@
   }
  },
  "Qwen/Qwen3-Embedding-0.6B": {
-  "2026-11-17": {
-   "downloads": 8025584,
-   "likes": 1353
-  },
   "2026-11-18": {
    "downloads": 7887615,
    "likes": 1356
@@ -5989,13 +5987,13 @@
   "2026-12-01": {
    "downloads": 5748699,
    "likes": 1374
+  },
+  "2026-12-02": {
+   "downloads": 5620484,
+   "likes": 1302
   }
  },
  "Qwen/Qwen3-TTS-12Hz-1.7B-Base": {
-  "2026-11-17": {
-   "downloads": 4011522,
-   "likes": 604
-  },
   "2026-11-18": {
    "downloads": 4061594,
    "likes": 606
@@ -6051,13 +6049,13 @@
   "2026-12-01": {
    "downloads": 4210410,
    "likes": 633
+  },
+  "2026-12-02": {
+   "downloads": 4222072,
+   "likes": 613
   }
  },
  "Qwen/Qwen3-VL-8B-Instruct": {
-  "2026-11-17": {
-   "downloads": 6726042,
-   "likes": 1262
-  },
   "2026-11-18": {
    "downloads": 6361206,
    "likes": 1267
@@ -6113,6 +6111,10 @@
   "2026-12-01": {
    "downloads": 3963926,
    "likes": 1285
+  },
+  "2026-12-02": {
+   "downloads": 3897783,
+   "likes": 1229
   }
  },
  "Qwen/Qwen3.5-27B": {
@@ -6163,13 +6165,13 @@
   "2026-12-01": {
    "downloads": 1376432,
    "likes": 1102
+  },
+  "2026-12-02": {
+   "downloads": 1375289,
+   "likes": 1089
   }
  },
  "Qwen/Qwen3.5-2B": {
-  "2026-11-17": {
-   "downloads": 5478158,
-   "likes": 490
-  },
   "2026-11-18": {
    "downloads": 5503788,
    "likes": 492
@@ -6225,6 +6227,10 @@
   "2026-12-01": {
    "downloads": 4804140,
    "likes": 509
+  },
+  "2026-12-02": {
+   "downloads": 4836123,
+   "likes": 499
   }
  },
  "Qwen/Qwen3.5-35B-A3B": {
@@ -6275,13 +6281,13 @@
   "2026-12-01": {
    "downloads": 837790,
    "likes": 1567
+  },
+  "2026-12-02": {
+   "downloads": 867969,
+   "likes": 1553
   }
  },
  "Qwen/Qwen3.5-4B": {
-  "2026-11-17": {
-   "downloads": 4753430,
-   "likes": 1249
-  },
   "2026-11-18": {
    "downloads": 4674064,
    "likes": 1253
@@ -6312,10 +6318,6 @@
   }
  },
  "Qwen/Qwen3.5-9B": {
-  "2026-11-17": {
-   "downloads": 6216175,
-   "likes": 2393
-  },
   "2026-11-18": {
    "downloads": 6514100,
    "likes": 2402
@@ -6371,13 +6373,13 @@
   "2026-12-01": {
    "downloads": 5389044,
    "likes": 2478
+  },
+  "2026-12-02": {
+   "downloads": 5375458,
+   "likes": 2383
   }
  },
  "Qwen/Qwen3.6-27B": {
-  "2026-11-17": {
-   "downloads": 2455112,
-   "likes": 2355
-  },
   "2026-11-18": {
    "downloads": 2479223,
    "likes": 2356
@@ -6433,13 +6435,13 @@
   "2026-12-01": {
    "downloads": 2137695,
    "likes": 2370
+  },
+  "2026-12-02": {
+   "downloads": 2097781,
+   "likes": 2341
   }
  },
  "Qwen/Qwen3.6-27B-FP8": {
-  "2026-11-17": {
-   "downloads": 1201501,
-   "likes": 376
-  },
   "2026-11-18": {
    "downloads": 1173904,
    "likes": 376
@@ -6495,13 +6497,13 @@
   "2026-12-01": {
    "downloads": 943468,
    "likes": 378
+  },
+  "2026-12-02": {
+   "downloads": 931394,
+   "likes": 362
   }
  },
  "Qwen/Qwen3.6-35B-A3B": {
-  "2026-11-17": {
-   "downloads": 3945856,
-   "likes": 3145
-  },
   "2026-11-18": {
    "downloads": 3952623,
    "likes": 3151
@@ -6557,13 +6559,13 @@
   "2026-12-01": {
    "downloads": 2904166,
    "likes": 3214
+  },
+  "2026-12-02": {
+   "downloads": 2948468,
+   "likes": 3180
   }
  },
  "Qwen/Qwen3.6-35B-A3B-FP8": {
-  "2026-11-17": {
-   "downloads": 4078438,
-   "likes": 454
-  },
   "2026-11-18": {
    "downloads": 4042773,
    "likes": 454
@@ -6619,13 +6621,13 @@
   "2026-12-01": {
    "downloads": 2513413,
    "likes": 455
+  },
+  "2026-12-02": {
+   "downloads": 2498201,
+   "likes": 413
   }
  },
  "Qwen/Qwen3.8-2.4T-A95B": {
-  "2026-11-17": {
-   "downloads": 29059,
-   "likes": 1399
-  },
   "2026-11-18": {
    "downloads": 29418,
    "likes": 1401
@@ -6681,13 +6683,13 @@
   "2026-12-01": {
    "downloads": 29384,
    "likes": 1430
+  },
+  "2026-12-02": {
+   "downloads": 29416,
+   "likes": 1404
   }
  },
  "Qwen/Qwen3.8-2.4T-A95B-FP8": {
-  "2026-11-17": {
-   "downloads": 10432,
-   "likes": 274
-  },
   "2026-11-18": {
    "downloads": 10521,
    "likes": 275
@@ -6743,13 +6745,13 @@
   "2026-12-01": {
    "downloads": 8432,
    "likes": 279
+  },
+  "2026-12-02": {
+   "downloads": 7858,
+   "likes": 261
   }
  },
  "Qwen/Qwen3.8-27B": {
-  "2026-11-17": {
-   "downloads": 6942530,
-   "likes": 20403
-  },
   "2026-11-18": {
    "downloads": 6888351,
    "likes": 20550
@@ -6805,13 +6807,13 @@
   "2026-12-01": {
    "downloads": 4953420,
    "likes": 22223
+  },
+  "2026-12-02": {
+   "downloads": 4794947,
+   "likes": 20801
   }
  },
  "Qwen/Qwen3.8-27B-FP8": {
-  "2026-11-17": {
-   "downloads": 6107740,
-   "likes": 1003
-  },
   "2026-11-18": {
    "downloads": 6285486,
    "likes": 1007
@@ -6867,13 +6869,13 @@
   "2026-12-01": {
    "downloads": 6527214,
    "likes": 1038
+  },
+  "2026-12-02": {
+   "downloads": 6332384,
+   "likes": 968
   }
  },
  "Qwen/Qwen3.8-Flash-Next": {
-  "2026-11-17": {
-   "downloads": 2983542,
-   "likes": 7259
-  },
   "2026-11-18": {
    "downloads": 2968190,
    "likes": 7289
@@ -6929,13 +6931,13 @@
   "2026-12-01": {
    "downloads": 711108,
    "likes": 7750
+  },
+  "2026-12-02": {
+   "downloads": 695326,
+   "likes": 6994
   }
  },
  "Qwen/Qwen3.8-Flash-Next-FP8": {
-  "2026-11-17": {
-   "downloads": 206228,
-   "likes": 317
-  },
   "2026-11-18": {
    "downloads": 236966,
    "likes": 318
@@ -6991,13 +6993,13 @@
   "2026-12-01": {
    "downloads": 453580,
    "likes": 328
+  },
+  "2026-12-02": {
+   "downloads": 464198,
+   "likes": 320
   }
  },
  "Qwen/Qwen3Guard-Stream-0.6B": {
-  "2026-11-17": {
-   "downloads": 4100,
-   "likes": 55
-  },
   "2026-11-18": {
    "downloads": 3978,
    "likes": 56
@@ -7053,13 +7055,13 @@
   "2026-12-01": {
    "downloads": 3344,
    "likes": 56
+  },
+  "2026-12-02": {
+   "downloads": 3374,
+   "likes": 49
   }
  },
  "Qwen/Qwen3Guard-Stream-4B": {
-  "2026-11-17": {
-   "downloads": 917,
-   "likes": 39
-  },
   "2026-11-18": {
    "downloads": 914,
    "likes": 39
@@ -7115,13 +7117,13 @@
   "2026-12-01": {
    "downloads": 1095,
    "likes": 40
+  },
+  "2026-12-02": {
+   "downloads": 1095,
+   "likes": 31
   }
  },
  "Qwen/Qwen3Guard-Stream-8B": {
-  "2026-11-17": {
-   "downloads": 862,
-   "likes": 53
-  },
   "2026-11-18": {
    "downloads": 865,
    "likes": 53
@@ -7177,6 +7179,10 @@
   "2026-12-01": {
    "downloads": 1040,
    "likes": 53
+  },
+  "2026-12-02": {
+   "downloads": 1041,
+   "likes": 48
   }
  },
  "RadixArk/DaisyRose-27B": {
@@ -7247,13 +7253,13 @@
   "2026-11-30": {
    "downloads": 0,
    "likes": 74
+  },
+  "2026-12-02": {
+   "downloads": 221,
+   "likes": 120
   }
  },
  "SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF": {
-  "2026-11-17": {
-   "downloads": 4212417,
-   "likes": 1101
-  },
   "2026-11-18": {
    "downloads": 4217023,
    "likes": 1130
@@ -7309,6 +7315,10 @@
   "2026-12-01": {
    "downloads": 4011314,
    "likes": 1233
+  },
+  "2026-12-02": {
+   "downloads": 4157054,
+   "likes": 1039
   }
  },
  "Sentinel7/h3": {
@@ -7358,10 +7368,6 @@
   }
  },
  "Serveurperso/YuE2-GGUF": {
-  "2026-11-17": {
-   "downloads": 7437106,
-   "likes": 32
-  },
   "2026-11-18": {
    "downloads": 7132572,
    "likes": 32
@@ -7416,10 +7422,6 @@
   }
  },
  "Snowflake/snowflake-arctic-embed-l-v2.0": {
-  "2026-11-17": {
-   "downloads": 4633876,
-   "likes": 267
-  },
   "2026-11-18": {
    "downloads": 4635973,
    "likes": 268
@@ -7475,6 +7477,10 @@
   "2026-12-01": {
    "downloads": 6636905,
    "likes": 269
+  },
+  "2026-12-02": {
+   "downloads": 6835775,
+   "likes": 256
   }
  },
  "SulphurAI/Sulphur-3": {
@@ -7517,13 +7523,13 @@
   "2026-12-01": {
    "downloads": 1033077,
    "likes": 1636
+  },
+  "2026-12-02": {
+   "downloads": 1105896,
+   "likes": 1335
   }
  },
  "Systran/faster-whisper-small": {
-  "2026-11-17": {
-   "downloads": 6291275,
-   "likes": 104
-  },
   "2026-11-18": {
    "downloads": 6380318,
    "likes": 106
@@ -7579,13 +7585,13 @@
   "2026-12-01": {
    "downloads": 7534604,
    "likes": 118
+  },
+  "2026-12-02": {
+   "downloads": 7653043,
+   "likes": 84
   }
  },
  "TaichuAI/ZDTaichu5.0-9B": {
-  "2026-11-17": {
-   "downloads": 1224,
-   "likes": 3044
-  },
   "2026-11-18": {
    "downloads": 1174,
    "likes": 3044
@@ -7658,10 +7664,6 @@
   }
  },
  "TokenRhythm/NeoHorse-1-4B": {
-  "2026-11-17": {
-   "downloads": 2448,
-   "likes": 2559
-  },
   "2026-11-18": {
    "downloads": 2473,
    "likes": 2561
@@ -7672,10 +7674,6 @@
   }
  },
  "Tongyi-MAI/Z-Image-Turbo": {
-  "2026-11-17": {
-   "downloads": 800045,
-   "likes": 5614
-  },
   "2026-11-18": {
    "downloads": 807620,
    "likes": 5626
@@ -7731,13 +7729,13 @@
   "2026-12-01": {
    "downloads": 871952,
    "likes": 5682
+  },
+  "2026-12-02": {
+   "downloads": 869138,
+   "likes": 5347
   }
  },
  "WarriorMama777/OrangeMixs": {
-  "2026-11-17": {
-   "downloads": 3526,
-   "likes": 3981
-  },
   "2026-11-18": {
    "downloads": 3456,
    "likes": 3981
@@ -7793,13 +7791,13 @@
   "2026-12-01": {
    "downloads": 2865,
    "likes": 3980
+  },
+  "2026-12-02": {
+   "downloads": 2856,
+   "likes": 3891
   }
  },
  "Xenova/all-MiniLM-L6-v2": {
-  "2026-11-17": {
-   "downloads": 4626096,
-   "likes": 181
-  },
   "2026-11-18": {
    "downloads": 4641576,
    "likes": 181
@@ -7855,6 +7853,10 @@
   "2026-12-01": {
    "downloads": 4773250,
    "likes": 186
+  },
+  "2026-12-02": {
+   "downloads": 4849752,
+   "likes": 168
   }
  },
  "XingChen-AGI/Xing4.1-Preview-NVFP4": {
@@ -7864,10 +7866,6 @@
   }
  },
  "YuyaoTechnology/MatterSeek-New-Materials-Reverse-Design": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 2920
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 2920
@@ -7926,10 +7924,6 @@
   }
  },
  "Zyphra/ZONOS3-Mini": {
-  "2026-11-17": {
-   "downloads": 93909,
-   "likes": 508
-  },
   "2026-11-18": {
    "downloads": 114126,
    "likes": 543
@@ -7952,10 +7946,6 @@
   }
  },
  "abenzerps/Qwen-Image-2.1-Turbo-Quantized": {
-  "2026-11-17": {
-   "downloads": 187989,
-   "likes": 6040
-  },
   "2026-11-18": {
    "downloads": 197723,
    "likes": 6048
@@ -8011,6 +8001,10 @@
   "2026-12-01": {
    "downloads": 350771,
    "likes": 6017
+  },
+  "2026-12-02": {
+   "downloads": 361017,
+   "likes": 5628
   }
  },
  "ai-coustics/quail-voice-focus": {
@@ -8049,6 +8043,10 @@
   "2026-12-01": {
    "downloads": 7971945,
    "likes": 31
+  },
+  "2026-12-02": {
+   "downloads": 8441776,
+   "likes": 30
   }
  },
  "ai-sage/GigaAM-v4": {
@@ -8059,6 +8057,10 @@
   "2026-12-01": {
    "downloads": 6168,
    "likes": 179
+  },
+  "2026-12-02": {
+   "downloads": 7373,
+   "likes": 124
   }
  },
  "ai-sage/GigaChat4-37B-A4B": {
@@ -8081,6 +8083,10 @@
   "2026-12-01": {
    "downloads": 1644,
    "likes": 223
+  },
+  "2026-12-02": {
+   "downloads": 2161,
+   "likes": 132
   }
  },
  "ai-sage/GigaChat4-37B-A4B-GGUF": {
@@ -8091,6 +8097,10 @@
   "2026-12-01": {
    "downloads": 57984,
    "likes": 239
+  },
+  "2026-12-02": {
+   "downloads": 68926,
+   "likes": 153
   }
  },
  "ai-sage/GigaChat4-708B-A41B": {
@@ -8113,13 +8123,13 @@
   "2026-12-01": {
    "downloads": 1462,
    "likes": 233
+  },
+  "2026-12-02": {
+   "downloads": 1951,
+   "likes": 167
   }
  },
  "akhaliq/MiniMax-H3-Image-Character-Swap": {
-  "2026-11-17": {
-   "downloads": 246,
-   "likes": 72
-  },
   "2026-11-18": {
    "downloads": 289,
    "likes": 88
@@ -8129,10 +8139,10 @@
    "likes": 246
   }
  },
- "akhaliq/minimax-h3-image-pdmd-2step": {
-  "2026-11-17": {
-   "downloads": 29349,
-   "likes": 64
+ "alesha-pro/Looped-Qwen3.8-Flash-Next": {
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 166
   }
  },
  "allenai/ACE2.5-ERA5": {
@@ -8186,10 +8196,6 @@
   }
  },
  "allenai/ACE2S-SHiELD-plus": {
-  "2026-11-17": {
-   "downloads": 125,
-   "likes": 5
-  },
   "2026-11-18": {
    "downloads": 180,
    "likes": 5
@@ -8212,10 +8218,6 @@
   }
  },
  "allenai/ACE2S-SHiELD-plus-supplemental-checkpoints": {
-  "2026-11-17": {
-   "downloads": 94,
-   "likes": 0
-  },
   "2026-11-18": {
    "downloads": 88,
    "likes": 0
@@ -8226,10 +8228,6 @@
   }
  },
  "allenai/AstaBrief_8B": {
-  "2026-11-17": {
-   "downloads": 2942,
-   "likes": 72
-  },
   "2026-11-18": {
    "downloads": 3025,
    "likes": 72
@@ -8280,10 +8278,6 @@
   }
  },
  "allenai/AstaBrief_8B_SFT": {
-  "2026-11-17": {
-   "downloads": 1346,
-   "likes": 3
-  },
   "2026-11-18": {
    "downloads": 1390,
    "likes": 3
@@ -8306,10 +8300,6 @@
   }
  },
  "allenai/Bolmo-1B": {
-  "2026-11-17": {
-   "downloads": 2015,
-   "likes": 50
-  },
   "2026-11-18": {
    "downloads": 2102,
    "likes": 50
@@ -8360,10 +8350,6 @@
   }
  },
  "allenai/Bolmo-7B": {
-  "2026-11-17": {
-   "downloads": 579,
-   "likes": 61
-  },
   "2026-11-18": {
    "downloads": 569,
    "likes": 61
@@ -8417,13 +8403,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 7
+  },
+  "2026-12-02": {
+   "downloads": 670,
+   "likes": 25
   }
  },
  "allenai/HiRO-ACEv2": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 5
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 5
@@ -8524,10 +8510,6 @@
   }
  },
  "allenai/Molmo2-4B-tb": {
-  "2026-11-17": {
-   "downloads": 91,
-   "likes": 2
-  },
   "2026-11-18": {
    "downloads": 94,
    "likes": 2
@@ -8621,6 +8603,10 @@
   "2026-12-01": {
    "downloads": 432,
    "likes": 21
+  },
+  "2026-12-02": {
+   "downloads": 451,
+   "likes": 21
   }
  },
  "allenai/OLMo-2-0325-32B-Instruct": {
@@ -8667,13 +8653,13 @@
   "2026-12-01": {
    "downloads": 11317,
    "likes": 150
+  },
+  "2026-12-02": {
+   "downloads": 11346,
+   "likes": 150
   }
  },
  "allenai/Olmo-3.1-32B-Think": {
-  "2026-11-17": {
-   "downloads": 7658,
-   "likes": 121
-  },
   "2026-11-18": {
    "downloads": 7554,
    "likes": 122
@@ -8724,10 +8710,6 @@
   }
  },
  "allenai/OlmoEarth-v1_2-Base": {
-  "2026-11-17": {
-   "downloads": 20210,
-   "likes": 7
-  },
   "2026-11-18": {
    "downloads": 21002,
    "likes": 7
@@ -8742,10 +8724,6 @@
   }
  },
  "allenai/OlmoEarth-v1_2-FT-LFMC-Base": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 0
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 0
@@ -8804,10 +8782,6 @@
   }
  },
  "allenai/OlmoEarth-v1_2-Small": {
-  "2026-11-17": {
-   "downloads": 5043,
-   "likes": 5
-  },
   "2026-11-18": {
    "downloads": 5053,
    "likes": 5
@@ -8822,10 +8796,6 @@
   }
  },
  "allenai/OlmoEarth-v1_3-Base": {
-  "2026-11-17": {
-   "downloads": 3831,
-   "likes": 18
-  },
   "2026-11-18": {
    "downloads": 3874,
    "likes": 18
@@ -8911,6 +8881,10 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 5
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 5
   }
  },
  "allenai/RoboTracker-Warp": {
@@ -8949,13 +8923,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 5
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 5
   }
  },
  "allenai/SERA-32B": {
-  "2026-11-17": {
-   "downloads": 2295,
-   "likes": 118
-  },
   "2026-11-18": {
    "downloads": 2388,
    "likes": 119
@@ -9014,10 +8988,6 @@
   }
  },
  "allenai/SERA-8B": {
-  "2026-11-17": {
-   "downloads": 1989,
-   "likes": 44
-  },
   "2026-11-18": {
    "downloads": 2096,
    "likes": 44
@@ -9076,10 +9046,6 @@
   }
  },
  "allenai/SamudrACE-E3SMv3": {
-  "2026-11-17": {
-   "downloads": 57,
-   "likes": 4
-  },
   "2026-11-18": {
    "downloads": 60,
    "likes": 4
@@ -9099,13 +9065,13 @@
   "2026-11-22": {
    "downloads": 98,
    "likes": 4
+  },
+  "2026-12-02": {
+   "downloads": 114,
+   "likes": 5
   }
  },
  "allenai/maniflow-tb": {
-  "2026-11-17": {
-   "downloads": 94,
-   "likes": 3
-  },
   "2026-11-18": {
    "downloads": 95,
    "likes": 3
@@ -9163,11 +9129,61 @@
    "likes": 4
   }
  },
+ "allenai/molmoweb2_27B": {
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 8
+  }
+ },
+ "allenai/molmoweb2_27B_stage1": {
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 2
+  }
+ },
+ "allenai/molmoweb2_27B_stage2": {
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 2
+  }
+ },
+ "allenai/molmoweb2_4B": {
+  "2026-12-02": {
+   "downloads": 2,
+   "likes": 6
+  }
+ },
+ "allenai/molmoweb2_4B_stage1": {
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 1
+  }
+ },
+ "allenai/molmoweb2_4B_stage2": {
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 2
+  }
+ },
+ "allenai/molmoweb2_9B": {
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 4
+  }
+ },
+ "allenai/molmoweb2_9B_stage1": {
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 2
+  }
+ },
+ "allenai/molmoweb2_9B_stage2": {
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 2
+  }
+ },
  "allenai/olmOCR-2-7B-1025": {
-  "2026-11-17": {
-   "downloads": 81325,
-   "likes": 161
-  },
   "2026-11-18": {
    "downloads": 81501,
    "likes": 161
@@ -9233,6 +9249,10 @@
   "2026-12-01": {
    "downloads": 3127,
    "likes": 8
+  },
+  "2026-12-02": {
+   "downloads": 6412,
+   "likes": 11
   }
  },
  "allenai/olmicro-2.7b-base": {
@@ -9243,6 +9263,10 @@
   "2026-12-01": {
    "downloads": 4053,
    "likes": 78
+  },
+  "2026-12-02": {
+   "downloads": 10640,
+   "likes": 44
   }
  },
  "allenai/olmicro-275m-base": {
@@ -9253,6 +9277,10 @@
   "2026-12-01": {
    "downloads": 3098,
    "likes": 23
+  },
+  "2026-12-02": {
+   "downloads": 6853,
+   "likes": 28
   }
  },
  "allenai/olmicro-450m-base": {
@@ -9263,6 +9291,10 @@
   "2026-12-01": {
    "downloads": 2407,
    "likes": 5
+  },
+  "2026-12-02": {
+   "downloads": 4746,
+   "likes": 7
   }
  },
  "allenai/olmicro-810m-base": {
@@ -9273,13 +9305,13 @@
   "2026-12-01": {
    "downloads": 2835,
    "likes": 7
+  },
+  "2026-12-02": {
+   "downloads": 6904,
+   "likes": 10
   }
  },
  "allenai/tmax-27b": {
-  "2026-11-17": {
-   "downloads": 1736,
-   "likes": 25
-  },
   "2026-11-18": {
    "downloads": 1824,
    "likes": 25
@@ -9338,10 +9370,6 @@
   }
  },
  "allenai/tmax-9b": {
-  "2026-11-17": {
-   "downloads": 2160,
-   "likes": 20
-  },
   "2026-11-18": {
    "downloads": 2243,
    "likes": 20
@@ -9400,10 +9428,6 @@
   }
  },
  "amazon/chronos-2": {
-  "2026-11-17": {
-   "downloads": 8033169,
-   "likes": 577
-  },
   "2026-11-18": {
    "downloads": 8165291,
    "likes": 577
@@ -9459,19 +9483,13 @@
   "2026-12-01": {
    "downloads": 11018078,
    "likes": 600
-  }
- },
- "amazon/chronos-bolt-small": {
-  "2026-11-17": {
-   "downloads": 4237396,
-   "likes": 69
+  },
+  "2026-12-02": {
+   "downloads": 11146813,
+   "likes": 507
   }
  },
  "apple/CADD-Base-7B": {
-  "2026-11-17": {
-   "downloads": 602,
-   "likes": 16
-  },
   "2026-11-18": {
    "downloads": 633,
    "likes": 16
@@ -9527,13 +9545,13 @@
   "2026-12-01": {
    "downloads": 695,
    "likes": 16
+  },
+  "2026-12-02": {
+   "downloads": 674,
+   "likes": 16
   }
  },
  "apple/CLaRa-7B-Base": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 21
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 21
@@ -9544,10 +9562,6 @@
   }
  },
  "apple/CLaRa-7B-Base-16": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 3
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 3
@@ -9558,10 +9572,6 @@
   }
  },
  "apple/CLaRa-7B-E2E": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 29
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 29
@@ -9572,10 +9582,6 @@
   }
  },
  "apple/CLaRa-7B-Instruct": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 186
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 186
@@ -9629,6 +9635,10 @@
    "likes": 186
   },
   "2026-12-01": {
+   "downloads": 0,
+   "likes": 186
+  },
+  "2026-12-02": {
    "downloads": 0,
    "likes": 186
   }
@@ -9681,6 +9691,10 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 1505
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 584
   }
  },
  "apple/DepthPro2-B": {
@@ -9731,6 +9745,10 @@
   "2026-12-01": {
    "downloads": 2001,
    "likes": 11
+  },
+  "2026-12-02": {
+   "downloads": 2090,
+   "likes": 10
   }
  },
  "apple/DepthPro2-H": {
@@ -9781,6 +9799,10 @@
   "2026-12-01": {
    "downloads": 3688,
    "likes": 35
+  },
+  "2026-12-02": {
+   "downloads": 3849,
+   "likes": 34
   }
  },
  "apple/DepthPro2-L": {
@@ -9830,6 +9852,10 @@
   },
   "2026-12-01": {
    "downloads": 3095,
+   "likes": 8
+  },
+  "2026-12-02": {
+   "downloads": 3409,
    "likes": 8
   }
  },
@@ -9881,6 +9907,10 @@
   "2026-12-01": {
    "downloads": 4003,
    "likes": 13
+  },
+  "2026-12-02": {
+   "downloads": 4279,
+   "likes": 12
   }
  },
  "apple/DepthPro2-coreml": {
@@ -9931,6 +9961,10 @@
   "2026-12-01": {
    "downloads": 856,
    "likes": 18
+  },
+  "2026-12-02": {
+   "downloads": 918,
+   "likes": 16
   }
  },
  "apple/DepthPro2-focal": {
@@ -9981,13 +10015,13 @@
   "2026-12-01": {
    "downloads": 1519,
    "likes": 24
+  },
+  "2026-12-02": {
+   "downloads": 1609,
+   "likes": 24
   }
  },
  "apple/DiffuCoder-7B-Base": {
-  "2026-11-17": {
-   "downloads": 207,
-   "likes": 31
-  },
   "2026-11-18": {
    "downloads": 212,
    "likes": 31
@@ -10046,10 +10080,6 @@
   }
  },
  "apple/DiffuCoder-7B-Instruct": {
-  "2026-11-17": {
-   "downloads": 545,
-   "likes": 63
-  },
   "2026-11-18": {
    "downloads": 523,
    "likes": 63
@@ -10060,10 +10090,6 @@
   }
  },
  "apple/DiffuCoder-7B-cpGRPO": {
-  "2026-11-17": {
-   "downloads": 931,
-   "likes": 322
-  },
   "2026-11-18": {
    "downloads": 933,
    "likes": 322
@@ -10129,6 +10155,10 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 717
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 437
   }
  },
  "apple/FastFrames-S": {
@@ -10187,13 +10217,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 224
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 92
   }
  },
  "apple/LensVLM-9B": {
-  "2026-11-17": {
-   "downloads": 868,
-   "likes": 294
-  },
   "2026-11-18": {
    "downloads": 878,
    "likes": 294
@@ -10249,13 +10279,13 @@
   "2026-12-01": {
    "downloads": 1276,
    "likes": 295
+  },
+  "2026-12-02": {
+   "downloads": 1259,
+   "likes": 289
   }
  },
  "apple/MobileCLIP-S3": {
-  "2026-11-17": {
-   "downloads": 70,
-   "likes": 5
-  },
   "2026-11-18": {
    "downloads": 70,
    "likes": 5
@@ -10311,13 +10341,13 @@
   "2026-12-01": {
    "downloads": 55,
    "likes": 5
+  },
+  "2026-12-02": {
+   "downloads": 55,
+   "likes": 5
   }
  },
  "apple/MobileCLIP-S4": {
-  "2026-11-17": {
-   "downloads": 155,
-   "likes": 13
-  },
   "2026-11-18": {
    "downloads": 152,
    "likes": 13
@@ -10373,13 +10403,13 @@
   "2026-12-01": {
    "downloads": 126,
    "likes": 13
+  },
+  "2026-12-02": {
+   "downloads": 126,
+   "likes": 13
   }
  },
  "apple/Sharp": {
-  "2026-11-17": {
-   "downloads": 4656,
-   "likes": 424
-  },
   "2026-11-18": {
    "downloads": 4695,
    "likes": 425
@@ -10435,13 +10465,13 @@
   "2026-12-01": {
    "downloads": 19616,
    "likes": 433
+  },
+  "2026-12-02": {
+   "downloads": 20227,
+   "likes": 434
   }
  },
  "apple/SimpleSD-30B-instruct": {
-  "2026-11-17": {
-   "downloads": 1246,
-   "likes": 11
-  },
   "2026-11-18": {
    "downloads": 1256,
    "likes": 12
@@ -10497,13 +10527,13 @@
   "2026-12-01": {
    "downloads": 1468,
    "likes": 13
+  },
+  "2026-12-02": {
+   "downloads": 1442,
+   "likes": 13
   }
  },
  "apple/SimpleSD-4B-instruct": {
-  "2026-11-17": {
-   "downloads": 594,
-   "likes": 9
-  },
   "2026-11-18": {
    "downloads": 625,
    "likes": 10
@@ -10559,13 +10589,13 @@
   "2026-12-01": {
    "downloads": 875,
    "likes": 12
+  },
+  "2026-12-02": {
+   "downloads": 861,
+   "likes": 11
   }
  },
  "apple/SimpleSD-4B-thinking": {
-  "2026-11-17": {
-   "downloads": 566,
-   "likes": 10
-  },
   "2026-11-18": {
    "downloads": 594,
    "likes": 11
@@ -10621,13 +10651,19 @@
   "2026-12-01": {
    "downloads": 844,
    "likes": 13
+  },
+  "2026-12-02": {
+   "downloads": 825,
+   "likes": 13
+  }
+ },
+ "apple/dStreamer": {
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 15
   }
  },
  "apple/mobileclip2_coca_dfn2b_s13b_context77": {
-  "2026-11-17": {
-   "downloads": 67,
-   "likes": 1
-  },
   "2026-11-18": {
    "downloads": 68,
    "likes": 1
@@ -10637,17 +10673,7 @@
    "likes": 1
   }
  },
- "apple/mobileclip2_coca_dfn2b_s13b_dci-complete_s12m_context256": {
-  "2026-11-17": {
-   "downloads": 36,
-   "likes": 1
-  }
- },
  "apple/mobileclip2_coca_dfn2b_s13b_dci-extended_s12m_context256": {
-  "2026-11-17": {
-   "downloads": 61,
-   "likes": 1
-  },
   "2026-11-18": {
    "downloads": 63,
    "likes": 1
@@ -10657,17 +10683,7 @@
    "likes": 1
   }
  },
- "apple/mobileclip2_coca_dfn2b_s13b_docci_s12m_context256": {
-  "2026-11-17": {
-   "downloads": 63,
-   "likes": 1
-  }
- },
  "apple/starflow": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 287
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 287
@@ -10723,13 +10739,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 287
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 287
   }
  },
  "argmaxinc/whisperkit-coreml": {
-  "2026-11-17": {
-   "downloads": 77897989,
-   "likes": 271
-  },
   "2026-11-18": {
    "downloads": 81160291,
    "likes": 275
@@ -10785,13 +10801,13 @@
   "2026-12-01": {
    "downloads": 107264954,
    "likes": 282
+  },
+  "2026-12-02": {
+   "downloads": 106598553,
+   "likes": 215
   }
  },
  "audio-cpp/audio.cpp-gguf": {
-  "2026-11-17": {
-   "downloads": 9512144,
-   "likes": 331
-  },
   "2026-11-18": {
    "downloads": 9595071,
    "likes": 332
@@ -10847,13 +10863,13 @@
   "2026-12-01": {
    "downloads": 10211787,
    "likes": 352
+  },
+  "2026-12-02": {
+   "downloads": 10227666,
+   "likes": 333
   }
  },
  "autogluon/chronos-2": {
-  "2026-11-17": {
-   "downloads": 33734387,
-   "likes": 96
-  },
   "2026-11-18": {
    "downloads": 34066524,
    "likes": 97
@@ -10909,13 +10925,13 @@
   "2026-12-01": {
    "downloads": 76555612,
    "likes": 107
+  },
+  "2026-12-02": {
+   "downloads": 80600215,
+   "likes": 37
   }
  },
  "autogluon/chronos-bolt-small": {
-  "2026-11-17": {
-   "downloads": 5285653,
-   "likes": 86
-  },
   "2026-11-18": {
    "downloads": 5233963,
    "likes": 86
@@ -10971,13 +10987,13 @@
   "2026-12-01": {
    "downloads": 4772089,
    "likes": 86
+  },
+  "2026-12-02": {
+   "downloads": 4761622,
+   "likes": 28
   }
  },
  "autotrust/AutoTrust-Decider-Pro-35B": {
-  "2026-11-17": {
-   "downloads": 1250785,
-   "likes": 4112
-  },
   "2026-11-18": {
    "downloads": 1137166,
    "likes": 4168
@@ -11036,10 +11052,6 @@
   }
  },
  "autotrust/AutoTrust-Decider-Pro-Vision-27B": {
-  "2026-11-17": {
-   "downloads": 1195554,
-   "likes": 5561
-  },
   "2026-11-18": {
    "downloads": 1091125,
    "likes": 5707
@@ -11155,13 +11167,13 @@
   "2026-12-01": {
    "downloads": 7295,
    "likes": 538
+  },
+  "2026-12-02": {
+   "downloads": 8605,
+   "likes": 383
   }
  },
  "baidu/Unlimited-OCR": {
-  "2026-11-17": {
-   "downloads": 5684536,
-   "likes": 5016
-  },
   "2026-11-18": {
    "downloads": 5651604,
    "likes": 5021
@@ -11217,19 +11229,23 @@
   "2026-12-01": {
    "downloads": 5125601,
    "likes": 5098
+  },
+  "2026-12-02": {
+   "downloads": 5076923,
+   "likes": 4939
   }
  },
  "baidu/Unlimited-SVG": {
   "2026-12-01": {
    "downloads": 206,
    "likes": 722
+  },
+  "2026-12-02": {
+   "downloads": 5610,
+   "likes": 1300
   }
  },
  "bigcode/starcoder": {
-  "2026-11-17": {
-   "downloads": 6375,
-   "likes": 2990
-  },
   "2026-11-18": {
    "downloads": 6332,
    "likes": 2990
@@ -11285,13 +11301,13 @@
   "2026-12-01": {
    "downloads": 6489,
    "likes": 2990
+  },
+  "2026-12-02": {
+   "downloads": 6531,
+   "likes": 2953
   }
  },
  "bigscience/bloom": {
-  "2026-11-17": {
-   "downloads": 7557,
-   "likes": 5095
-  },
   "2026-11-18": {
    "downloads": 7346,
    "likes": 5096
@@ -11347,6 +11363,10 @@
   "2026-12-01": {
    "downloads": 6580,
    "likes": 5097
+  },
+  "2026-12-02": {
+   "downloads": 6463,
+   "likes": 5025
   }
  },
  "black-forest-labs/FLUX.1-Canny-dev": {
@@ -11400,6 +11420,10 @@
   },
   "2026-12-01": {
    "downloads": 909,
+   "likes": 243
+  },
+  "2026-12-02": {
+   "downloads": 904,
    "likes": 243
   }
  },
@@ -11455,6 +11479,10 @@
   "2026-12-01": {
    "downloads": 1075,
    "likes": 232
+  },
+  "2026-12-02": {
+   "downloads": 1166,
+   "likes": 232
   }
  },
  "black-forest-labs/FLUX.1-Canny-dev-onnx": {
@@ -11507,6 +11535,10 @@
    "likes": 12
   },
   "2026-12-01": {
+   "downloads": 0,
+   "likes": 12
+  },
+  "2026-12-02": {
    "downloads": 0,
    "likes": 12
   }
@@ -11563,6 +11595,10 @@
   "2026-12-01": {
    "downloads": 809,
    "likes": 247
+  },
+  "2026-12-02": {
+   "downloads": 798,
+   "likes": 245
   }
  },
  "black-forest-labs/FLUX.1-Depth-dev-lora": {
@@ -11617,6 +11653,10 @@
   "2026-12-01": {
    "downloads": 1084,
    "likes": 276
+  },
+  "2026-12-02": {
+   "downloads": 1092,
+   "likes": 274
   }
  },
  "black-forest-labs/FLUX.1-Depth-dev-onnx": {
@@ -11669,6 +11709,10 @@
    "likes": 22
   },
   "2026-12-01": {
+   "downloads": 0,
+   "likes": 22
+  },
+  "2026-12-02": {
    "downloads": 0,
    "likes": 22
   }
@@ -11725,13 +11769,13 @@
   "2026-12-01": {
    "downloads": 53911,
    "likes": 1412
+  },
+  "2026-12-02": {
+   "downloads": 53863,
+   "likes": 1408
   }
  },
  "black-forest-labs/FLUX.1-Kontext-dev": {
-  "2026-11-17": {
-   "downloads": 186159,
-   "likes": 2972
-  },
   "2026-11-18": {
    "downloads": 178610,
    "likes": 2971
@@ -11787,6 +11831,10 @@
   "2026-12-01": {
    "downloads": 144101,
    "likes": 3005
+  },
+  "2026-12-02": {
+   "downloads": 141580,
+   "likes": 2958
   }
  },
  "black-forest-labs/FLUX.1-Kontext-dev-NVFP4": {
@@ -11841,6 +11889,10 @@
   "2026-12-01": {
    "downloads": 133,
    "likes": 12
+  },
+  "2026-12-02": {
+   "downloads": 134,
+   "likes": 12
   }
  },
  "black-forest-labs/FLUX.1-Kontext-dev-onnx": {
@@ -11893,6 +11945,10 @@
    "likes": 104
   },
   "2026-12-01": {
+   "downloads": 0,
+   "likes": 104
+  },
+  "2026-12-02": {
    "downloads": 0,
    "likes": 104
   }
@@ -11949,6 +12005,10 @@
   "2026-12-01": {
    "downloads": 21452,
    "likes": 976
+  },
+  "2026-12-02": {
+   "downloads": 21492,
+   "likes": 971
   }
  },
  "black-forest-labs/FLUX.1-Redux-dev": {
@@ -12003,13 +12063,13 @@
   "2026-12-01": {
    "downloads": 4679,
    "likes": 724
+  },
+  "2026-12-02": {
+   "downloads": 4634,
+   "likes": 721
   }
  },
  "black-forest-labs/FLUX.1-dev": {
-  "2026-11-17": {
-   "downloads": 460251,
-   "likes": 16224
-  },
   "2026-11-18": {
    "downloads": 451324,
    "likes": 16245
@@ -12065,6 +12125,10 @@
   "2026-12-01": {
    "downloads": 374181,
    "likes": 16467
+  },
+  "2026-12-02": {
+   "downloads": 368247,
+   "likes": 16090
   }
  },
  "black-forest-labs/FLUX.1-dev-FP8": {
@@ -12119,6 +12183,10 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 215
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 213
   }
  },
  "black-forest-labs/FLUX.1-dev-NVFP4": {
@@ -12171,6 +12239,10 @@
    "likes": 20
   },
   "2026-12-01": {
+   "downloads": 0,
+   "likes": 20
+  },
+  "2026-12-02": {
    "downloads": 0,
    "likes": 20
   }
@@ -12227,13 +12299,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 110
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 110
   }
  },
  "black-forest-labs/FLUX.1-schnell": {
-  "2026-11-17": {
-   "downloads": 285586,
-   "likes": 6817
-  },
   "2026-11-18": {
    "downloads": 287040,
    "likes": 6837
@@ -12289,6 +12361,10 @@
   "2026-12-01": {
    "downloads": 294447,
    "likes": 7060
+  },
+  "2026-12-02": {
+   "downloads": 295642,
+   "likes": 6948
   }
  },
  "black-forest-labs/FLUX.1-schnell-onnx": {
@@ -12343,13 +12419,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 57
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 57
   }
  },
  "black-forest-labs/FLUX.2-dev": {
-  "2026-11-17": {
-   "downloads": 287035,
-   "likes": 2599
-  },
   "2026-11-18": {
    "downloads": 288741,
    "likes": 2599
@@ -12405,23 +12481,19 @@
   "2026-12-01": {
    "downloads": 291579,
    "likes": 2638
+  },
+  "2026-12-02": {
+   "downloads": 292228,
+   "likes": 2631
   }
  },
  "black-forest-labs/FLUX.2-klein-4b-fp8": {
-  "2026-11-17": {
-   "downloads": 565935,
-   "likes": 100
-  },
   "2026-11-18": {
    "downloads": 565174,
    "likes": 99
   }
  },
  "black-forest-labs/FLUX.2-klein-4b-nvfp4": {
-  "2026-11-17": {
-   "downloads": 16174,
-   "likes": 48
-  },
   "2026-11-18": {
    "downloads": 16286,
    "likes": 47
@@ -12479,163 +12551,103 @@
   "2026-12-01": {
    "downloads": 82104,
    "likes": 1914
+  },
+  "2026-12-02": {
+   "downloads": 78422,
+   "likes": 1913
   }
  },
  "black-forest-labs/FLUX.2-klein-9b-fp8": {
-  "2026-11-17": {
-   "downloads": 47213,
-   "likes": 1007
-  },
   "2026-11-18": {
    "downloads": 46762,
    "likes": 1013
   }
  },
  "black-forest-labs/FLUX.2-klein-9b-kv": {
-  "2026-11-17": {
-   "downloads": 5592,
-   "likes": 243
-  },
   "2026-11-18": {
    "downloads": 5596,
    "likes": 241
   }
  },
  "black-forest-labs/FLUX.2-klein-9b-kv-fp8": {
-  "2026-11-17": {
-   "downloads": 25591,
-   "likes": 107
-  },
   "2026-11-18": {
    "downloads": 25259,
    "likes": 105
   }
  },
  "black-forest-labs/FLUX.2-klein-9b-nvfp4": {
-  "2026-11-17": {
-   "downloads": 1585,
-   "likes": 94
-  },
   "2026-11-18": {
    "downloads": 1930,
    "likes": 93
   }
  },
  "black-forest-labs/FLUX.2-klein-base-4B": {
-  "2026-11-17": {
-   "downloads": 723439,
-   "likes": 199
-  },
   "2026-11-18": {
    "downloads": 710603,
    "likes": 198
   }
  },
  "black-forest-labs/FLUX.2-klein-base-4b-fp8": {
-  "2026-11-17": {
-   "downloads": 109777,
-   "likes": 58
-  },
   "2026-11-18": {
    "downloads": 107535,
    "likes": 57
   }
  },
  "black-forest-labs/FLUX.2-klein-base-4b-nvfp4": {
-  "2026-11-17": {
-   "downloads": 1550,
-   "likes": 22
-  },
   "2026-11-18": {
    "downloads": 1620,
    "likes": 21
   }
  },
  "black-forest-labs/FLUX.2-klein-base-9b-fp8": {
-  "2026-11-17": {
-   "downloads": 34815,
-   "likes": 1759
-  },
   "2026-11-18": {
    "downloads": 35017,
    "likes": 1766
   }
  },
  "black-forest-labs/FLUX.2-klein-base-9b-nvfp4": {
-  "2026-11-17": {
-   "downloads": 177,
-   "likes": 29
-  },
   "2026-11-18": {
    "downloads": 186,
    "likes": 28
   }
  },
  "black-forest-labs/FLUX.2-small-decoder": {
-  "2026-11-17": {
-   "downloads": 154184,
-   "likes": 192
-  },
   "2026-11-18": {
    "downloads": 152350,
    "likes": 190
   }
  },
  "black-forest-labs/flux-3-action-base": {
-  "2026-11-17": {
-   "downloads": 1024,
-   "likes": 172
-  },
   "2026-11-18": {
    "downloads": 1049,
    "likes": 172
   }
  },
  "black-forest-labs/flux-3-action-droid": {
-  "2026-11-17": {
-   "downloads": 1607,
-   "likes": 47
-  },
   "2026-11-18": {
    "downloads": 1647,
    "likes": 45
   }
  },
  "black-forest-labs/flux-3-action-so101": {
-  "2026-11-17": {
-   "downloads": 950,
-   "likes": 66
-  },
   "2026-11-18": {
    "downloads": 999,
    "likes": 65
   }
  },
  "black-forest-labs/flux-3-image-klein": {
-  "2026-11-17": {
-   "downloads": 160964,
-   "likes": 1037
-  },
   "2026-11-18": {
    "downloads": 151721,
    "likes": 1047
   }
  },
  "black-forest-labs/flux-3-image-klein-base": {
-  "2026-11-17": {
-   "downloads": 93237,
-   "likes": 246
-  },
   "2026-11-18": {
    "downloads": 84775,
    "likes": 245
   }
  },
  "black-forest-labs/flux-3-image-klein-comfy": {
-  "2026-11-17": {
-   "downloads": 1062051,
-   "likes": 3401
-  },
   "2026-11-18": {
    "downloads": 1037285,
    "likes": 3471
@@ -12691,33 +12703,25 @@
   "2026-12-01": {
    "downloads": 816112,
    "likes": 5057
+  },
+  "2026-12-02": {
+   "downloads": 812556,
+   "likes": 3935
   }
  },
  "black-forest-labs/flux-3-image-klein-pup": {
-  "2026-11-17": {
-   "downloads": 69253,
-   "likes": 83
-  },
   "2026-11-18": {
    "downloads": 64732,
    "likes": 82
   }
  },
  "black-forest-labs/hf-spaces-moderation-client": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 1
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 1
   }
  },
  "briaai/RMBG-3.0": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 55
-  },
   "2026-11-18": {
    "downloads": 42,
    "likes": 98
@@ -12747,17 +12751,23 @@
    "likes": 590
   }
  },
+ "caveman-so/caveling-2-mini": {
+  "2026-12-02": {
+   "downloads": 867,
+   "likes": 153
+  }
+ },
  "ccore/Inkling-2-Mini-3D-Coder": {
   "2026-12-01": {
    "downloads": 41088,
    "likes": 172
+  },
+  "2026-12-02": {
+   "downloads": 62392,
+   "likes": 143
   }
  },
  "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized": {
-  "2026-11-17": {
-   "downloads": 160748,
-   "likes": 488
-  },
   "2026-11-18": {
    "downloads": 224306,
    "likes": 609
@@ -12816,10 +12826,6 @@
   }
  },
  "circlestone-labs/Anima": {
-  "2026-11-17": {
-   "downloads": 2067866,
-   "likes": 2626
-  },
   "2026-11-18": {
    "downloads": 2065689,
    "likes": 2632
@@ -12875,13 +12881,13 @@
   "2026-12-01": {
    "downloads": 1989898,
    "likes": 2734
+  },
+  "2026-12-02": {
+   "downloads": 2004507,
+   "likes": 2683
   }
  },
  "convaiinnovations/laya": {
-  "2026-11-17": {
-   "downloads": 16719,
-   "likes": 5973
-  },
   "2026-11-18": {
    "downloads": 16327,
    "likes": 5978
@@ -12937,13 +12943,13 @@
   "2026-12-01": {
    "downloads": 16926,
    "likes": 6039
+  },
+  "2026-12-02": {
+   "downloads": 17122,
+   "likes": 5862
   }
  },
  "coqui/XTTS-v2": {
-  "2026-11-17": {
-   "downloads": 5165298,
-   "likes": 3969
-  },
   "2026-11-18": {
    "downloads": 5095820,
    "likes": 3974
@@ -12999,13 +13005,13 @@
   "2026-12-01": {
    "downloads": 4514839,
    "likes": 4000
+  },
+  "2026-12-02": {
+   "downloads": 4480535,
+   "likes": 3900
   }
  },
  "cross-encoder/ms-marco-MiniLM-L6-v2": {
-  "2026-11-17": {
-   "downloads": 57532362,
-   "likes": 448
-  },
   "2026-11-18": {
    "downloads": 56925600,
    "likes": 451
@@ -13061,13 +13067,13 @@
   "2026-12-01": {
    "downloads": 52221388,
    "likes": 463
+  },
+  "2026-12-02": {
+   "downloads": 51953043,
+   "likes": 327
   }
  },
  "deepseek-ai/DeepSeek-OCR": {
-  "2026-11-17": {
-   "downloads": 1810738,
-   "likes": 3467
-  },
   "2026-11-18": {
    "downloads": 1822604,
    "likes": 3467
@@ -13123,13 +13129,13 @@
   "2026-12-01": {
    "downloads": 1850594,
    "likes": 3471
+  },
+  "2026-12-02": {
+   "downloads": 1859937,
+   "likes": 3348
   }
  },
  "deepseek-ai/DeepSeek-R1": {
-  "2026-11-17": {
-   "downloads": 1664884,
-   "likes": 14461
-  },
   "2026-11-18": {
    "downloads": 1662310,
    "likes": 14468
@@ -13185,13 +13191,13 @@
   "2026-12-01": {
    "downloads": 1423047,
    "likes": 14501
+  },
+  "2026-12-02": {
+   "downloads": 1714087,
+   "likes": 13707
   }
  },
  "deepseek-ai/DeepSeek-V3": {
-  "2026-11-17": {
-   "downloads": 1418977,
-   "likes": 4463
-  },
   "2026-11-18": {
    "downloads": 1429907,
    "likes": 4463
@@ -13247,13 +13253,13 @@
   "2026-12-01": {
    "downloads": 875858,
    "likes": 4476
+  },
+  "2026-12-02": {
+   "downloads": 875287,
+   "likes": 4088
   }
  },
  "deepseek-ai/DeepSeek-V3-0324": {
-  "2026-11-17": {
-   "downloads": 148550,
-   "likes": 3223
-  },
   "2026-11-18": {
    "downloads": 150550,
    "likes": 3223
@@ -13309,13 +13315,13 @@
   "2026-12-01": {
    "downloads": 133193,
    "likes": 3228
+  },
+  "2026-12-02": {
+   "downloads": 130083,
+   "likes": 3146
   }
  },
  "deepseek-ai/DeepSeek-V3.2": {
-  "2026-11-17": {
-   "downloads": 9558338,
-   "likes": 1603
-  },
   "2026-11-18": {
    "downloads": 9854997,
    "likes": 1604
@@ -13371,13 +13377,13 @@
   "2026-12-01": {
    "downloads": 13207405,
    "likes": 1626
+  },
+  "2026-12-02": {
+   "downloads": 13291661,
+   "likes": 1520
   }
  },
  "deepseek-ai/DeepSeek-V4-Flash-0731": {
-  "2026-11-17": {
-   "downloads": 2019920,
-   "likes": 4112
-  },
   "2026-11-18": {
    "downloads": 1989765,
    "likes": 4118
@@ -13433,13 +13439,13 @@
   "2026-12-01": {
    "downloads": 933092,
    "likes": 4127
+  },
+  "2026-12-02": {
+   "downloads": 902589,
+   "likes": 3984
   }
  },
  "deepseek-ai/DeepSeek-V4-Flash-DSpark": {
-  "2026-11-17": {
-   "downloads": 184866,
-   "likes": 308
-  },
   "2026-11-18": {
    "downloads": 184684,
    "likes": 308
@@ -13495,13 +13501,13 @@
   "2026-12-01": {
    "downloads": 178517,
    "likes": 307
+  },
+  "2026-12-02": {
+   "downloads": 180788,
+   "likes": 283
   }
  },
  "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp": {
-  "2026-11-17": {
-   "downloads": 34164,
-   "likes": 970
-  },
   "2026-11-18": {
    "downloads": 32089,
    "likes": 971
@@ -13557,13 +13563,13 @@
   "2026-12-01": {
    "downloads": 23350,
    "likes": 973
+  },
+  "2026-12-02": {
+   "downloads": 22445,
+   "likes": 900
   }
  },
  "deepseek-ai/DeepSeek-V4-Pro": {
-  "2026-11-17": {
-   "downloads": 309218,
-   "likes": 5717
-  },
   "2026-11-18": {
    "downloads": 320194,
    "likes": 5720
@@ -13619,13 +13625,13 @@
   "2026-12-01": {
    "downloads": 251524,
    "likes": 5750
+  },
+  "2026-12-02": {
+   "downloads": 249814,
+   "likes": 5636
   }
  },
  "deepseek-ai/DeepSeek-V4-Pro-0813": {
-  "2026-11-17": {
-   "downloads": 46938,
-   "likes": 918
-  },
   "2026-11-18": {
    "downloads": 44421,
    "likes": 918
@@ -13681,13 +13687,13 @@
   "2026-12-01": {
    "downloads": 38429,
    "likes": 928
+  },
+  "2026-12-02": {
+   "downloads": 38754,
+   "likes": 877
   }
  },
  "deepseek-ai/DeepSeek-V4-Pro-DSpark": {
-  "2026-11-17": {
-   "downloads": 2022,
-   "likes": 562
-  },
   "2026-11-18": {
    "downloads": 1985,
    "likes": 562
@@ -13743,13 +13749,13 @@
   "2026-12-01": {
    "downloads": 2104,
    "likes": 564
+  },
+  "2026-12-02": {
+   "downloads": 2137,
+   "likes": 544
   }
  },
  "deepseek-ai/DeepSeek-V4.1-Flash": {
-  "2026-11-17": {
-   "downloads": 1605518,
-   "likes": 4994
-  },
   "2026-11-18": {
    "downloads": 1541672,
    "likes": 5018
@@ -13805,13 +13811,13 @@
   "2026-12-01": {
    "downloads": 708568,
    "likes": 5147
+  },
+  "2026-12-02": {
+   "downloads": 689794,
+   "likes": 4933
   }
  },
  "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
-  "2026-11-17": {
-   "downloads": 479986,
-   "likes": 5854
-  },
   "2026-11-18": {
    "downloads": 492972,
    "likes": 5908
@@ -13867,13 +13873,13 @@
   "2026-12-01": {
    "downloads": 559637,
    "likes": 7044
+  },
+  "2026-12-02": {
+   "downloads": 564875,
+   "likes": 5214
   }
  },
  "deepseek-ai/Janus-Pro-7B": {
-  "2026-11-17": {
-   "downloads": 18190,
-   "likes": 3725
-  },
   "2026-11-18": {
    "downloads": 18201,
    "likes": 3727
@@ -13929,13 +13935,13 @@
   "2026-12-01": {
    "downloads": 15030,
    "likes": 3733
+  },
+  "2026-12-02": {
+   "downloads": 14571,
+   "likes": 3624
   }
  },
  "deepseek-ai/dflash_gemma4_12b_block7": {
-  "2026-11-17": {
-   "downloads": 516,
-   "likes": 8
-  },
   "2026-11-18": {
    "downloads": 515,
    "likes": 8
@@ -13991,13 +13997,13 @@
   "2026-12-01": {
    "downloads": 530,
    "likes": 8
+  },
+  "2026-12-02": {
+   "downloads": 655,
+   "likes": 8
   }
  },
  "deepseek-ai/dflash_qwen3_14b_block7": {
-  "2026-11-17": {
-   "downloads": 479,
-   "likes": 6
-  },
   "2026-11-18": {
    "downloads": 470,
    "likes": 6
@@ -14053,13 +14059,13 @@
   "2026-12-01": {
    "downloads": 435,
    "likes": 6
+  },
+  "2026-12-02": {
+   "downloads": 430,
+   "likes": 6
   }
  },
  "deepseek-ai/dflash_qwen3_4b_block7": {
-  "2026-11-17": {
-   "downloads": 4781,
-   "likes": 2
-  },
   "2026-11-18": {
    "downloads": 5034,
    "likes": 2
@@ -14115,13 +14121,13 @@
   "2026-12-01": {
    "downloads": 7241,
    "likes": 2
+  },
+  "2026-12-02": {
+   "downloads": 7133,
+   "likes": 2
   }
  },
  "deepseek-ai/dflash_qwen3_8b_block7": {
-  "2026-11-17": {
-   "downloads": 941,
-   "likes": 5
-  },
   "2026-11-18": {
    "downloads": 913,
    "likes": 5
@@ -14177,13 +14183,13 @@
   "2026-12-01": {
    "downloads": 704,
    "likes": 5
+  },
+  "2026-12-02": {
+   "downloads": 706,
+   "likes": 5
   }
  },
  "deepseek-ai/dspark_gemma4_12b_block7": {
-  "2026-11-17": {
-   "downloads": 1055,
-   "likes": 48
-  },
   "2026-11-18": {
    "downloads": 1048,
    "likes": 48
@@ -14239,13 +14245,13 @@
   "2026-12-01": {
    "downloads": 985,
    "likes": 50
+  },
+  "2026-12-02": {
+   "downloads": 978,
+   "likes": 49
   }
  },
  "deepseek-ai/dspark_qwen3_14b_block7": {
-  "2026-11-17": {
-   "downloads": 1836,
-   "likes": 17
-  },
   "2026-11-18": {
    "downloads": 1816,
    "likes": 17
@@ -14301,13 +14307,13 @@
   "2026-12-01": {
    "downloads": 1845,
    "likes": 18
+  },
+  "2026-12-02": {
+   "downloads": 1650,
+   "likes": 17
   }
  },
  "deepseek-ai/dspark_qwen3_4b_block7": {
-  "2026-11-17": {
-   "downloads": 3606,
-   "likes": 70
-  },
   "2026-11-18": {
    "downloads": 3549,
    "likes": 71
@@ -14363,13 +14369,13 @@
   "2026-12-01": {
    "downloads": 3129,
    "likes": 75
+  },
+  "2026-12-02": {
+   "downloads": 3028,
+   "likes": 74
   }
  },
  "deepseek-ai/dspark_qwen3_8b_block7": {
-  "2026-11-17": {
-   "downloads": 23929,
-   "likes": 23
-  },
   "2026-11-18": {
    "downloads": 24101,
    "likes": 23
@@ -14425,13 +14431,13 @@
   "2026-12-01": {
    "downloads": 10204,
    "likes": 24
+  },
+  "2026-12-02": {
+   "downloads": 9962,
+   "likes": 23
   }
  },
  "deepseek-ai/eagle3_gemma4_12b_ttt7": {
-  "2026-11-17": {
-   "downloads": 560,
-   "likes": 14
-  },
   "2026-11-18": {
    "downloads": 537,
    "likes": 14
@@ -14487,13 +14493,13 @@
   "2026-12-01": {
    "downloads": 465,
    "likes": 14
+  },
+  "2026-12-02": {
+   "downloads": 589,
+   "likes": 14
   }
  },
  "deepseek-ai/eagle3_qwen3_14b_ttt7": {
-  "2026-11-17": {
-   "downloads": 429,
-   "likes": 4
-  },
   "2026-11-18": {
    "downloads": 425,
    "likes": 4
@@ -14549,13 +14555,13 @@
   "2026-12-01": {
    "downloads": 406,
    "likes": 4
+  },
+  "2026-12-02": {
+   "downloads": 547,
+   "likes": 4
   }
  },
  "deepseek-ai/eagle3_qwen3_4b_ttt7": {
-  "2026-11-17": {
-   "downloads": 671,
-   "likes": 4
-  },
   "2026-11-18": {
    "downloads": 674,
    "likes": 4
@@ -14611,13 +14617,13 @@
   "2026-12-01": {
    "downloads": 575,
    "likes": 4
+  },
+  "2026-12-02": {
+   "downloads": 727,
+   "likes": 4
   }
  },
  "deepseek-ai/eagle3_qwen3_8b_ttt7": {
-  "2026-11-17": {
-   "downloads": 771,
-   "likes": 3
-  },
   "2026-11-18": {
    "downloads": 763,
    "likes": 3
@@ -14673,13 +14679,13 @@
   "2026-12-01": {
    "downloads": 524,
    "likes": 3
+  },
+  "2026-12-02": {
+   "downloads": 669,
+   "likes": 3
   }
  },
  "distilbert/distilbert-base-uncased": {
-  "2026-11-17": {
-   "downloads": 5415565,
-   "likes": 1149
-  },
   "2026-11-18": {
    "downloads": 5418507,
    "likes": 1150
@@ -14735,13 +14741,13 @@
   "2026-12-01": {
    "downloads": 4463587,
    "likes": 1152
+  },
+  "2026-12-02": {
+   "downloads": 4410791,
+   "likes": 955
   }
  },
  "dphn/dolphin-2.9.1-yi-1.5-34b": {
-  "2026-11-17": {
-   "downloads": 4839781,
-   "likes": 91
-  },
   "2026-11-18": {
    "downloads": 4836627,
    "likes": 92
@@ -14797,13 +14803,13 @@
   "2026-12-01": {
    "downloads": 4837304,
    "likes": 94
+  },
+  "2026-12-02": {
+   "downloads": 4831753,
+   "likes": 70
   }
  },
  "empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF": {
-  "2026-11-17": {
-   "downloads": 149727,
-   "likes": 2964
-  },
   "2026-11-18": {
    "downloads": 148522,
    "likes": 2968
@@ -14859,13 +14865,13 @@
   "2026-12-01": {
    "downloads": 138284,
    "likes": 2993
+  },
+  "2026-12-02": {
+   "downloads": 138035,
+   "likes": 2963
   }
  },
  "facebook/contriever": {
-  "2026-11-17": {
-   "downloads": 8287356,
-   "likes": 135
-  },
   "2026-11-18": {
    "downloads": 8280527,
    "likes": 135
@@ -14921,6 +14927,10 @@
   "2026-12-01": {
    "downloads": 8275716,
    "likes": 136
+  },
+  "2026-12-02": {
+   "downloads": 8262727,
+   "likes": 86
   }
  },
  "facebook/dinov2-base": {
@@ -14959,13 +14969,13 @@
   "2026-12-01": {
    "downloads": 4310800,
    "likes": 227
+  },
+  "2026-12-02": {
+   "downloads": 4332776,
+   "likes": 214
   }
  },
  "facebook/dinov3-vitl16-pretrain-lvd1689m": {
-  "2026-11-17": {
-   "downloads": 697443,
-   "likes": 2434
-  },
   "2026-11-18": {
    "downloads": 702559,
    "likes": 2481
@@ -15021,13 +15031,13 @@
   "2026-12-01": {
    "downloads": 655831,
    "likes": 3050
+  },
+  "2026-12-02": {
+   "downloads": 645098,
+   "likes": 2608
   }
  },
  "facebook/opt-125m": {
-  "2026-11-17": {
-   "downloads": 4793941,
-   "likes": 334
-  },
   "2026-11-18": {
    "downloads": 4750587,
    "likes": 334
@@ -15083,6 +15093,10 @@
   "2026-12-01": {
    "downloads": 5139564,
    "likes": 336
+  },
+  "2026-12-02": {
+   "downloads": 5146439,
+   "likes": 257
   }
  },
  "facebook/sam-3d-body-dinov3": {
@@ -15137,13 +15151,13 @@
   "2026-12-01": {
    "downloads": 24036,
    "likes": 2481
+  },
+  "2026-12-02": {
+   "downloads": 24957,
+   "likes": 2193
   }
  },
  "facebook/sam3": {
-  "2026-11-17": {
-   "downloads": 1971023,
-   "likes": 6872
-  },
   "2026-11-18": {
    "downloads": 1955213,
    "likes": 6955
@@ -15199,13 +15213,13 @@
   "2026-12-01": {
    "downloads": 1654405,
    "likes": 8696
+  },
+  "2026-12-02": {
+   "downloads": 1637839,
+   "likes": 7594
   }
  },
  "farbodtavakkoli/OTel-2.0-Decision-26B-A4B-4bit": {
-  "2026-11-17": {
-   "downloads": 4104888,
-   "likes": 8
-  },
   "2026-11-18": {
    "downloads": 4194624,
    "likes": 9
@@ -15220,10 +15234,6 @@
   }
  },
  "google-bert/bert-base-uncased": {
-  "2026-11-17": {
-   "downloads": 32966041,
-   "likes": 3081
-  },
   "2026-11-18": {
    "downloads": 33737851,
    "likes": 3083
@@ -15279,13 +15289,13 @@
   "2026-12-01": {
    "downloads": 32420306,
    "likes": 3098
+  },
+  "2026-12-02": {
+   "downloads": 32287002,
+   "likes": 2838
   }
  },
  "google-t5/t5-small": {
-  "2026-11-17": {
-   "downloads": 18671575,
-   "likes": 700
-  },
   "2026-11-18": {
    "downloads": 18354040,
    "likes": 702
@@ -15341,19 +15351,23 @@
   "2026-12-01": {
    "downloads": 15979832,
    "likes": 709
+  },
+  "2026-12-02": {
+   "downloads": 15853243,
+   "likes": 630
   }
  },
  "google/cellgemma-e4b": {
   "2026-12-01": {
    "downloads": 36,
    "likes": 99
+  },
+  "2026-12-02": {
+   "downloads": 1544,
+   "likes": 305
   }
  },
  "google/diffusiongemma-26B-A4B-it": {
-  "2026-11-17": {
-   "downloads": 634223,
-   "likes": 1334
-  },
   "2026-11-18": {
    "downloads": 616331,
    "likes": 1335
@@ -15409,13 +15423,13 @@
   "2026-12-01": {
    "downloads": 383967,
    "likes": 1354
+  },
+  "2026-12-02": {
+   "downloads": 359533,
+   "likes": 1344
   }
  },
  "google/embeddinggemma-2": {
-  "2026-11-17": {
-   "downloads": 591350,
-   "likes": 3532
-  },
   "2026-11-18": {
    "downloads": 613494,
    "likes": 3538
@@ -15471,13 +15485,13 @@
   "2026-12-01": {
    "downloads": 479223,
    "likes": 3545
+  },
+  "2026-12-02": {
+   "downloads": 464167,
+   "likes": 3238
   }
  },
  "google/gemma-4-12B": {
-  "2026-11-17": {
-   "downloads": 50101,
-   "likes": 876
-  },
   "2026-11-18": {
    "downloads": 50348,
    "likes": 878
@@ -15533,13 +15547,13 @@
   "2026-12-01": {
    "downloads": 48922,
    "likes": 904
+  },
+  "2026-12-02": {
+   "downloads": 48021,
+   "likes": 880
   }
  },
  "google/gemma-4-12B-it": {
-  "2026-11-17": {
-   "downloads": 1622972,
-   "likes": 1745
-  },
   "2026-11-18": {
    "downloads": 1618896,
    "likes": 1747
@@ -15595,13 +15609,13 @@
   "2026-12-01": {
    "downloads": 1599724,
    "likes": 1776
+  },
+  "2026-12-02": {
+   "downloads": 1583011,
+   "likes": 1765
   }
  },
  "google/gemma-4-12B-it-assistant": {
-  "2026-11-17": {
-   "downloads": 39984,
-   "likes": 149
-  },
   "2026-11-18": {
    "downloads": 39059,
    "likes": 149
@@ -15657,13 +15671,13 @@
   "2026-12-01": {
    "downloads": 74199,
    "likes": 152
+  },
+  "2026-12-02": {
+   "downloads": 78598,
+   "likes": 142
   }
  },
  "google/gemma-4-26B-A4B-it": {
-  "2026-11-17": {
-   "downloads": 5077034,
-   "likes": 1783
-  },
   "2026-11-18": {
    "downloads": 5022424,
    "likes": 1788
@@ -15719,13 +15733,13 @@
   "2026-12-01": {
    "downloads": 4080439,
    "likes": 1878
+  },
+  "2026-12-02": {
+   "downloads": 4047363,
+   "likes": 1782
   }
  },
  "google/gemma-4-31B-it": {
-  "2026-11-17": {
-   "downloads": 6306600,
-   "likes": 4386
-  },
   "2026-11-18": {
    "downloads": 6264804,
    "likes": 4398
@@ -15781,13 +15795,13 @@
   "2026-12-01": {
    "downloads": 4978133,
    "likes": 4526
+  },
+  "2026-12-02": {
+   "downloads": 5032046,
+   "likes": 4373
   }
  },
  "google/gemma-4-E2B": {
-  "2026-11-17": {
-   "downloads": 95733,
-   "likes": 564
-  },
   "2026-11-18": {
    "downloads": 95987,
    "likes": 564
@@ -15843,13 +15857,13 @@
   "2026-12-01": {
    "downloads": 86117,
    "likes": 578
+  },
+  "2026-12-02": {
+   "downloads": 85446,
+   "likes": 568
   }
  },
  "google/gemma-4-E2B-it": {
-  "2026-11-17": {
-   "downloads": 2847912,
-   "likes": 1146
-  },
   "2026-11-18": {
    "downloads": 2820414,
    "likes": 1150
@@ -15905,13 +15919,13 @@
   "2026-12-01": {
    "downloads": 2424863,
    "likes": 1187
+  },
+  "2026-12-02": {
+   "downloads": 2449625,
+   "likes": 1167
   }
  },
  "google/gemma-4-E4B": {
-  "2026-11-17": {
-   "downloads": 458439,
-   "likes": 517
-  },
   "2026-11-18": {
    "downloads": 452008,
    "likes": 519
@@ -15967,13 +15981,13 @@
   "2026-12-01": {
    "downloads": 369114,
    "likes": 536
+  },
+  "2026-12-02": {
+   "downloads": 368002,
+   "likes": 526
   }
  },
  "google/gemma-4-E4B-it": {
-  "2026-11-17": {
-   "downloads": 4332487,
-   "likes": 1862
-  },
   "2026-11-18": {
    "downloads": 4354817,
    "likes": 1873
@@ -16029,13 +16043,13 @@
   "2026-12-01": {
    "downloads": 3865878,
    "likes": 2017
+  },
+  "2026-12-02": {
+   "downloads": 3836178,
+   "likes": 1975
   }
  },
  "google/gemma-7b": {
-  "2026-11-17": {
-   "downloads": 208026,
-   "likes": 3475
-  },
   "2026-11-18": {
    "downloads": 208583,
    "likes": 3475
@@ -16091,13 +16105,13 @@
   "2026-12-01": {
    "downloads": 108416,
    "likes": 3480
+  },
+  "2026-12-02": {
+   "downloads": 95099,
+   "likes": 3414
   }
  },
  "google/gnm-v3": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 31
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 31
@@ -16153,13 +16167,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 31
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 31
   }
  },
  "google/timesfm-3.0-pytorch": {
-  "2026-11-17": {
-   "downloads": 442874,
-   "likes": 1032
-  },
   "2026-11-18": {
    "downloads": 426480,
    "likes": 1033
@@ -16215,13 +16229,13 @@
   "2026-12-01": {
    "downloads": 324463,
    "likes": 1052
+  },
+  "2026-12-02": {
+   "downloads": 324815,
+   "likes": 991
   }
  },
  "google/tipsv1-b14": {
-  "2026-11-17": {
-   "downloads": 231,
-   "likes": 2
-  },
   "2026-11-18": {
    "downloads": 240,
    "likes": 2
@@ -16277,13 +16291,13 @@
   "2026-12-01": {
    "downloads": 269,
    "likes": 2
+  },
+  "2026-12-02": {
+   "downloads": 269,
+   "likes": 2
   }
  },
  "google/tipsv1-g14": {
-  "2026-11-17": {
-   "downloads": 298,
-   "likes": 17
-  },
   "2026-11-18": {
    "downloads": 298,
    "likes": 17
@@ -16339,13 +16353,13 @@
   "2026-12-01": {
    "downloads": 303,
    "likes": 17
+  },
+  "2026-12-02": {
+   "downloads": 302,
+   "likes": 10
   }
  },
  "google/tipsv1-g14-lowres": {
-  "2026-11-17": {
-   "downloads": 1314,
-   "likes": 12
-  },
   "2026-11-18": {
    "downloads": 1323,
    "likes": 12
@@ -16401,13 +16415,13 @@
   "2026-12-01": {
    "downloads": 1312,
    "likes": 12
+  },
+  "2026-12-02": {
+   "downloads": 1270,
+   "likes": 7
   }
  },
  "google/tipsv1-l14": {
-  "2026-11-17": {
-   "downloads": 236,
-   "likes": 8
-  },
   "2026-11-18": {
    "downloads": 244,
    "likes": 8
@@ -16463,13 +16477,13 @@
   "2026-12-01": {
    "downloads": 264,
    "likes": 8
+  },
+  "2026-12-02": {
+   "downloads": 263,
+   "likes": 3
   }
  },
  "google/tipsv1-s14": {
-  "2026-11-17": {
-   "downloads": 478,
-   "likes": 2
-  },
   "2026-11-18": {
    "downloads": 534,
    "likes": 2
@@ -16525,13 +16539,13 @@
   "2026-12-01": {
    "downloads": 596,
    "likes": 2
+  },
+  "2026-12-02": {
+   "downloads": 599,
+   "likes": 2
   }
  },
  "google/tipsv1-so400m14": {
-  "2026-11-17": {
-   "downloads": 285,
-   "likes": 7
-  },
   "2026-11-18": {
    "downloads": 288,
    "likes": 7
@@ -16587,13 +16601,13 @@
   "2026-12-01": {
    "downloads": 308,
    "likes": 7
+  },
+  "2026-12-02": {
+   "downloads": 311,
+   "likes": 1
   }
  },
  "google/tipsv2-l14-dpt": {
-  "2026-11-17": {
-   "downloads": 534,
-   "likes": 12
-  },
   "2026-11-18": {
    "downloads": 538,
    "likes": 12
@@ -16648,10 +16662,6 @@
   }
  },
  "google/tipsv2-so400m14": {
-  "2026-11-17": {
-   "downloads": 250816,
-   "likes": 24
-  },
   "2026-11-18": {
    "downloads": 241649,
    "likes": 24
@@ -16707,13 +16717,13 @@
   "2026-12-01": {
    "downloads": 120820,
    "likes": 24
+  },
+  "2026-12-02": {
+   "downloads": 111088,
+   "likes": 17
   }
  },
  "google/tipsv2-so400m14-dpt": {
-  "2026-11-17": {
-   "downloads": 212,
-   "likes": 12
-  },
   "2026-11-18": {
    "downloads": 214,
    "likes": 12
@@ -16769,13 +16779,13 @@
   "2026-12-01": {
    "downloads": 224,
    "likes": 12
+  },
+  "2026-12-02": {
+   "downloads": 226,
+   "likes": 12
   }
  },
  "google/vit-base-patch16-224": {
-  "2026-11-17": {
-   "downloads": 15695917,
-   "likes": 1055
-  },
   "2026-11-18": {
    "downloads": 16004145,
    "likes": 1056
@@ -16831,6 +16841,16 @@
   "2026-12-01": {
    "downloads": 12152187,
    "likes": 1069
+  },
+  "2026-12-02": {
+   "downloads": 11817247,
+   "likes": 1034
+  }
+ },
+ "hakurei/waifu-diffusion": {
+  "2026-12-02": {
+   "downloads": 1674,
+   "likes": 2491
   }
  },
  "handy-computer/Qwen3-ASR-1.7B-gguf": {
@@ -16841,12 +16861,26 @@
   "2026-12-01": {
    "downloads": 4022703,
    "likes": 10
+  },
+  "2026-12-02": {
+   "downloads": 4061233,
+   "likes": 9
+  }
+ },
+ "handy-computer/parakeet-ultra-gguf": {
+  "2026-12-02": {
+   "downloads": 3871218,
+   "likes": 16
   }
  },
  "harness-hub/Inkling-2-Mini-pi-adapted": {
   "2026-12-01": {
    "downloads": 261,
    "likes": 184
+  },
+  "2026-12-02": {
+   "downloads": 623,
+   "likes": 163
   }
  },
  "harness-hub/Qwen3.8-27B-opencode-adapted": {
@@ -16876,10 +16910,6 @@
   }
  },
  "harness-hub/Qwen3.8-27B-pi-adapted": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 67
-  },
   "2026-11-18": {
    "downloads": 377,
    "likes": 378
@@ -16934,10 +16964,6 @@
   }
  },
  "hexgrad/Kokoro-82M": {
-  "2026-11-17": {
-   "downloads": 12988138,
-   "likes": 7447
-  },
   "2026-11-18": {
    "downloads": 13092988,
    "likes": 7473
@@ -16993,13 +17019,13 @@
   "2026-12-01": {
    "downloads": 13914556,
    "likes": 7590
+  },
+  "2026-12-02": {
+   "downloads": 13930626,
+   "likes": 7389
   }
  },
  "higurashi-ai/Haru-4B": {
-  "2026-11-17": {
-   "downloads": 4445,
-   "likes": 490
-  },
   "2026-11-18": {
    "downloads": 5314,
    "likes": 652
@@ -17055,13 +17081,13 @@
   "2026-12-01": {
    "downloads": 13368,
    "likes": 1336
+  },
+  "2026-12-02": {
+   "downloads": 13978,
+   "likes": 1134
   }
  },
  "huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF": {
-  "2026-11-17": {
-   "downloads": 5066889,
-   "likes": 118
-  },
   "2026-11-18": {
    "downloads": 5119599,
    "likes": 121
@@ -17100,10 +17126,6 @@
   }
  },
  "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF": {
-  "2026-11-17": {
-   "downloads": 4292911,
-   "likes": 2273
-  },
   "2026-11-18": {
    "downloads": 4351329,
    "likes": 2323
@@ -17159,6 +17181,10 @@
   "2026-12-01": {
    "downloads": 4699295,
    "likes": 2907
+  },
+  "2026-12-02": {
+   "downloads": 4673144,
+   "likes": 2458
   }
  },
  "iapp/OpenThai2.1-OCR-Text-20261118": {
@@ -17264,6 +17290,10 @@
   },
   "2026-12-01": {
    "downloads": 1882,
+   "likes": 3
+  },
+  "2026-12-02": {
+   "downloads": 1972,
    "likes": 3
   }
  },
@@ -17665,6 +17695,10 @@
   "2026-12-01": {
    "downloads": 3687,
    "likes": 1
+  },
+  "2026-12-02": {
+   "downloads": 3702,
+   "likes": 1
   }
  },
  "ibm-granite/granite-4.0-h-tiny-GGUF": {
@@ -17852,10 +17886,6 @@
   }
  },
  "ibm-granite/granite-4.1-3b-llmon-preview": {
-  "2026-11-17": {
-   "downloads": 2633,
-   "likes": 18
-  },
   "2026-11-18": {
    "downloads": 2433,
    "likes": 18
@@ -17866,10 +17896,6 @@
   }
  },
  "ibm-granite/granite-4.1-8b-llmon-preview": {
-  "2026-11-17": {
-   "downloads": 710,
-   "likes": 20
-  },
   "2026-11-18": {
    "downloads": 842,
    "likes": 20
@@ -17891,23 +17917,19 @@
   "2026-12-01": {
    "downloads": 259670,
    "likes": 30
+  },
+  "2026-12-02": {
+   "downloads": 263373,
+   "likes": 29
   }
  },
  "ibm-granite/granite-4.2-3b": {
-  "2026-11-17": {
-   "downloads": 41089,
-   "likes": 139
-  },
   "2026-11-18": {
    "downloads": 40756,
    "likes": 140
   }
  },
  "ibm-granite/granite-4.2-8b": {
-  "2026-11-17": {
-   "downloads": 60416,
-   "likes": 127
-  },
   "2026-11-18": {
    "downloads": 59514,
    "likes": 127
@@ -17921,6 +17943,10 @@
   "2026-12-01": {
    "downloads": 298072,
    "likes": 52
+  },
+  "2026-12-02": {
+   "downloads": 300460,
+   "likes": 51
   }
  },
  "ibm-granite/granite-docling-258M": {
@@ -17931,6 +17957,10 @@
   "2026-12-01": {
    "downloads": 581401,
    "likes": 1312
+  },
+  "2026-12-02": {
+   "downloads": 604646,
+   "likes": 1302
   }
  },
  "ibm-granite/granite-docling-v2-2b": {
@@ -17941,6 +17971,10 @@
   "2026-12-01": {
    "downloads": 602,
    "likes": 260
+  },
+  "2026-12-02": {
+   "downloads": 3088,
+   "likes": 322
   }
  },
  "ibm-granite/granite-docling-v2-2b-mlx": {
@@ -17951,6 +17985,10 @@
   "2026-12-01": {
    "downloads": 202,
    "likes": 20
+  },
+  "2026-12-02": {
+   "downloads": 569,
+   "likes": 22
   }
  },
  "ibm-granite/granite-docling-v2-500m": {
@@ -17961,6 +17999,10 @@
   "2026-12-01": {
    "downloads": 423,
    "likes": 147
+  },
+  "2026-12-02": {
+   "downloads": 2371,
+   "likes": 135
   }
  },
  "ibm-granite/granite-docling-v2-500m-mlx": {
@@ -17971,6 +18013,10 @@
   "2026-12-01": {
    "downloads": 198,
    "likes": 19
+  },
+  "2026-12-02": {
+   "downloads": 455,
+   "likes": 20
   }
  },
  "ibm-granite/granite-embedding-748m-vision-r2": {
@@ -17981,13 +18027,19 @@
   "2026-12-01": {
    "downloads": 152,
    "likes": 32
+  },
+  "2026-12-02": {
+   "downloads": 324,
+   "likes": 38
+  }
+ },
+ "ibm-granite/granite-embedding-97m-multilingual-r2": {
+  "2026-12-02": {
+   "downloads": 234437,
+   "likes": 155
   }
  },
  "ibm-granite/granite-embedding-small-english-r2": {
-  "2026-11-17": {
-   "downloads": 6689469,
-   "likes": 115
-  },
   "2026-11-18": {
    "downloads": 6660224,
    "likes": 118
@@ -18043,13 +18095,13 @@
   "2026-12-01": {
    "downloads": 7519078,
    "likes": 122
+  },
+  "2026-12-02": {
+   "downloads": 7680870,
+   "likes": 91
   }
  },
  "ibm-granite/granite-speech-4.1-2b": {
-  "2026-11-17": {
-   "downloads": 19117,
-   "likes": 169
-  },
   "2026-11-18": {
    "downloads": 16397,
    "likes": 169
@@ -18103,23 +18155,19 @@
   "2026-12-01": {
    "downloads": 1259,
    "likes": 6
+  },
+  "2026-12-02": {
+   "downloads": 1263,
+   "likes": 6
   }
  },
  "ibm-granite/granite-speech-4.1-2b-plus": {
-  "2026-11-17": {
-   "downloads": 18698,
-   "likes": 103
-  },
   "2026-11-18": {
    "downloads": 18890,
    "likes": 103
   }
  },
  "ibm-granite/granite-speech-4.1-2b-plus-GGUF": {
-  "2026-11-17": {
-   "downloads": 1218,
-   "likes": 7
-  },
   "2026-11-18": {
    "downloads": 1224,
    "likes": 7
@@ -18171,13 +18219,13 @@
   "2026-12-01": {
    "downloads": 2228,
    "likes": 7
+  },
+  "2026-12-02": {
+   "downloads": 2251,
+   "likes": 7
   }
  },
  "ibm-granite/granite-speech-5.0-2b": {
-  "2026-11-17": {
-   "downloads": 11069,
-   "likes": 85
-  },
   "2026-11-18": {
    "downloads": 11289,
    "likes": 85
@@ -18209,13 +18257,13 @@
   "2026-12-01": {
    "downloads": 14462,
    "likes": 89
+  },
+  "2026-12-02": {
+   "downloads": 14951,
+   "likes": 88
   }
  },
  "ibm-granite/granite-speech-5.0-2b-GGUF": {
-  "2026-11-17": {
-   "downloads": 6245,
-   "likes": 4
-  },
   "2026-11-18": {
    "downloads": 6498,
    "likes": 4
@@ -18267,23 +18315,19 @@
   "2026-12-01": {
    "downloads": 6676,
    "likes": 5
+  },
+  "2026-12-02": {
+   "downloads": 6781,
+   "likes": 5
   }
  },
  "ibm-granite/granite-speech-5.0-2b-ONNX": {
-  "2026-11-17": {
-   "downloads": 2470,
-   "likes": 0
-  },
   "2026-11-18": {
    "downloads": 2588,
    "likes": 0
   }
  },
  "ibm-granite/granite-speech-5.0-470m-turboctc": {
-  "2026-11-17": {
-   "downloads": 50543,
-   "likes": 119
-  },
   "2026-11-18": {
    "downloads": 49562,
    "likes": 120
@@ -18319,23 +18363,19 @@
   "2026-12-01": {
    "downloads": 41852,
    "likes": 129
+  },
+  "2026-12-02": {
+   "downloads": 40846,
+   "likes": 128
   }
  },
  "ibm-granite/granite-switch-4.1-30b": {
-  "2026-11-17": {
-   "downloads": 4913,
-   "likes": 47
-  },
   "2026-11-18": {
    "downloads": 4793,
    "likes": 47
   }
  },
  "ibm-granite/granite-switch-4.1-30b-GGUF": {
-  "2026-11-17": {
-   "downloads": 3984,
-   "likes": 0
-  },
   "2026-11-18": {
    "downloads": 4021,
    "likes": 0
@@ -18346,36 +18386,18 @@
   }
  },
  "ibm-granite/granite-switch-4.1-30b-preview": {
-  "2026-11-17": {
-   "downloads": 668,
-   "likes": 29
-  },
   "2026-11-18": {
    "downloads": 639,
    "likes": 29
   }
  },
- "ibm-granite/granite-switch-4.1-3b-preview": {
-  "2026-11-17": {
-   "downloads": 1554,
-   "likes": 37
-  }
- },
  "ibm-granite/granite-switch-4.1-8b": {
-  "2026-11-17": {
-   "downloads": 6101,
-   "likes": 56
-  },
   "2026-11-18": {
    "downloads": 5973,
    "likes": 56
   }
  },
  "ibm-granite/granite-switch-4.1-8b-GGUF": {
-  "2026-11-17": {
-   "downloads": 5382,
-   "likes": 1
-  },
   "2026-11-18": {
    "downloads": 5555,
    "likes": 1
@@ -18406,10 +18428,6 @@
   }
  },
  "ibm-granite/granite-timeseries-ensemble-r1": {
-  "2026-11-17": {
-   "downloads": 322,
-   "likes": 8
-  },
   "2026-11-18": {
    "downloads": 316,
    "likes": 8
@@ -18442,6 +18460,10 @@
   },
   "2026-11-24": {
    "downloads": 60548,
+   "likes": 115
+  },
+  "2026-12-02": {
+   "downloads": 43953,
    "likes": 115
   }
  },
@@ -18489,6 +18511,10 @@
   "2026-12-01": {
    "downloads": 6206,
    "likes": 10
+  },
+  "2026-12-02": {
+   "downloads": 7014,
+   "likes": 10
   }
  },
  "ibm-granite/granite-vision-5.0-4b": {
@@ -18499,23 +18525,25 @@
   "2026-12-01": {
    "downloads": 245,
    "likes": 35
+  },
+  "2026-12-02": {
+   "downloads": 608,
+   "likes": 46
+  }
+ },
+ "ibm-granite/granite-vision-5.0-4b-GGUF": {
+  "2026-12-02": {
+   "downloads": 321,
+   "likes": 5
   }
  },
  "ibm-granite/granitelib-core-r1.0": {
-  "2026-11-17": {
-   "downloads": 6835,
-   "likes": 45
-  },
   "2026-11-18": {
    "downloads": 6867,
    "likes": 45
   }
  },
  "ibm-granite/granitelib-guardian-r1.0": {
-  "2026-11-17": {
-   "downloads": 1960,
-   "likes": 47
-  },
   "2026-11-18": {
    "downloads": 2021,
    "likes": 47
@@ -18631,13 +18659,13 @@
   "2026-12-01": {
    "downloads": 1623,
    "likes": 399
+  },
+  "2026-12-02": {
+   "downloads": 1979,
+   "likes": 304
   }
  },
  "internlm/Sage-S2.1-Flash": {
-  "2026-11-17": {
-   "downloads": 337,
-   "likes": 94
-  },
   "2026-11-18": {
    "downloads": 678,
    "likes": 135
@@ -18660,10 +18688,6 @@
   }
  },
  "intfloat/multilingual-e5-base": {
-  "2026-11-17": {
-   "downloads": 4740872,
-   "likes": 422
-  },
   "2026-11-18": {
    "downloads": 4698479,
    "likes": 422
@@ -18719,13 +18743,13 @@
   "2026-12-01": {
    "downloads": 4929955,
    "likes": 424
+  },
+  "2026-12-02": {
+   "downloads": 4924828,
+   "likes": 401
   }
  },
  "intfloat/multilingual-e5-large": {
-  "2026-11-17": {
-   "downloads": 7301192,
-   "likes": 1286
-  },
   "2026-11-18": {
    "downloads": 7331399,
    "likes": 1290
@@ -18781,13 +18805,13 @@
   "2026-12-01": {
    "downloads": 7779339,
    "likes": 1296
+  },
+  "2026-12-02": {
+   "downloads": 7824450,
+   "likes": 1266
   }
  },
  "intfloat/multilingual-e5-small": {
-  "2026-11-17": {
-   "downloads": 9488692,
-   "likes": 497
-  },
   "2026-11-18": {
    "downloads": 9452308,
    "likes": 501
@@ -18843,6 +18867,10 @@
   "2026-12-01": {
    "downloads": 9914667,
    "likes": 515
+  },
+  "2026-12-02": {
+   "downloads": 10028015,
+   "likes": 432
   }
  },
  "inworld/voice-isolator": {
@@ -18897,6 +18925,10 @@
   "2026-12-01": {
    "downloads": 32135,
    "likes": 1175
+  },
+  "2026-12-02": {
+   "downloads": 36216,
+   "likes": 861
   }
  },
  "jesdga/Qwen3.8-Flash-Next-Basalt": {
@@ -18931,13 +18963,13 @@
   "2026-12-01": {
    "downloads": 7550773,
    "likes": 149
+  },
+  "2026-12-02": {
+   "downloads": 7764118,
+   "likes": 145
   }
  },
  "jonatasgrosman/wav2vec2-large-xlsr-53-japanese": {
-  "2026-11-17": {
-   "downloads": 15835989,
-   "likes": 120
-  },
   "2026-11-18": {
    "downloads": 15789822,
    "likes": 122
@@ -18993,6 +19025,10 @@
   "2026-12-01": {
    "downloads": 15588159,
    "likes": 122
+  },
+  "2026-12-02": {
+   "downloads": 15652670,
+   "likes": 66
   }
  },
  "jonatasgrosman/wav2vec2-large-xlsr-53-portuguese": {
@@ -19027,13 +19063,13 @@
   "2026-12-01": {
    "downloads": 4033834,
    "likes": 75
+  },
+  "2026-12-02": {
+   "downloads": 4093678,
+   "likes": 55
   }
  },
  "k2-fsa/OmniVoice": {
-  "2026-11-17": {
-   "downloads": 4160680,
-   "likes": 1711
-  },
   "2026-11-18": {
    "downloads": 4210382,
    "likes": 1715
@@ -19089,6 +19125,10 @@
   "2026-12-01": {
    "downloads": 4339009,
    "likes": 1807
+  },
+  "2026-12-02": {
+   "downloads": 4335696,
+   "likes": 1761
   }
  },
  "kandinskylab/Kandinsky-ImageSR-2.0": {
@@ -19115,13 +19155,13 @@
   "2026-12-01": {
    "downloads": 4002,
    "likes": 600
+  },
+  "2026-12-02": {
+   "downloads": 5452,
+   "likes": 553
   }
  },
  "laion/CLIP-ViT-B-32-laion2B-s34B-b79K": {
-  "2026-11-17": {
-   "downloads": 5084453,
-   "likes": 157
-  },
   "2026-11-18": {
    "downloads": 5118407,
    "likes": 157
@@ -19177,13 +19217,13 @@
   "2026-12-01": {
    "downloads": 5745768,
    "likes": 157
+  },
+  "2026-12-02": {
+   "downloads": 5749871,
+   "likes": 144
   }
  },
  "laion/clap-htsat-fused": {
-  "2026-11-17": {
-   "downloads": 9384423,
-   "likes": 179
-  },
   "2026-11-18": {
    "downloads": 9153662,
    "likes": 180
@@ -19239,6 +19279,10 @@
   "2026-12-01": {
    "downloads": 8062551,
    "likes": 184
+  },
+  "2026-12-02": {
+   "downloads": 8213535,
+   "likes": 107
   }
  },
  "llamaindex/OCRia-1": {
@@ -19295,13 +19339,13 @@
   "2026-12-01": {
    "downloads": 17416,
    "likes": 548
+  },
+  "2026-12-02": {
+   "downloads": 20043,
+   "likes": 430
   }
  },
  "lllyasviel/ControlNet": {
-  "2026-11-17": {
-   "downloads": 4,
-   "likes": 3888
-  },
   "2026-11-18": {
    "downloads": 1,
    "likes": 3888
@@ -19357,13 +19401,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 3889
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 3803
   }
  },
  "lllyasviel/ControlNet-v1-1": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 4172
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 4172
@@ -19419,13 +19463,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 4174
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 4092
   }
  },
  "maxwell-model/Maxwell-V1-Flash": {
-  "2026-11-17": {
-   "downloads": 287,
-   "likes": 146
-  },
   "2026-11-18": {
    "downloads": 1052,
    "likes": 223
@@ -19456,10 +19500,6 @@
   }
  },
  "meituan-longcat/LongCat-Video-Avatar-1.6": {
-  "2026-11-17": {
-   "downloads": 489,
-   "likes": 196
-  },
   "2026-11-18": {
    "downloads": 1226,
    "likes": 255
@@ -19498,10 +19538,6 @@
   }
  },
  "meta-llama/Llama-2-7b": {
-  "2026-11-17": {
-   "downloads": 147,
-   "likes": 4586
-  },
   "2026-11-18": {
    "downloads": 132,
    "likes": 4585
@@ -19557,13 +19593,13 @@
   "2026-12-01": {
    "downloads": 123,
    "likes": 4598
+  },
+  "2026-12-02": {
+   "downloads": 121,
+   "likes": 4542
   }
  },
  "meta-llama/Llama-2-7b-chat-hf": {
-  "2026-11-17": {
-   "downloads": 131067,
-   "likes": 4965
-  },
   "2026-11-18": {
    "downloads": 129191,
    "likes": 4966
@@ -19619,13 +19655,19 @@
   "2026-12-01": {
    "downloads": 80286,
    "likes": 4988
+  },
+  "2026-12-02": {
+   "downloads": 80293,
+   "likes": 4920
+  }
+ },
+ "meta-llama/Llama-2-7b-hf": {
+  "2026-12-02": {
+   "downloads": 175782,
+   "likes": 2525
   }
  },
  "meta-llama/Llama-3.1-405B-FP8": {
-  "2026-11-17": {
-   "downloads": 453559,
-   "likes": 124
-  },
   "2026-11-18": {
    "downloads": 436706,
    "likes": 124
@@ -19681,13 +19723,13 @@
   "2026-12-01": {
    "downloads": 427351,
    "likes": 124
+  },
+  "2026-12-02": {
+   "downloads": 426300,
+   "likes": 124
   }
  },
  "meta-llama/Llama-3.1-70B-Instruct": {
-  "2026-11-17": {
-   "downloads": 90533,
-   "likes": 1032
-  },
   "2026-11-18": {
    "downloads": 91530,
    "likes": 1032
@@ -19743,13 +19785,13 @@
   "2026-12-01": {
    "downloads": 182871,
    "likes": 1033
+  },
+  "2026-12-02": {
+   "downloads": 196663,
+   "likes": 1032
   }
  },
  "meta-llama/Llama-3.1-8B": {
-  "2026-11-17": {
-   "downloads": 440402,
-   "likes": 2818
-  },
   "2026-11-18": {
    "downloads": 438345,
    "likes": 2823
@@ -19805,13 +19847,13 @@
   "2026-12-01": {
    "downloads": 398718,
    "likes": 2899
+  },
+  "2026-12-02": {
+   "downloads": 398329,
+   "likes": 2900
   }
  },
  "meta-llama/Llama-3.1-8B-Instruct": {
-  "2026-11-17": {
-   "downloads": 4201151,
-   "likes": 8995
-  },
   "2026-11-18": {
    "downloads": 4149614,
    "likes": 9023
@@ -19867,13 +19909,13 @@
   "2026-12-01": {
    "downloads": 3761846,
    "likes": 9249
+  },
+  "2026-12-02": {
+   "downloads": 3722980,
+   "likes": 8229
   }
  },
  "meta-llama/Llama-3.2-1B": {
-  "2026-11-17": {
-   "downloads": 644088,
-   "likes": 2787
-  },
   "2026-11-18": {
    "downloads": 635827,
    "likes": 2792
@@ -19929,13 +19971,13 @@
   "2026-12-01": {
    "downloads": 784116,
    "likes": 2840
+  },
+  "2026-12-02": {
+   "downloads": 777653,
+   "likes": 2834
   }
  },
  "meta-llama/Llama-3.2-3B-Instruct": {
-  "2026-11-17": {
-   "downloads": 831390,
-   "likes": 3030
-  },
   "2026-11-18": {
    "downloads": 823833,
    "likes": 3040
@@ -19991,13 +20033,13 @@
   "2026-12-01": {
    "downloads": 615237,
    "likes": 3134
+  },
+  "2026-12-02": {
+   "downloads": 620124,
+   "likes": 3134
   }
  },
  "meta-llama/Llama-3.2-90B-Vision-Instruct": {
-  "2026-11-17": {
-   "downloads": 437,
-   "likes": 370
-  },
   "2026-11-18": {
    "downloads": 432,
    "likes": 370
@@ -20053,13 +20095,13 @@
   "2026-12-01": {
    "downloads": 412,
    "likes": 370
+  },
+  "2026-12-02": {
+   "downloads": 409,
+   "likes": 367
   }
  },
  "meta-llama/Llama-3.3-70B-Instruct": {
-  "2026-11-17": {
-   "downloads": 344447,
-   "likes": 3209
-  },
   "2026-11-18": {
    "downloads": 344082,
    "likes": 3214
@@ -20115,13 +20157,13 @@
   "2026-12-01": {
    "downloads": 184223,
    "likes": 3247
+  },
+  "2026-12-02": {
+   "downloads": 200788,
+   "likes": 3181
   }
  },
  "meta-llama/Llama-4-Maverick-17B-128E": {
-  "2026-11-17": {
-   "downloads": 205,
-   "likes": 105
-  },
   "2026-11-18": {
    "downloads": 211,
    "likes": 105
@@ -20177,13 +20219,13 @@
   "2026-12-01": {
    "downloads": 227,
    "likes": 105
+  },
+  "2026-12-02": {
+   "downloads": 222,
+   "likes": 106
   }
  },
  "meta-llama/Llama-4-Maverick-17B-128E-Instruct": {
-  "2026-11-17": {
-   "downloads": 13038,
-   "likes": 526
-  },
   "2026-11-18": {
    "downloads": 13456,
    "likes": 527
@@ -20239,13 +20281,13 @@
   "2026-12-01": {
    "downloads": 20056,
    "likes": 533
+  },
+  "2026-12-02": {
+   "downloads": 20023,
+   "likes": 530
   }
  },
  "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8": {
-  "2026-11-17": {
-   "downloads": 28518,
-   "likes": 189
-  },
   "2026-11-18": {
    "downloads": 27355,
    "likes": 189
@@ -20301,13 +20343,13 @@
   "2026-12-01": {
    "downloads": 7266,
    "likes": 188
+  },
+  "2026-12-02": {
+   "downloads": 6627,
+   "likes": 186
   }
  },
  "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8-Original": {
-  "2026-11-17": {
-   "downloads": 5,
-   "likes": 37
-  },
   "2026-11-18": {
    "downloads": 6,
    "likes": 37
@@ -20362,14 +20404,14 @@
   },
   "2026-12-01": {
    "downloads": 5,
+   "likes": 37
+  },
+  "2026-12-02": {
+   "downloads": 4,
    "likes": 37
   }
  },
  "meta-llama/Llama-4-Maverick-17B-128E-Instruct-Original": {
-  "2026-11-17": {
-   "downloads": 4,
-   "likes": 41
-  },
   "2026-11-18": {
    "downloads": 4,
    "likes": 41
@@ -20425,13 +20467,13 @@
   "2026-12-01": {
    "downloads": 6,
    "likes": 41
+  },
+  "2026-12-02": {
+   "downloads": 5,
+   "likes": 40
   }
  },
  "meta-llama/Llama-4-Maverick-17B-128E-Original": {
-  "2026-11-17": {
-   "downloads": 4,
-   "likes": 87
-  },
   "2026-11-18": {
    "downloads": 4,
    "likes": 87
@@ -20486,14 +20528,14 @@
   },
   "2026-12-01": {
    "downloads": 5,
+   "likes": 87
+  },
+  "2026-12-02": {
+   "downloads": 4,
    "likes": 87
   }
  },
  "meta-llama/Llama-4-Scout-17B-16E": {
-  "2026-11-17": {
-   "downloads": 1833,
-   "likes": 280
-  },
   "2026-11-18": {
    "downloads": 1847,
    "likes": 280
@@ -20549,13 +20591,13 @@
   "2026-12-01": {
    "downloads": 1265,
    "likes": 281
+  },
+  "2026-12-02": {
+   "downloads": 1300,
+   "likes": 281
   }
  },
  "meta-llama/Llama-4-Scout-17B-16E-Instruct": {
-  "2026-11-17": {
-   "downloads": 111067,
-   "likes": 1392
-  },
   "2026-11-18": {
    "downloads": 109745,
    "likes": 1392
@@ -20611,13 +20653,13 @@
   "2026-12-01": {
    "downloads": 108094,
    "likes": 1406
+  },
+  "2026-12-02": {
+   "downloads": 107955,
+   "likes": 1399
   }
  },
  "meta-llama/Llama-4-Scout-17B-16E-Instruct-Original": {
-  "2026-11-17": {
-   "downloads": 12,
-   "likes": 55
-  },
   "2026-11-18": {
    "downloads": 13,
    "likes": 55
@@ -20673,13 +20715,13 @@
   "2026-12-01": {
    "downloads": 14,
    "likes": 56
+  },
+  "2026-12-02": {
+   "downloads": 9,
+   "likes": 56
   }
  },
  "meta-llama/Llama-4-Scout-17B-16E-Original": {
-  "2026-11-17": {
-   "downloads": 6,
-   "likes": 62
-  },
   "2026-11-18": {
    "downloads": 6,
    "likes": 62
@@ -20735,13 +20777,13 @@
   "2026-12-01": {
    "downloads": 5,
    "likes": 62
+  },
+  "2026-12-02": {
+   "downloads": 4,
+   "likes": 62
   }
  },
  "meta-llama/Llama-Guard-4-12B": {
-  "2026-11-17": {
-   "downloads": 181004,
-   "likes": 141
-  },
   "2026-11-18": {
    "downloads": 184310,
    "likes": 141
@@ -20797,13 +20839,13 @@
   "2026-12-01": {
    "downloads": 166552,
    "likes": 142
+  },
+  "2026-12-02": {
+   "downloads": 167929,
+   "likes": 141
   }
  },
  "meta-llama/Llama-Prompt-Guard-2-22M": {
-  "2026-11-17": {
-   "downloads": 6788,
-   "likes": 91
-  },
   "2026-11-18": {
    "downloads": 6719,
    "likes": 91
@@ -20859,13 +20901,13 @@
   "2026-12-01": {
    "downloads": 9024,
    "likes": 103
+  },
+  "2026-12-02": {
+   "downloads": 8866,
+   "likes": 101
   }
  },
  "meta-llama/Llama-Prompt-Guard-2-86M": {
-  "2026-11-17": {
-   "downloads": 91061,
-   "likes": 391
-  },
   "2026-11-18": {
    "downloads": 89652,
    "likes": 395
@@ -20921,13 +20963,13 @@
   "2026-12-01": {
    "downloads": 97040,
    "likes": 435
+  },
+  "2026-12-02": {
+   "downloads": 102410,
+   "likes": 435
   }
  },
  "meta-llama/Meta-Llama-3-70B-Instruct": {
-  "2026-11-17": {
-   "downloads": 50517,
-   "likes": 1537
-  },
   "2026-11-18": {
    "downloads": 51475,
    "likes": 1536
@@ -20983,13 +21025,13 @@
   "2026-12-01": {
    "downloads": 51896,
    "likes": 1539
+  },
+  "2026-12-02": {
+   "downloads": 50870,
+   "likes": 1533
   }
  },
  "meta-llama/Meta-Llama-3-8B": {
-  "2026-11-17": {
-   "downloads": 103530,
-   "likes": 6803
-  },
   "2026-11-18": {
    "downloads": 103929,
    "likes": 6804
@@ -21045,13 +21087,13 @@
   "2026-12-01": {
    "downloads": 104786,
    "likes": 6830
+  },
+  "2026-12-02": {
+   "downloads": 106836,
+   "likes": 6740
   }
  },
  "meta-llama/Meta-Llama-3-8B-Instruct": {
-  "2026-11-17": {
-   "downloads": 426936,
-   "likes": 6168
-  },
   "2026-11-18": {
    "downloads": 426853,
    "likes": 6224
@@ -21107,13 +21149,13 @@
   "2026-12-01": {
    "downloads": 548518,
    "likes": 7005
+  },
+  "2026-12-02": {
+   "downloads": 553231,
+   "likes": 6584
   }
  },
  "meta-llama/Prompt-Guard-86M": {
-  "2026-11-17": {
-   "downloads": 995793,
-   "likes": 436
-  },
   "2026-11-18": {
    "downloads": 909910,
    "likes": 437
@@ -21169,13 +21211,13 @@
   "2026-12-01": {
    "downloads": 17359,
    "likes": 438
+  },
+  "2026-12-02": {
+   "downloads": 18284,
+   "likes": 436
   }
  },
  "microsoft/AesCode-32B": {
-  "2026-11-17": {
-   "downloads": 1555,
-   "likes": 59
-  },
   "2026-11-18": {
    "downloads": 1490,
    "likes": 59
@@ -21226,10 +21268,6 @@
   }
  },
  "microsoft/AesCode-8B": {
-  "2026-11-17": {
-   "downloads": 2121,
-   "likes": 81
-  },
   "2026-11-18": {
    "downloads": 2038,
    "likes": 81
@@ -21335,6 +21373,10 @@
   "2026-12-01": {
    "downloads": 9333,
    "likes": 412
+  },
+  "2026-12-02": {
+   "downloads": 9625,
+   "likes": 165
   }
  },
  "microsoft/Aion-1.0-Instruct-2.3B-ONNX-WebGPU": {
@@ -21393,6 +21435,10 @@
   "2026-12-01": {
    "downloads": 263,
    "likes": 16
+  },
+  "2026-12-02": {
+   "downloads": 274,
+   "likes": 15
   }
  },
  "microsoft/CogACT2-LIBERO": {
@@ -21411,6 +21457,10 @@
   "2026-12-01": {
    "downloads": 43,
    "likes": 0
+  },
+  "2026-12-02": {
+   "downloads": 53,
+   "likes": 0
   }
  },
  "microsoft/CogACT2-RoboDojo": {
@@ -21424,6 +21474,10 @@
   },
   "2026-12-01": {
    "downloads": 54,
+   "likes": 0
+  },
+  "2026-12-02": {
+   "downloads": 67,
    "likes": 0
   }
  },
@@ -21443,6 +21497,10 @@
   "2026-12-01": {
    "downloads": 32,
    "likes": 0
+  },
+  "2026-12-02": {
+   "downloads": 37,
+   "likes": 0
   }
  },
  "microsoft/CogACT2-RoboTwin-CleanRandom": {
@@ -21461,13 +21519,13 @@
   "2026-12-01": {
    "downloads": 30,
    "likes": 0
+  },
+  "2026-12-02": {
+   "downloads": 35,
+   "likes": 0
   }
  },
  "microsoft/Florence-2-base": {
-  "2026-11-17": {
-   "downloads": 18199012,
-   "likes": 440
-  },
   "2026-11-18": {
    "downloads": 18955772,
    "likes": 443
@@ -21523,13 +21581,13 @@
   "2026-12-01": {
    "downloads": 22477555,
    "likes": 450
+  },
+  "2026-12-02": {
+   "downloads": 21904186,
+   "likes": 420
   }
  },
  "microsoft/FrogNano-4B-2609": {
-  "2026-11-17": {
-   "downloads": 2135,
-   "likes": 187
-  },
   "2026-11-18": {
    "downloads": 2147,
    "likes": 187
@@ -21585,13 +21643,13 @@
   "2026-12-01": {
    "downloads": 2069,
    "likes": 193
+  },
+  "2026-12-02": {
+   "downloads": 2055,
+   "likes": 187
   }
  },
  "microsoft/Graphormer": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 14
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 14
@@ -21647,13 +21705,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 17
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 15
   }
  },
  "microsoft/Mage-VL-Cowork": {
-  "2026-11-17": {
-   "downloads": 5200,
-   "likes": 226
-  },
   "2026-11-18": {
    "downloads": 5340,
    "likes": 230
@@ -21709,19 +21767,13 @@
   "2026-12-01": {
    "downloads": 6294,
    "likes": 236
-  }
- },
- "microsoft/OmniParser-v2.0": {
-  "2026-11-17": {
-   "downloads": 3521,
-   "likes": 1377
+  },
+  "2026-12-02": {
+   "downloads": 6034,
+   "likes": 221
   }
  },
  "microsoft/OptiMind-RL": {
-  "2026-11-17": {
-   "downloads": 107,
-   "likes": 1
-  },
   "2026-11-18": {
    "downloads": 114,
    "likes": 1
@@ -21764,10 +21816,6 @@
   }
  },
  "microsoft/Sentiment-Analysis-7B": {
-  "2026-11-17": {
-   "downloads": 3206,
-   "likes": 34
-  },
   "2026-11-18": {
    "downloads": 3313,
    "likes": 34
@@ -21823,13 +21871,13 @@
   "2026-12-01": {
    "downloads": 2259,
    "likes": 39
+  },
+  "2026-12-02": {
+   "downloads": 2270,
+   "likes": 37
   }
  },
  "microsoft/UserLM-2.0": {
-  "2026-11-17": {
-   "downloads": 1273,
-   "likes": 16
-  },
   "2026-11-18": {
    "downloads": 1378,
    "likes": 16
@@ -21872,10 +21920,6 @@
   }
  },
  "microsoft/UserRepGen-4B": {
-  "2026-11-17": {
-   "downloads": 2331,
-   "likes": 28
-  },
   "2026-11-18": {
    "downloads": 2231,
    "likes": 28
@@ -21925,11 +21969,13 @@
    "likes": 31
   }
  },
+ "microsoft/VibeVoice-1.5B": {
+  "2026-12-02": {
+   "downloads": 148952,
+   "likes": 2509
+  }
+ },
  "microsoft/bioemu2": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 25
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 26
@@ -21979,17 +22025,7 @@
    "likes": 28
   }
  },
- "microsoft/colipri": {
-  "2026-11-17": {
-   "downloads": 4755,
-   "likes": 74
-  }
- },
  "microsoft/dit-base": {
-  "2026-11-17": {
-   "downloads": 11820,
-   "likes": 41
-  },
   "2026-11-18": {
    "downloads": 11952,
    "likes": 41
@@ -22040,10 +22076,6 @@
   }
  },
  "microsoft/dit-base-finetuned-rvlcdip": {
-  "2026-11-17": {
-   "downloads": 55691,
-   "likes": 47
-  },
   "2026-11-18": {
    "downloads": 52390,
    "likes": 47
@@ -22090,10 +22122,6 @@
   }
  },
  "microsoft/dit-large": {
-  "2026-11-17": {
-   "downloads": 2137,
-   "likes": 25
-  },
   "2026-11-18": {
    "downloads": 2188,
    "likes": 25
@@ -22144,10 +22172,6 @@
   }
  },
  "microsoft/dit-large-finetuned-rvlcdip": {
-  "2026-11-17": {
-   "downloads": 1045,
-   "likes": 18
-  },
   "2026-11-18": {
    "downloads": 1043,
    "likes": 18
@@ -22190,10 +22214,6 @@
   }
  },
  "microsoft/mdeberta-v3-base": {
-  "2026-11-17": {
-   "downloads": 5194354,
-   "likes": 264
-  },
   "2026-11-18": {
    "downloads": 5269395,
    "likes": 264
@@ -22249,13 +22269,13 @@
   "2026-12-01": {
    "downloads": 5586016,
    "likes": 268
+  },
+  "2026-12-02": {
+   "downloads": 5664978,
+   "likes": 247
   }
  },
  "microsoft/phi-2": {
-  "2026-11-17": {
-   "downloads": 177357,
-   "likes": 3537
-  },
   "2026-11-18": {
    "downloads": 174913,
    "likes": 3538
@@ -22311,13 +22331,13 @@
   "2026-12-01": {
    "downloads": 177317,
    "likes": 3542
+  },
+  "2026-12-02": {
+   "downloads": 178154,
+   "likes": 3475
   }
  },
  "microsoft/rho-fr3-duo": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 4
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 4
@@ -22371,15 +22391,15 @@
    "likes": 4
   },
   "2026-12-01": {
+   "downloads": 0,
+   "likes": 4
+  },
+  "2026-12-02": {
    "downloads": 0,
    "likes": 4
   }
  },
  "microsoft/rho-ur-ai-trainer": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 4
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 4
@@ -22433,15 +22453,15 @@
    "likes": 4
   },
   "2026-12-01": {
+   "downloads": 0,
+   "likes": 4
+  },
+  "2026-12-02": {
    "downloads": 0,
    "likes": 4
   }
  },
  "microsoft/rho-yam-box": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 8
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 8
@@ -22497,13 +22517,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 8
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 8
   }
  },
  "microsoft/scFM-dataselection": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 3
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 3
@@ -22561,6 +22581,10 @@
   "2026-12-01": {
    "downloads": 64009,
    "likes": 23
+  },
+  "2026-12-02": {
+   "downloads": 64497,
+   "likes": 14
   }
  },
  "microsoft/vermeer-B": {
@@ -22569,6 +22593,10 @@
    "likes": 3
   },
   "2026-12-01": {
+   "downloads": 0,
+   "likes": 3
+  },
+  "2026-12-02": {
    "downloads": 0,
    "likes": 3
   }
@@ -22581,6 +22609,10 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 2
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 2
   }
  },
  "microsoft/vermeer-L-AP": {
@@ -22589,6 +22621,10 @@
    "likes": 1
   },
   "2026-12-01": {
+   "downloads": 0,
+   "likes": 1
+  },
+  "2026-12-02": {
    "downloads": 0,
    "likes": 1
   }
@@ -22601,6 +22637,10 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 0
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 0
   }
  },
  "microsoft/vermeer-L-esm6B-multiscale": {
@@ -22611,6 +22651,10 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 0
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 0
   }
  },
  "microsoft/vermeer-XL": {
@@ -22619,6 +22663,10 @@
    "likes": 2
   },
   "2026-12-01": {
+   "downloads": 0,
+   "likes": 2
+  },
+  "2026-12-02": {
    "downloads": 0,
    "likes": 2
   }
@@ -22680,10 +22728,6 @@
   }
  },
  "mistralai/LIDstral-Arabic": {
-  "2026-11-17": {
-   "downloads": 105,
-   "likes": 29
-  },
   "2026-11-18": {
    "downloads": 101,
    "likes": 30
@@ -22710,10 +22754,6 @@
   }
  },
  "mistralai/Leanstral-1.5-119B-A6B": {
-  "2026-11-17": {
-   "downloads": 435,
-   "likes": 234
-  },
   "2026-11-18": {
    "downloads": 443,
    "likes": 234
@@ -22769,6 +22809,10 @@
   "2026-12-01": {
    "downloads": 832,
    "likes": 237
+  },
+  "2026-12-02": {
+   "downloads": 848,
+   "likes": 227
   }
  },
  "mistralai/Leanstral-2603": {
@@ -22803,6 +22847,10 @@
   "2026-12-01": {
    "downloads": 193,
    "likes": 183
+  },
+  "2026-12-02": {
+   "downloads": 191,
+   "likes": 172
   }
  },
  "mistralai/Ministral-3-14B-Instruct-2512": {
@@ -22837,6 +22885,10 @@
   "2026-12-01": {
    "downloads": 233631,
    "likes": 361
+  },
+  "2026-12-02": {
+   "downloads": 236606,
+   "likes": 349
   }
  },
  "mistralai/Ministral-3-14B-Instruct-2512-BF16": {
@@ -22871,6 +22923,10 @@
   "2026-12-01": {
    "downloads": 67180,
    "likes": 52
+  },
+  "2026-12-02": {
+   "downloads": 69816,
+   "likes": 34
   }
  },
  "mistralai/Ministral-3-14B-Reasoning-2512": {
@@ -22905,6 +22961,10 @@
   "2026-12-01": {
    "downloads": 276828,
    "likes": 176
+  },
+  "2026-12-02": {
+   "downloads": 273584,
+   "likes": 162
   }
  },
  "mistralai/Ministral-3-3B-Instruct-2512": {
@@ -22939,6 +22999,10 @@
   "2026-12-01": {
    "downloads": 82762,
    "likes": 318
+  },
+  "2026-12-02": {
+   "downloads": 84532,
+   "likes": 305
   }
  },
  "mistralai/Ministral-3-3B-Instruct-2512-BF16": {
@@ -22973,6 +23037,10 @@
   "2026-12-01": {
    "downloads": 43829,
    "likes": 50
+  },
+  "2026-12-02": {
+   "downloads": 43853,
+   "likes": 38
   }
  },
  "mistralai/Ministral-3-3B-Reasoning-2512": {
@@ -23007,13 +23075,13 @@
   "2026-12-01": {
    "downloads": 14183,
    "likes": 143
+  },
+  "2026-12-02": {
+   "downloads": 14702,
+   "likes": 127
   }
  },
  "mistralai/Ministral-3-8B-Instruct-2512": {
-  "2026-11-17": {
-   "downloads": 93286,
-   "likes": 241
-  },
   "2026-11-18": {
    "downloads": 90699,
    "likes": 241
@@ -23069,13 +23137,13 @@
   "2026-12-01": {
    "downloads": 54993,
    "likes": 247
+  },
+  "2026-12-02": {
+   "downloads": 63102,
+   "likes": 227
   }
  },
  "mistralai/Ministral-3-8B-Instruct-2512-BF16": {
-  "2026-11-17": {
-   "downloads": 48549,
-   "likes": 44
-  },
   "2026-11-18": {
    "downloads": 48350,
    "likes": 44
@@ -23131,13 +23199,13 @@
   "2026-12-01": {
    "downloads": 57331,
    "likes": 44
+  },
+  "2026-12-02": {
+   "downloads": 59473,
+   "likes": 29
   }
  },
  "mistralai/Ministral-3-8B-Reasoning-2512": {
-  "2026-11-17": {
-   "downloads": 14406,
-   "likes": 121
-  },
   "2026-11-18": {
    "downloads": 14479,
    "likes": 121
@@ -23193,13 +23261,13 @@
   "2026-12-01": {
    "downloads": 11354,
    "likes": 122
+  },
+  "2026-12-02": {
+   "downloads": 11261,
+   "likes": 113
   }
  },
  "mistralai/Mistral-7B-Instruct-v0.2": {
-  "2026-11-17": {
-   "downloads": 1132028,
-   "likes": 3282
-  },
   "2026-11-18": {
    "downloads": 1099117,
    "likes": 3283
@@ -23255,13 +23323,13 @@
   "2026-12-01": {
    "downloads": 879643,
    "likes": 3286
+  },
+  "2026-12-02": {
+   "downloads": 867776,
+   "likes": 3203
   }
  },
  "mistralai/Mistral-7B-Instruct-v0.3": {
-  "2026-11-17": {
-   "downloads": 1822547,
-   "likes": 3843
-  },
   "2026-11-18": {
    "downloads": 1815664,
    "likes": 3844
@@ -23317,13 +23385,13 @@
   "2026-12-01": {
    "downloads": 1682246,
    "likes": 3857
+  },
+  "2026-12-02": {
+   "downloads": 1659218,
+   "likes": 2871
   }
  },
  "mistralai/Mistral-7B-v0.1": {
-  "2026-11-17": {
-   "downloads": 440810,
-   "likes": 4233
-  },
   "2026-11-18": {
    "downloads": 437430,
    "likes": 4234
@@ -23379,13 +23447,13 @@
   "2026-12-01": {
    "downloads": 319883,
    "likes": 4242
+  },
+  "2026-12-02": {
+   "downloads": 310995,
+   "likes": 4142
   }
  },
  "mistralai/Mistral-Large-3-675B-Instruct-2512": {
-  "2026-11-17": {
-   "downloads": 2752,
-   "likes": 260
-  },
   "2026-11-18": {
    "downloads": 2749,
    "likes": 260
@@ -23412,10 +23480,6 @@
   }
  },
  "mistralai/Mistral-Large-3-675B-Instruct-2512-Eagle": {
-  "2026-11-17": {
-   "downloads": 220,
-   "likes": 43
-  },
   "2026-11-18": {
    "downloads": 213,
    "likes": 43
@@ -23471,13 +23535,13 @@
   "2026-12-01": {
    "downloads": 299,
    "likes": 43
+  },
+  "2026-12-02": {
+   "downloads": 302,
+   "likes": 31
   }
  },
  "mistralai/Mistral-Large-3-675B-Instruct-2512-NVFP4": {
-  "2026-11-17": {
-   "downloads": 4609,
-   "likes": 97
-  },
   "2026-11-18": {
    "downloads": 4735,
    "likes": 97
@@ -23533,13 +23597,13 @@
   "2026-12-01": {
    "downloads": 6322,
    "likes": 97
+  },
+  "2026-12-02": {
+   "downloads": 6440,
+   "likes": 83
   }
  },
  "mistralai/Mistral-Large-4-1T-A52B": {
-  "2026-11-17": {
-   "downloads": 18004,
-   "likes": 1667
-  },
   "2026-11-18": {
    "downloads": 18730,
    "likes": 1670
@@ -23595,13 +23659,13 @@
   "2026-12-01": {
    "downloads": 21864,
    "likes": 1699
+  },
+  "2026-12-02": {
+   "downloads": 21712,
+   "likes": 1674
   }
  },
  "mistralai/Mistral-Large-4-1T-A52B-NVFP4": {
-  "2026-11-17": {
-   "downloads": 1627,
-   "likes": 75
-  },
   "2026-11-18": {
    "downloads": 1679,
    "likes": 75
@@ -23628,10 +23692,6 @@
   }
  },
  "mistralai/Mistral-Medium-3.5-128B": {
-  "2026-11-17": {
-   "downloads": 14349,
-   "likes": 497
-  },
   "2026-11-18": {
    "downloads": 14274,
    "likes": 497
@@ -23687,6 +23747,10 @@
   "2026-12-01": {
    "downloads": 13715,
    "likes": 501
+  },
+  "2026-12-02": {
+   "downloads": 13994,
+   "likes": 483
   }
  },
  "mistralai/Mistral-Multimodal-Embed-1B": {
@@ -23697,13 +23761,13 @@
   "2026-12-01": {
    "downloads": 932,
    "likes": 233
+  },
+  "2026-12-02": {
+   "downloads": 3636,
+   "likes": 284
   }
  },
  "mistralai/Mistral-Small-4-119B-2603": {
-  "2026-11-17": {
-   "downloads": 32249,
-   "likes": 479
-  },
   "2026-11-18": {
    "downloads": 32544,
    "likes": 480
@@ -23759,13 +23823,13 @@
   "2026-12-01": {
    "downloads": 24743,
    "likes": 497
+  },
+  "2026-12-02": {
+   "downloads": 25003,
+   "likes": 485
   }
  },
  "mistralai/Mistral-Small-4-119B-2603-NVFP4": {
-  "2026-11-17": {
-   "downloads": 2985,
-   "likes": 167
-  },
   "2026-11-18": {
    "downloads": 2919,
    "likes": 167
@@ -23821,13 +23885,13 @@
   "2026-12-01": {
    "downloads": 2904,
    "likes": 168
+  },
+  "2026-12-02": {
+   "downloads": 2950,
+   "likes": 154
   }
  },
  "mistralai/Mistral-Small-4-119B-2603-eagle": {
-  "2026-11-17": {
-   "downloads": 795,
-   "likes": 79
-  },
   "2026-11-18": {
    "downloads": 800,
    "likes": 79
@@ -23883,13 +23947,13 @@
   "2026-12-01": {
    "downloads": 496,
    "likes": 80
+  },
+  "2026-12-02": {
+   "downloads": 506,
+   "likes": 71
   }
  },
  "mistralai/Mixtral-8x7B-Instruct-v0.1": {
-  "2026-11-17": {
-   "downloads": 325331,
-   "likes": 4781
-  },
   "2026-11-18": {
    "downloads": 324638,
    "likes": 4781
@@ -23945,13 +24009,13 @@
   "2026-12-01": {
    "downloads": 296463,
    "likes": 4783
+  },
+  "2026-12-02": {
+   "downloads": 293562,
+   "likes": 4700
   }
  },
  "mistralai/Shieldstral-1.0-3B": {
-  "2026-11-17": {
-   "downloads": 92475,
-   "likes": 314
-  },
   "2026-11-18": {
    "downloads": 98586,
    "likes": 315
@@ -23978,10 +24042,6 @@
   }
  },
  "mistralai/Timestral-123M": {
-  "2026-11-17": {
-   "downloads": 9756,
-   "likes": 47
-  },
   "2026-11-18": {
    "downloads": 9595,
    "likes": 47
@@ -24008,10 +24068,6 @@
   }
  },
  "mistralai/Timestral-209M": {
-  "2026-11-17": {
-   "downloads": 31857,
-   "likes": 496
-  },
   "2026-11-18": {
    "downloads": 31421,
    "likes": 497
@@ -24038,10 +24094,6 @@
   }
  },
  "mistralai/Timestral-28M": {
-  "2026-11-17": {
-   "downloads": 19850,
-   "likes": 55
-  },
   "2026-11-18": {
    "downloads": 19208,
    "likes": 56
@@ -24068,10 +24120,6 @@
   }
  },
  "mistralai/Timestral-5M": {
-  "2026-11-17": {
-   "downloads": 13624,
-   "likes": 88
-  },
   "2026-11-18": {
    "downloads": 13224,
    "likes": 88
@@ -24098,10 +24146,6 @@
   }
  },
  "mistralai/Voxtral-Mini-4B-Realtime-Arabic": {
-  "2026-11-17": {
-   "downloads": 2442,
-   "likes": 56
-  },
   "2026-11-18": {
    "downloads": 2399,
    "likes": 56
@@ -24129,6 +24173,10 @@
   "2026-12-01": {
    "downloads": 2246,
    "likes": 56
+  },
+  "2026-12-02": {
+   "downloads": 2401,
+   "likes": 54
   }
  },
  "mlx-community/Inkling-2-Mini-oQ4e-mtp": {
@@ -24138,10 +24186,6 @@
   }
  },
  "moonshotai/Kimi-Audio-7B": {
-  "2026-11-17": {
-   "downloads": 398,
-   "likes": 99
-  },
   "2026-11-18": {
    "downloads": 416,
    "likes": 99
@@ -24197,13 +24241,13 @@
   "2026-12-01": {
    "downloads": 558,
    "likes": 99
+  },
+  "2026-12-02": {
+   "downloads": 555,
+   "likes": 99
   }
  },
  "moonshotai/Kimi-Audio-7B-Instruct": {
-  "2026-11-17": {
-   "downloads": 6285,
-   "likes": 422
-  },
   "2026-11-18": {
    "downloads": 6399,
    "likes": 422
@@ -24259,13 +24303,13 @@
   "2026-12-01": {
    "downloads": 7795,
    "likes": 422
+  },
+  "2026-12-02": {
+   "downloads": 7880,
+   "likes": 422
   }
  },
  "moonshotai/Kimi-Dev-72B": {
-  "2026-11-17": {
-   "downloads": 3522,
-   "likes": 394
-  },
   "2026-11-18": {
    "downloads": 3605,
    "likes": 394
@@ -24321,13 +24365,13 @@
   "2026-12-01": {
    "downloads": 3889,
    "likes": 393
+  },
+  "2026-12-02": {
+   "downloads": 3873,
+   "likes": 393
   }
  },
  "moonshotai/Kimi-K2-Base": {
-  "2026-11-17": {
-   "downloads": 14155,
-   "likes": 306
-  },
   "2026-11-18": {
    "downloads": 14053,
    "likes": 306
@@ -24383,13 +24427,13 @@
   "2026-12-01": {
    "downloads": 10469,
    "likes": 306
+  },
+  "2026-12-02": {
+   "downloads": 10853,
+   "likes": 306
   }
  },
  "moonshotai/Kimi-K2-Instruct": {
-  "2026-11-17": {
-   "downloads": 252148,
-   "likes": 3007
-  },
   "2026-11-18": {
    "downloads": 238408,
    "likes": 3008
@@ -24445,13 +24489,13 @@
   "2026-12-01": {
    "downloads": 199141,
    "likes": 3009
+  },
+  "2026-12-02": {
+   "downloads": 196660,
+   "likes": 2369
   }
  },
  "moonshotai/Kimi-K2-Instruct-0905": {
-  "2026-11-17": {
-   "downloads": 9786,
-   "likes": 790
-  },
   "2026-11-18": {
    "downloads": 9981,
    "likes": 790
@@ -24507,13 +24551,13 @@
   "2026-12-01": {
    "downloads": 11696,
    "likes": 790
+  },
+  "2026-12-02": {
+   "downloads": 12418,
+   "likes": 778
   }
  },
  "moonshotai/Kimi-K2-Thinking": {
-  "2026-11-17": {
-   "downloads": 56474,
-   "likes": 1733
-  },
   "2026-11-18": {
    "downloads": 57821,
    "likes": 1733
@@ -24569,13 +24613,13 @@
   "2026-12-01": {
    "downloads": 65257,
    "likes": 1736
+  },
+  "2026-12-02": {
+   "downloads": 65557,
+   "likes": 1717
   }
  },
  "moonshotai/Kimi-K2.5": {
-  "2026-11-17": {
-   "downloads": 394652,
-   "likes": 2901
-  },
   "2026-11-18": {
    "downloads": 394729,
    "likes": 2902
@@ -24631,13 +24675,13 @@
   "2026-12-01": {
    "downloads": 263721,
    "likes": 2903
+  },
+  "2026-12-02": {
+   "downloads": 267062,
+   "likes": 2571
   }
  },
  "moonshotai/Kimi-K2.6": {
-  "2026-11-17": {
-   "downloads": 202699,
-   "likes": 1646
-  },
   "2026-11-18": {
    "downloads": 202327,
    "likes": 1646
@@ -24693,13 +24737,13 @@
   "2026-12-01": {
    "downloads": 138328,
    "likes": 1650
+  },
+  "2026-12-02": {
+   "downloads": 137949,
+   "likes": 1630
   }
  },
  "moonshotai/Kimi-K2.7-Code": {
-  "2026-11-17": {
-   "downloads": 319980,
-   "likes": 1431
-  },
   "2026-11-18": {
    "downloads": 321934,
    "likes": 1431
@@ -24755,13 +24799,13 @@
   "2026-12-01": {
    "downloads": 329653,
    "likes": 1434
+  },
+  "2026-12-02": {
+   "downloads": 328763,
+   "likes": 1417
   }
  },
  "moonshotai/Kimi-K3": {
-  "2026-11-17": {
-   "downloads": 768904,
-   "likes": 11998
-  },
   "2026-11-18": {
    "downloads": 765836,
    "likes": 12002
@@ -24817,13 +24861,13 @@
   "2026-12-01": {
    "downloads": 518423,
    "likes": 12044
+  },
+  "2026-12-02": {
+   "downloads": 498303,
+   "likes": 11894
   }
  },
  "moonshotai/Kimi-K3.1-Pro": {
-  "2026-11-17": {
-   "downloads": 53224,
-   "likes": 2193
-  },
   "2026-11-18": {
    "downloads": 56970,
    "likes": 2229
@@ -24879,13 +24923,13 @@
   "2026-12-01": {
    "downloads": 134523,
    "likes": 2694
+  },
+  "2026-12-02": {
+   "downloads": 138833,
+   "likes": 1767
   }
  },
  "moonshotai/Kimi-Linear-48B-A3B-Base": {
-  "2026-11-17": {
-   "downloads": 1813,
-   "likes": 85
-  },
   "2026-11-18": {
    "downloads": 1806,
    "likes": 85
@@ -24941,13 +24985,13 @@
   "2026-12-01": {
    "downloads": 2526,
    "likes": 85
+  },
+  "2026-12-02": {
+   "downloads": 2832,
+   "likes": 85
   }
  },
  "moonshotai/Kimi-Linear-48B-A3B-Instruct": {
-  "2026-11-17": {
-   "downloads": 47961,
-   "likes": 618
-  },
   "2026-11-18": {
    "downloads": 45374,
    "likes": 618
@@ -25003,13 +25047,13 @@
   "2026-12-01": {
    "downloads": 31963,
    "likes": 619
+  },
+  "2026-12-02": {
+   "downloads": 31715,
+   "likes": 618
   }
  },
  "moonshotai/Kimi-VL-A3B-Instruct": {
-  "2026-11-17": {
-   "downloads": 38648,
-   "likes": 286
-  },
   "2026-11-18": {
    "downloads": 36849,
    "likes": 286
@@ -25065,13 +25109,13 @@
   "2026-12-01": {
    "downloads": 21820,
    "likes": 287
+  },
+  "2026-12-02": {
+   "downloads": 21980,
+   "likes": 287
   }
  },
  "moonshotai/Kimi-VL-A3B-Thinking": {
-  "2026-11-17": {
-   "downloads": 9039,
-   "likes": 459
-  },
   "2026-11-18": {
    "downloads": 9275,
    "likes": 459
@@ -25127,13 +25171,13 @@
   "2026-12-01": {
    "downloads": 10535,
    "likes": 459
+  },
+  "2026-12-02": {
+   "downloads": 10522,
+   "likes": 459
   }
  },
  "moonshotai/Kimi-VL-A3B-Thinking-2506": {
-  "2026-11-17": {
-   "downloads": 12618,
-   "likes": 390
-  },
   "2026-11-18": {
    "downloads": 12964,
    "likes": 391
@@ -25189,13 +25233,13 @@
   "2026-12-01": {
    "downloads": 18073,
    "likes": 392
+  },
+  "2026-12-02": {
+   "downloads": 18820,
+   "likes": 392
   }
  },
  "moonshotai/MoonViT-SO-400M": {
-  "2026-11-17": {
-   "downloads": 757,
-   "likes": 99
-  },
   "2026-11-18": {
    "downloads": 749,
    "likes": 99
@@ -25251,13 +25295,13 @@
   "2026-12-01": {
    "downloads": 720,
    "likes": 99
+  },
+  "2026-12-02": {
+   "downloads": 693,
+   "likes": 99
   }
  },
  "moonshotai/Moonlight-16B-A3B": {
-  "2026-11-17": {
-   "downloads": 13171,
-   "likes": 118
-  },
   "2026-11-18": {
    "downloads": 12928,
    "likes": 118
@@ -25313,13 +25357,13 @@
   "2026-12-01": {
    "downloads": 10485,
    "likes": 120
+  },
+  "2026-12-02": {
+   "downloads": 10359,
+   "likes": 120
   }
  },
  "moonshotai/Moonlight-16B-A3B-Instruct": {
-  "2026-11-17": {
-   "downloads": 34994,
-   "likes": 211
-  },
   "2026-11-18": {
    "downloads": 34796,
    "likes": 211
@@ -25375,6 +25419,10 @@
   "2026-12-01": {
    "downloads": 27871,
    "likes": 211
+  },
+  "2026-12-02": {
+   "downloads": 27812,
+   "likes": 211
   }
  },
  "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF": {
@@ -25384,10 +25432,6 @@
   }
  },
  "n4ze3m/tiny-voca": {
-  "2026-11-17": {
-   "downloads": 3042,
-   "likes": 229
-  },
   "2026-11-18": {
    "downloads": 4430,
    "likes": 284
@@ -25414,10 +25458,6 @@
   }
  },
  "nari-labs/Dia-1.6B": {
-  "2026-11-17": {
-   "downloads": 5035,
-   "likes": 2938
-  },
   "2026-11-18": {
    "downloads": 4944,
    "likes": 2939
@@ -25473,13 +25513,13 @@
   "2026-12-01": {
    "downloads": 4582,
    "likes": 2942
+  },
+  "2026-12-02": {
+   "downloads": 4533,
+   "likes": 2877
   }
  },
  "nari-labs/Dia-1.6B-0626": {
-  "2026-11-17": {
-   "downloads": 23978,
-   "likes": 135
-  },
   "2026-11-18": {
    "downloads": 24237,
    "likes": 135
@@ -25535,13 +25575,13 @@
   "2026-12-01": {
    "downloads": 22920,
    "likes": 137
+  },
+  "2026-12-02": {
+   "downloads": 26070,
+   "likes": 135
   }
  },
  "nari-labs/Dia2-1B": {
-  "2026-11-17": {
-   "downloads": 2156,
-   "likes": 27
-  },
   "2026-11-18": {
    "downloads": 2263,
    "likes": 27
@@ -25597,13 +25637,13 @@
   "2026-12-01": {
    "downloads": 2390,
    "likes": 28
+  },
+  "2026-12-02": {
+   "downloads": 2341,
+   "likes": 28
   }
  },
  "nari-labs/Dia2-2B": {
-  "2026-11-17": {
-   "downloads": 6780,
-   "likes": 189
-  },
   "2026-11-18": {
    "downloads": 6651,
    "likes": 189
@@ -25659,6 +25699,10 @@
   "2026-12-01": {
    "downloads": 6720,
    "likes": 192
+  },
+  "2026-12-02": {
+   "downloads": 6727,
+   "likes": 192
   }
  },
  "nari-labs/Qwen3.8-27B-NariQ-GGUF": {
@@ -25709,6 +25753,10 @@
   "2026-12-01": {
    "downloads": 61486,
    "likes": 380
+  },
+  "2026-12-02": {
+   "downloads": 64548,
+   "likes": 252
   }
  },
  "nokeepai/Inkling-2-Mini-Unbound": {
@@ -25724,10 +25772,6 @@
   }
  },
  "nomic-ai/nomic-embed-text-v1.5": {
-  "2026-11-17": {
-   "downloads": 11551104,
-   "likes": 995
-  },
   "2026-11-18": {
    "downloads": 11521318,
    "likes": 996
@@ -25783,12 +25827,10 @@
   "2026-12-01": {
    "downloads": 10773892,
    "likes": 999
-  }
- },
- "nvidia/Alpamayo2-Edge": {
-  "2026-11-17": {
-   "downloads": 2118,
-   "likes": 86
+  },
+  "2026-12-02": {
+   "downloads": 10605828,
+   "likes": 912
   }
  },
  "nvidia/Alpamayo2-Super": {
@@ -25799,6 +25841,10 @@
   "2026-12-01": {
    "downloads": 20639,
    "likes": 173
+  },
+  "2026-12-02": {
+   "downloads": 20382,
+   "likes": 171
   }
  },
  "nvidia/BioReason-Pro-2-9B-RL": {
@@ -25923,6 +25969,10 @@
   "2026-12-01": {
    "downloads": 198,
    "likes": 3
+  },
+  "2026-12-02": {
+   "downloads": 461,
+   "likes": 6
   }
  },
  "nvidia/CodonFM-Encodon-5B-v1": {
@@ -25933,13 +25983,13 @@
   "2026-12-01": {
    "downloads": 316,
    "likes": 5
+  },
+  "2026-12-02": {
+   "downloads": 588,
+   "likes": 6
   }
  },
  "nvidia/Cosmos3-Edge": {
-  "2026-11-17": {
-   "downloads": 47102,
-   "likes": 243
-  },
   "2026-11-18": {
    "downloads": 44344,
    "likes": 243
@@ -25950,10 +26000,6 @@
   }
  },
  "nvidia/Cosmos3-Edge-FP8": {
-  "2026-11-17": {
-   "downloads": 322,
-   "likes": 2
-  },
   "2026-11-18": {
    "downloads": 361,
    "likes": 2
@@ -25964,20 +26010,12 @@
   }
  },
  "nvidia/Cosmos3-Nano": {
-  "2026-11-17": {
-   "downloads": 2254219,
-   "likes": 423
-  },
   "2026-11-18": {
    "downloads": 2345534,
    "likes": 424
   }
  },
  "nvidia/Cosmos3-Nano-FP8": {
-  "2026-11-17": {
-   "downloads": 365,
-   "likes": 1
-  },
   "2026-11-18": {
    "downloads": 392,
    "likes": 1
@@ -26071,17 +26109,29 @@
    "likes": 23
   }
  },
+ "nvidia/Ising-Decoder-ColorCode-Experimental-Ultra": {
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 1
+  }
+ },
+ "nvidia/Ising-Decoder-SurfaceCode-Experimental-Ultra": {
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 1
+  }
+ },
  "nvidia/Kumo-Anomaly": {
   "2026-12-01": {
    "downloads": 0,
    "likes": 24
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 25
   }
  },
  "nvidia/Llama-3.2-1B-Qwen3.8-27B-Draft": {
-  "2026-11-17": {
-   "downloads": 8,
-   "likes": 0
-  },
   "2026-11-18": {
    "downloads": 144,
    "likes": 2
@@ -26132,10 +26182,6 @@
   }
  },
  "nvidia/LocateAnything-3B": {
-  "2026-11-17": {
-   "downloads": 32607,
-   "likes": 3190
-  },
   "2026-11-18": {
    "downloads": 32250,
    "likes": 3193
@@ -26191,6 +26237,10 @@
   "2026-12-01": {
    "downloads": 26077,
    "likes": 3209
+  },
+  "2026-12-02": {
+   "downloads": 25383,
+   "likes": 3197
   }
  },
  "nvidia/MiMo-V2.6-Flash-RL-NVFP4": {
@@ -26254,10 +26304,6 @@
   }
  },
  "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB": {
-  "2026-11-17": {
-   "downloads": 157536,
-   "likes": 482
-  },
   "2026-11-18": {
    "downloads": 163423,
    "likes": 553
@@ -26316,10 +26362,6 @@
   }
  },
  "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4": {
-  "2026-11-17": {
-   "downloads": 113500,
-   "likes": 285
-  },
   "2026-11-18": {
    "downloads": 117041,
    "likes": 286
@@ -26354,10 +26396,6 @@
   }
  },
  "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B": {
-  "2026-11-17": {
-   "downloads": 85203,
-   "likes": 3395
-  },
   "2026-11-18": {
    "downloads": 87673,
    "likes": 3399
@@ -26418,10 +26456,6 @@
   }
  },
  "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16": {
-  "2026-11-17": {
-   "downloads": 15210,
-   "likes": 265
-  },
   "2026-11-18": {
    "downloads": 14787,
    "likes": 267
@@ -26448,10 +26482,6 @@
   }
  },
  "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-MXFP8": {
-  "2026-11-17": {
-   "downloads": 2305,
-   "likes": 9
-  },
   "2026-11-18": {
    "downloads": 2206,
    "likes": 10
@@ -26478,10 +26508,6 @@
   }
  },
  "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-NVFP4": {
-  "2026-11-17": {
-   "downloads": 30871,
-   "likes": 28
-  },
   "2026-11-18": {
    "downloads": 34932,
    "likes": 29
@@ -26507,6 +26533,24 @@
    "likes": 33
   }
  },
+ "nvidia/Nemotron-3.5-Embed-1B-BF16": {
+  "2026-12-02": {
+   "downloads": 33929,
+   "likes": 74
+  }
+ },
+ "nvidia/Nemotron-3.5-Embed-1B-NVFP4": {
+  "2026-12-02": {
+   "downloads": 2731,
+   "likes": 27
+  }
+ },
+ "nvidia/Nemotron-3.5-Embed-8B-BF16": {
+  "2026-12-02": {
+   "downloads": 22084,
+   "likes": 45
+  }
+ },
  "nvidia/Nemotron-3.5-Embed-8B-NVFP4": {
   "2026-11-30": {
    "downloads": 1726,
@@ -26515,13 +26559,13 @@
   "2026-12-01": {
    "downloads": 2182,
    "likes": 4
+  },
+  "2026-12-02": {
+   "downloads": 2519,
+   "likes": 6
   }
  },
  "nvidia/Nemotron-3.5-Parse": {
-  "2026-11-17": {
-   "downloads": 26121,
-   "likes": 169
-  },
   "2026-11-18": {
    "downloads": 26490,
    "likes": 171
@@ -26581,6 +26625,10 @@
   "2026-12-01": {
    "downloads": 346,
    "likes": 4
+  },
+  "2026-12-02": {
+   "downloads": 435,
+   "likes": 4
   }
  },
  "nvidia/Nemotron-3.5-Rerank-8B-BF16": {
@@ -26615,6 +26663,10 @@
   "2026-12-01": {
    "downloads": 18019,
    "likes": 59
+  },
+  "2026-12-02": {
+   "downloads": 18815,
+   "likes": 59
   }
  },
  "nvidia/Nemotron-3.5-Rerank-8B-NVFP4": {
@@ -26625,6 +26677,28 @@
   "2026-12-01": {
    "downloads": 241,
    "likes": 4
+  },
+  "2026-12-02": {
+   "downloads": 414,
+   "likes": 5
+  }
+ },
+ "nvidia/Nemotron-4-340B-Base": {
+  "2026-12-02": {
+   "downloads": 606,
+   "likes": 152
+  }
+ },
+ "nvidia/Nemotron-4-340B-Instruct": {
+  "2026-12-02": {
+   "downloads": 436,
+   "likes": 698
+  }
+ },
+ "nvidia/Nemotron-4-340B-Reward": {
+  "2026-12-02": {
+   "downloads": 74,
+   "likes": 129
   }
  },
  "nvidia/Nemotron-Labs-Image-30B-A3B": {
@@ -26655,13 +26729,13 @@
   "2026-12-01": {
    "downloads": 3190,
    "likes": 562
+  },
+  "2026-12-02": {
+   "downloads": 3488,
+   "likes": 452
   }
  },
  "nvidia/Nemotron-Labs-Sigma-3B": {
-  "2026-11-17": {
-   "downloads": 176,
-   "likes": 1
-  },
   "2026-11-18": {
    "downloads": 231,
    "likes": 1
@@ -26692,10 +26766,6 @@
   }
  },
  "nvidia/Nemotron-Labs-Sigma-3B-instruct": {
-  "2026-11-17": {
-   "downloads": 288,
-   "likes": 2
-  },
   "2026-11-18": {
    "downloads": 570,
    "likes": 2
@@ -26726,10 +26796,6 @@
   }
  },
  "nvidia/Nemotron-Labs-Sigma-8B": {
-  "2026-11-17": {
-   "downloads": 246,
-   "likes": 5
-  },
   "2026-11-18": {
    "downloads": 392,
    "likes": 6
@@ -26760,10 +26826,6 @@
   }
  },
  "nvidia/Nemotron-Labs-Sigma-8B-instruct": {
-  "2026-11-17": {
-   "downloads": 120,
-   "likes": 5
-  },
   "2026-11-18": {
    "downloads": 229,
    "likes": 5
@@ -26798,10 +26860,6 @@
   }
  },
  "nvidia/Qwen3.5-0.8B-Qwen3.8-27B-Draft": {
-  "2026-11-17": {
-   "downloads": 7,
-   "likes": 0
-  },
   "2026-11-18": {
    "downloads": 157,
    "likes": 2
@@ -26852,10 +26910,6 @@
   }
  },
  "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft": {
-  "2026-11-17": {
-   "downloads": 8,
-   "likes": 5
-  },
   "2026-11-18": {
    "downloads": 290,
    "likes": 59
@@ -26890,10 +26944,6 @@
   }
  },
  "nvidia/Qwen3.6-35B-A3B-NVFP4": {
-  "2026-11-17": {
-   "downloads": 4199229,
-   "likes": 683
-  },
   "2026-11-18": {
    "downloads": 4147961,
    "likes": 686
@@ -26961,17 +27011,7 @@
    "likes": 112
   }
  },
- "nvidia/Qwen3.8-Flash-Next-NVFP4-QAD": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 33
-  }
- },
  "nvidia/RFD4-Proteina": {
-  "2026-11-17": {
-   "downloads": 16381,
-   "likes": 47
-  },
   "2026-11-18": {
    "downloads": 18577,
    "likes": 47
@@ -27039,6 +27079,12 @@
    "likes": 35
   }
  },
+ "nvidia/asenavln-4b": {
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 0
+  }
+ },
  "nvidia/c-fast-foundationstereo": {
   "2026-11-24": {
    "downloads": 0,
@@ -27081,13 +27127,13 @@
   "2026-12-01": {
    "downloads": 148,
    "likes": 9
+  },
+  "2026-12-02": {
+   "downloads": 142,
+   "likes": 9
   }
  },
  "nvidia/dvlt": {
-  "2026-11-17": {
-   "downloads": 622,
-   "likes": 72
-  },
   "2026-11-18": {
    "downloads": 642,
    "likes": 72
@@ -27113,6 +27159,12 @@
    "likes": 73
   }
  },
+ "nvidia/healda-v2": {
+  "2026-12-02": {
+   "downloads": 135,
+   "likes": 1
+  }
+ },
  "nvidia/llama-embed-nemotron-8b": {
   "2026-11-30": {
    "downloads": 10831,
@@ -27124,10 +27176,6 @@
   }
  },
  "nvidia/nemotron-labs-audio-visual-flamingo-hf": {
-  "2026-11-17": {
-   "downloads": 688,
-   "likes": 22
-  },
   "2026-11-18": {
    "downloads": 703,
    "likes": 24
@@ -27220,10 +27268,6 @@
   }
  },
  "nvidia/personaplex-7b-v1": {
-  "2026-11-17": {
-   "downloads": 297294,
-   "likes": 2996
-  },
   "2026-11-18": {
    "downloads": 307397,
    "likes": 2999
@@ -27279,13 +27323,13 @@
   "2026-12-01": {
    "downloads": 315526,
    "likes": 3048
+  },
+  "2026-12-02": {
+   "downloads": 322363,
+   "likes": 3037
   }
  },
  "openai-community/gpt2": {
-  "2026-11-17": {
-   "downloads": 34373187,
-   "likes": 3946
-  },
   "2026-11-18": {
    "downloads": 34439416,
    "likes": 3949
@@ -27341,13 +27385,13 @@
   "2026-12-01": {
    "downloads": 30356318,
    "likes": 4383
+  },
+  "2026-12-02": {
+   "downloads": 30598102,
+   "likes": 3772
   }
  },
  "openai/circuit-sparsity": {
-  "2026-11-17": {
-   "downloads": 1762,
-   "likes": 221
-  },
   "2026-11-18": {
    "downloads": 1718,
    "likes": 221
@@ -27403,13 +27447,13 @@
   "2026-12-01": {
    "downloads": 1728,
    "likes": 221
+  },
+  "2026-12-02": {
+   "downloads": 1745,
+   "likes": 209
   }
  },
  "openai/clip-vit-base-patch32": {
-  "2026-11-17": {
-   "downloads": 17636658,
-   "likes": 1286
-  },
   "2026-11-18": {
    "downloads": 17606629,
    "likes": 1288
@@ -27465,13 +27509,13 @@
   "2026-12-01": {
    "downloads": 16470351,
    "likes": 1294
+  },
+  "2026-12-02": {
+   "downloads": 16470383,
+   "likes": 1053
   }
  },
  "openai/clip-vit-large-patch14": {
-  "2026-11-17": {
-   "downloads": 8311541,
-   "likes": 2146
-  },
   "2026-11-18": {
    "downloads": 8342425,
    "likes": 2147
@@ -27527,13 +27571,13 @@
   "2026-12-01": {
    "downloads": 8246085,
    "likes": 2155
+  },
+  "2026-12-02": {
+   "downloads": 8246064,
+   "likes": 2056
   }
  },
  "openai/gpt-oss-120b": {
-  "2026-11-17": {
-   "downloads": 2416070,
-   "likes": 5534
-  },
   "2026-11-18": {
    "downloads": 2417172,
    "likes": 5541
@@ -27589,13 +27633,13 @@
   "2026-12-01": {
    "downloads": 2205931,
    "likes": 5587
+  },
+  "2026-12-02": {
+   "downloads": 2156882,
+   "likes": 5454
   }
  },
  "openai/gpt-oss-20b": {
-  "2026-11-17": {
-   "downloads": 5596946,
-   "likes": 5324
-  },
   "2026-11-18": {
    "downloads": 5576861,
    "likes": 5327
@@ -27651,13 +27695,13 @@
   "2026-12-01": {
    "downloads": 5188235,
    "likes": 5386
+  },
+  "2026-12-02": {
+   "downloads": 5250709,
+   "likes": 5263
   }
  },
  "openai/gpt-oss-safeguard-120b": {
-  "2026-11-17": {
-   "downloads": 18651,
-   "likes": 128
-  },
   "2026-11-18": {
    "downloads": 19245,
    "likes": 128
@@ -27713,13 +27757,13 @@
   "2026-12-01": {
    "downloads": 23517,
    "likes": 130
+  },
+  "2026-12-02": {
+   "downloads": 23569,
+   "likes": 119
   }
  },
  "openai/gpt-oss-safeguard-20b": {
-  "2026-11-17": {
-   "downloads": 29259,
-   "likes": 293
-  },
   "2026-11-18": {
    "downloads": 30682,
    "likes": 293
@@ -27775,13 +27819,13 @@
   "2026-12-01": {
    "downloads": 47155,
    "likes": 297
+  },
+  "2026-12-02": {
+   "downloads": 47696,
+   "likes": 284
   }
  },
  "openai/privacy-filter": {
-  "2026-11-17": {
-   "downloads": 104109,
-   "likes": 1839
-  },
   "2026-11-18": {
    "downloads": 107076,
    "likes": 1839
@@ -27837,13 +27881,13 @@
   "2026-12-01": {
    "downloads": 134963,
    "likes": 1860
+  },
+  "2026-12-02": {
+   "downloads": 146239,
+   "likes": 1836
   }
  },
  "openai/shap-e": {
-  "2026-11-17": {
-   "downloads": 4469,
-   "likes": 298
-  },
   "2026-11-18": {
    "downloads": 4593,
    "likes": 299
@@ -27899,13 +27943,13 @@
   "2026-12-01": {
    "downloads": 5153,
    "likes": 302
+  },
+  "2026-12-02": {
+   "downloads": 5088,
+   "likes": 290
   }
  },
  "openai/whisper-base": {
-  "2026-11-17": {
-   "downloads": 5764248,
-   "likes": 314
-  },
   "2026-11-18": {
    "downloads": 5860750,
    "likes": 320
@@ -27961,13 +28005,13 @@
   "2026-12-01": {
    "downloads": 5454881,
    "likes": 324
+  },
+  "2026-12-02": {
+   "downloads": 5327345,
+   "likes": 304
   }
  },
  "openai/whisper-base.en": {
-  "2026-11-17": {
-   "downloads": 193736,
-   "likes": 62
-  },
   "2026-11-18": {
    "downloads": 186544,
    "likes": 62
@@ -28023,13 +28067,13 @@
   "2026-12-01": {
    "downloads": 156919,
    "likes": 62
+  },
+  "2026-12-02": {
+   "downloads": 148847,
+   "likes": 46
   }
  },
  "openai/whisper-large": {
-  "2026-11-17": {
-   "downloads": 22984,
-   "likes": 569
-  },
   "2026-11-18": {
    "downloads": 23064,
    "likes": 569
@@ -28085,13 +28129,13 @@
   "2026-12-01": {
    "downloads": 15382,
    "likes": 568
+  },
+  "2026-12-02": {
+   "downloads": 15146,
+   "likes": 555
   }
  },
  "openai/whisper-large-v2": {
-  "2026-11-17": {
-   "downloads": 64373,
-   "likes": 1828
-  },
   "2026-11-18": {
    "downloads": 64262,
    "likes": 1828
@@ -28147,13 +28191,13 @@
   "2026-12-01": {
    "downloads": 99655,
    "likes": 1832
+  },
+  "2026-12-02": {
+   "downloads": 99689,
+   "likes": 1816
   }
  },
  "openai/whisper-large-v3": {
-  "2026-11-17": {
-   "downloads": 3315495,
-   "likes": 6825
-  },
   "2026-11-18": {
    "downloads": 3314125,
    "likes": 6828
@@ -28209,13 +28253,13 @@
   "2026-12-01": {
    "downloads": 3020362,
    "likes": 6878
+  },
+  "2026-12-02": {
+   "downloads": 2995475,
+   "likes": 6509
   }
  },
  "openai/whisper-large-v3-turbo": {
-  "2026-11-17": {
-   "downloads": 4806009,
-   "likes": 3558
-  },
   "2026-11-18": {
    "downloads": 4795293,
    "likes": 3560
@@ -28271,13 +28315,13 @@
   "2026-12-01": {
    "downloads": 4206437,
    "likes": 3591
+  },
+  "2026-12-02": {
+   "downloads": 4249085,
+   "likes": 3492
   }
  },
  "openai/whisper-medium": {
-  "2026-11-17": {
-   "downloads": 349101,
-   "likes": 318
-  },
   "2026-11-18": {
    "downloads": 347937,
    "likes": 319
@@ -28333,13 +28377,13 @@
   "2026-12-01": {
    "downloads": 240981,
    "likes": 322
+  },
+  "2026-12-02": {
+   "downloads": 240970,
+   "likes": 310
   }
  },
  "openai/whisper-medium.en": {
-  "2026-11-17": {
-   "downloads": 29754,
-   "likes": 70
-  },
   "2026-11-18": {
    "downloads": 29982,
    "likes": 70
@@ -28395,13 +28439,13 @@
   "2026-12-01": {
    "downloads": 28593,
    "likes": 70
+  },
+  "2026-12-02": {
+   "downloads": 27730,
+   "likes": 61
   }
  },
  "openai/whisper-small": {
-  "2026-11-17": {
-   "downloads": 4450820,
-   "likes": 657
-  },
   "2026-11-18": {
    "downloads": 4429311,
    "likes": 658
@@ -28457,13 +28501,13 @@
   "2026-12-01": {
    "downloads": 4228986,
    "likes": 666
+  },
+  "2026-12-02": {
+   "downloads": 4217679,
+   "likes": 640
   }
  },
  "openai/whisper-small.en": {
-  "2026-11-17": {
-   "downloads": 216774,
-   "likes": 79
-  },
   "2026-11-18": {
    "downloads": 224259,
    "likes": 79
@@ -28519,13 +28563,13 @@
   "2026-12-01": {
    "downloads": 272067,
    "likes": 79
+  },
+  "2026-12-02": {
+   "downloads": 273080,
+   "likes": 61
   }
  },
  "openai/whisper-tiny": {
-  "2026-11-17": {
-   "downloads": 666902,
-   "likes": 474
-  },
   "2026-11-18": {
    "downloads": 674746,
    "likes": 475
@@ -28581,13 +28625,13 @@
   "2026-12-01": {
    "downloads": 1032730,
    "likes": 478
+  },
+  "2026-12-02": {
+   "downloads": 1036859,
+   "likes": 460
   }
  },
  "openai/whisper-tiny.en": {
-  "2026-11-17": {
-   "downloads": 160971,
-   "likes": 133
-  },
   "2026-11-18": {
    "downloads": 160603,
    "likes": 133
@@ -28643,6 +28687,16 @@
   "2026-12-01": {
    "downloads": 176573,
    "likes": 134
+  },
+  "2026-12-02": {
+   "downloads": 176732,
+   "likes": 125
+  }
+ },
+ "oracomputing/Inkling-2-Mini-Ora-GGUF": {
+  "2026-12-02": {
+   "downloads": 9018,
+   "likes": 140
   }
  },
  "orcarouter/Inkling-2-Mini-abliterated-GGUF": {
@@ -28677,13 +28731,13 @@
   "2026-12-01": {
    "downloads": 30850,
    "likes": 507
+  },
+  "2026-12-02": {
+   "downloads": 35050,
+   "likes": 404
   }
  },
  "ornith-ai/Ornith-1.5-35B-A3B-GGUF": {
-  "2026-11-17": {
-   "downloads": 4099153,
-   "likes": 617
-  },
   "2026-11-18": {
    "downloads": 4083220,
    "likes": 620
@@ -28714,10 +28768,6 @@
   }
  },
  "ornith-ai/Ornith-1.5-9B-GGUF": {
-  "2026-11-17": {
-   "downloads": 5706316,
-   "likes": 706
-  },
   "2026-11-18": {
    "downloads": 5679963,
    "likes": 721
@@ -28773,6 +28823,10 @@
   "2026-12-01": {
    "downloads": 5013781,
    "likes": 1367
+  },
+  "2026-12-02": {
+   "downloads": 4900175,
+   "likes": 846
   }
  },
  "perplexity-ai/pplx-decider-v1.3": {
@@ -28785,13 +28839,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 177
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 273
   }
  },
  "prism-ml/Ternary-Bonsai-2-27B-gguf": {
-  "2026-11-17": {
-   "downloads": 1411122,
-   "likes": 3041
-  },
   "2026-11-18": {
    "downloads": 1385380,
    "likes": 3060
@@ -28847,6 +28901,10 @@
   "2026-12-01": {
    "downloads": 1250726,
    "likes": 3156
+  },
+  "2026-12-02": {
+   "downloads": 1247762,
+   "likes": 3002
   }
  },
  "prism-ml/Ternary-Bonsai-2.5-27B-GGUF": {
@@ -28877,13 +28935,13 @@
   "2026-12-01": {
    "downloads": 793413,
    "likes": 1132
+  },
+  "2026-12-02": {
+   "downloads": 881090,
+   "likes": 1070
   }
  },
  "prithivMLmods/Gender-Classifier-Mini": {
-  "2026-11-17": {
-   "downloads": 5677331,
-   "likes": 23
-  },
   "2026-11-18": {
    "downloads": 5403090,
    "likes": 23
@@ -28906,10 +28964,6 @@
   }
  },
  "prompthero/openjourney": {
-  "2026-11-17": {
-   "downloads": 6603,
-   "likes": 3274
-  },
   "2026-11-18": {
    "downloads": 7191,
    "likes": 3274
@@ -28965,13 +29019,13 @@
   "2026-12-01": {
    "downloads": 6371,
    "likes": 3274
+  },
+  "2026-12-02": {
+   "downloads": 6415,
+   "likes": 3191
   }
  },
  "pyannote/segmentation-3.0": {
-  "2026-11-17": {
-   "downloads": 4692645,
-   "likes": 2751
-  },
   "2026-11-18": {
    "downloads": 4630388,
    "likes": 2783
@@ -29027,13 +29081,13 @@
   "2026-12-01": {
    "downloads": 4225373,
    "likes": 2995
+  },
+  "2026-12-02": {
+   "downloads": 4234147,
+   "likes": 2952
   }
  },
  "pyannote/speaker-diarization-3.1": {
-  "2026-11-17": {
-   "downloads": 6375689,
-   "likes": 5279
-  },
   "2026-11-18": {
    "downloads": 6297274,
    "likes": 5331
@@ -29089,13 +29143,13 @@
   "2026-12-01": {
    "downloads": 5709533,
    "likes": 5812
+  },
+  "2026-12-02": {
+   "downloads": 5724333,
+   "likes": 5606
   }
  },
  "pyannote/speaker-diarization-community-1": {
-  "2026-11-17": {
-   "downloads": 4917698,
-   "likes": 4609
-  },
   "2026-11-18": {
    "downloads": 4911741,
    "likes": 4680
@@ -29151,13 +29205,13 @@
   "2026-12-01": {
    "downloads": 4752187,
    "likes": 5478
+  },
+  "2026-12-02": {
+   "downloads": 4767945,
+   "likes": 4997
   }
  },
  "pyannote/wespeaker-voxceleb-resnet34-LM": {
-  "2026-11-17": {
-   "downloads": 5626140,
-   "likes": 229
-  },
   "2026-11-18": {
    "downloads": 5565878,
    "likes": 229
@@ -29213,6 +29267,10 @@
   "2026-12-01": {
    "downloads": 5142106,
    "likes": 243
+  },
+  "2026-12-02": {
+   "downloads": 5146763,
+   "likes": 206
   }
  },
  "sand-ai/MAGI-2-preview": {
@@ -29243,13 +29301,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 557
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 425
   }
  },
  "sensenova/SenseNova-Loop-9B": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 153
-  },
   "2026-11-18": {
    "downloads": 964,
    "likes": 325
@@ -29308,10 +29366,6 @@
   }
  },
  "sentence-transformers/all-MiniLM-L6-v2": {
-  "2026-11-17": {
-   "downloads": 169858605,
-   "likes": 6142
-  },
   "2026-11-18": {
    "downloads": 169032775,
    "likes": 6144
@@ -29367,13 +29421,13 @@
   "2026-12-01": {
    "downloads": 158752466,
    "likes": 6236
+  },
+  "2026-12-02": {
+   "downloads": 157593014,
+   "likes": 5849
   }
  },
  "sentence-transformers/all-mpnet-base-v2": {
-  "2026-11-17": {
-   "downloads": 20008804,
-   "likes": 1407
-  },
   "2026-11-18": {
    "downloads": 19899660,
    "likes": 1409
@@ -29429,13 +29483,13 @@
   "2026-12-01": {
    "downloads": 17893618,
    "likes": 1412
+  },
+  "2026-12-02": {
+   "downloads": 17719348,
+   "likes": 1321
   }
  },
  "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2": {
-  "2026-11-17": {
-   "downloads": 25403420,
-   "likes": 1512
-  },
   "2026-11-18": {
    "downloads": 25224299,
    "likes": 1513
@@ -29491,13 +29545,13 @@
   "2026-12-01": {
    "downloads": 24410830,
    "likes": 1522
+  },
+  "2026-12-02": {
+   "downloads": 24252697,
+   "likes": 1398
   }
  },
  "sentence-transformers/paraphrase-multilingual-mpnet-base-v2": {
-  "2026-11-17": {
-   "downloads": 9324980,
-   "likes": 555
-  },
   "2026-11-18": {
    "downloads": 9376882,
    "likes": 557
@@ -29553,6 +29607,16 @@
   "2026-12-01": {
    "downloads": 9301073,
    "likes": 560
+  },
+  "2026-12-02": {
+   "downloads": 9257965,
+   "likes": 490
+  }
+ },
+ "sesame/csm-1b": {
+  "2026-12-02": {
+   "downloads": 5229,
+   "likes": 2517
   }
  },
  "sliderforthewin/Looped-Qwen3.8-27B": {
@@ -29563,13 +29627,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 151
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 179
   }
  },
  "speridlabs/idol": {
-  "2026-11-17": {
-   "downloads": 36388,
-   "likes": 2450
-  },
   "2026-11-18": {
    "downloads": 37179,
    "likes": 2476
@@ -29600,10 +29664,6 @@
   }
  },
  "stabilityai/SAME-L": {
-  "2026-11-17": {
-   "downloads": 4842,
-   "likes": 30
-  },
   "2026-11-18": {
    "downloads": 5349,
    "likes": 30
@@ -29659,13 +29719,13 @@
   "2026-12-01": {
    "downloads": 6227,
    "likes": 30
+  },
+  "2026-12-02": {
+   "downloads": 6175,
+   "likes": 30
   }
  },
  "stabilityai/SAME-S": {
-  "2026-11-17": {
-   "downloads": 1369,
-   "likes": 18
-  },
   "2026-11-18": {
    "downloads": 1348,
    "likes": 18
@@ -29721,13 +29781,13 @@
   "2026-12-01": {
    "downloads": 1404,
    "likes": 18
+  },
+  "2026-12-02": {
+   "downloads": 1516,
+   "likes": 18
   }
  },
  "stabilityai/sd-turbo-amdnpu": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 3
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 3
@@ -29781,15 +29841,15 @@
    "likes": 3
   },
   "2026-12-01": {
+   "downloads": 0,
+   "likes": 3
+  },
+  "2026-12-02": {
    "downloads": 0,
    "likes": 3
   }
  },
  "stabilityai/sdxl-base-amdnpu": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 2
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 2
@@ -29845,13 +29905,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 2
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 2
   }
  },
  "stabilityai/sdxl-base-amdnpu-medusa": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 3
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 3
@@ -29909,13 +29969,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 3
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 3
   }
  },
  "stabilityai/sdxl-turbo": {
-  "2026-11-17": {
-   "downloads": 586877,
-   "likes": 2673
-  },
   "2026-11-18": {
    "downloads": 585974,
    "likes": 2673
@@ -29971,13 +30031,13 @@
   "2026-12-01": {
    "downloads": 476677,
    "likes": 2676
+  },
+  "2026-12-02": {
+   "downloads": 479874,
+   "likes": 2654
   }
  },
  "stabilityai/sdxl-turbo-amdnpu": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 2
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 2
@@ -30031,6 +30091,10 @@
    "likes": 3
   },
   "2026-12-01": {
+   "downloads": 0,
+   "likes": 3
+  },
+  "2026-12-02": {
    "downloads": 0,
    "likes": 3
   }
@@ -30085,12 +30149,6 @@
    "likes": 0
   }
  },
- "stabilityai/sdxl-turbo-tensorrt": {
-  "2026-11-17": {
-   "downloads": 119,
-   "likes": 42
-  }
- },
  "stabilityai/sdxl-turbo_m1.0_npu": {
   "2026-11-30": {
    "downloads": 0,
@@ -30099,13 +30157,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 0
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 0
   }
  },
  "stabilityai/sp4d": {
-  "2026-11-17": {
-   "downloads": 49,
-   "likes": 15
-  },
   "2026-11-18": {
    "downloads": 45,
    "likes": 15
@@ -30161,13 +30219,13 @@
   "2026-12-01": {
    "downloads": 72,
    "likes": 15
+  },
+  "2026-12-02": {
+   "downloads": 74,
+   "likes": 15
   }
  },
  "stabilityai/stable-audio-3-medium": {
-  "2026-11-17": {
-   "downloads": 133727,
-   "likes": 624
-  },
   "2026-11-18": {
    "downloads": 133964,
    "likes": 632
@@ -30223,13 +30281,13 @@
   "2026-12-01": {
    "downloads": 148792,
    "likes": 713
+  },
+  "2026-12-02": {
+   "downloads": 147637,
+   "likes": 708
   }
  },
  "stabilityai/stable-audio-3-medium-base": {
-  "2026-11-17": {
-   "downloads": 11301,
-   "likes": 27
-  },
   "2026-11-18": {
    "downloads": 11332,
    "likes": 28
@@ -30285,13 +30343,13 @@
   "2026-12-01": {
    "downloads": 12579,
    "likes": 30
+  },
+  "2026-12-02": {
+   "downloads": 12955,
+   "likes": 29
   }
  },
  "stabilityai/stable-audio-3-optimized": {
-  "2026-11-17": {
-   "downloads": 40911,
-   "likes": 64
-  },
   "2026-11-18": {
    "downloads": 41056,
    "likes": 66
@@ -30347,13 +30405,13 @@
   "2026-12-01": {
    "downloads": 43670,
    "likes": 66
+  },
+  "2026-12-02": {
+   "downloads": 44466,
+   "likes": 66
   }
  },
  "stabilityai/stable-audio-3-small-music": {
-  "2026-11-17": {
-   "downloads": 28707,
-   "likes": 243
-  },
   "2026-11-18": {
    "downloads": 28409,
    "likes": 247
@@ -30409,13 +30467,13 @@
   "2026-12-01": {
    "downloads": 29092,
    "likes": 276
+  },
+  "2026-12-02": {
+   "downloads": 29142,
+   "likes": 276
   }
  },
  "stabilityai/stable-audio-3-small-music-base": {
-  "2026-11-17": {
-   "downloads": 7079,
-   "likes": 26
-  },
   "2026-11-18": {
    "downloads": 7069,
    "likes": 26
@@ -30471,13 +30529,13 @@
   "2026-12-01": {
    "downloads": 6716,
    "likes": 26
+  },
+  "2026-12-02": {
+   "downloads": 6751,
+   "likes": 26
   }
  },
  "stabilityai/stable-audio-3-small-sfx": {
-  "2026-11-17": {
-   "downloads": 78479,
-   "likes": 403
-  },
   "2026-11-18": {
    "downloads": 78853,
    "likes": 411
@@ -30533,13 +30591,13 @@
   "2026-12-01": {
    "downloads": 83404,
    "likes": 502
+  },
+  "2026-12-02": {
+   "downloads": 83267,
+   "likes": 501
   }
  },
  "stabilityai/stable-audio-3-small-sfx-base": {
-  "2026-11-17": {
-   "downloads": 3261,
-   "likes": 15
-  },
   "2026-11-18": {
    "downloads": 3320,
    "likes": 15
@@ -30595,13 +30653,13 @@
   "2026-12-01": {
    "downloads": 2799,
    "likes": 15
+  },
+  "2026-12-02": {
+   "downloads": 2812,
+   "likes": 13
   }
  },
  "stabilityai/stable-audio-open-small": {
-  "2026-11-17": {
-   "downloads": 6604,
-   "likes": 352
-  },
   "2026-11-18": {
    "downloads": 7662,
    "likes": 354
@@ -30657,13 +30715,13 @@
   "2026-12-01": {
    "downloads": 10890,
    "likes": 379
+  },
+  "2026-12-02": {
+   "downloads": 11478,
+   "likes": 380
   }
  },
  "stabilityai/stable-diffusion-3-medium": {
-  "2026-11-17": {
-   "downloads": 2195,
-   "likes": 5071
-  },
   "2026-11-18": {
    "downloads": 1867,
    "likes": 5071
@@ -30719,13 +30777,13 @@
   "2026-12-01": {
    "downloads": 1648,
    "likes": 5073
+  },
+  "2026-12-02": {
+   "downloads": 1716,
+   "likes": 5009
   }
  },
  "stabilityai/stable-diffusion-3-medium-amdnpu": {
-  "2026-11-17": {
-   "downloads": 33,
-   "likes": 1
-  },
   "2026-11-18": {
    "downloads": 32,
    "likes": 1
@@ -30781,13 +30839,13 @@
   "2026-12-01": {
    "downloads": 37,
    "likes": 1
+  },
+  "2026-12-02": {
+   "downloads": 59,
+   "likes": 1
   }
  },
  "stabilityai/stable-diffusion-3.5-large": {
-  "2026-11-17": {
-   "downloads": 31139,
-   "likes": 4232
-  },
   "2026-11-18": {
    "downloads": 33183,
    "likes": 4237
@@ -30843,13 +30901,13 @@
   "2026-12-01": {
    "downloads": 35301,
    "likes": 4273
+  },
+  "2026-12-02": {
+   "downloads": 36024,
+   "likes": 3907
   }
  },
  "stabilityai/stable-diffusion-3.5-medium-amdnpu": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 2
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 2
@@ -30905,13 +30963,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 2
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 2
   }
  },
  "stabilityai/stable-diffusion-3.5-medium-amdnpu-medusa": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 1
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 1
@@ -30969,13 +31027,13 @@
   "2026-12-01": {
    "downloads": 0,
    "likes": 1
+  },
+  "2026-12-02": {
+   "downloads": 0,
+   "likes": 1
   }
  },
  "stabilityai/stable-diffusion-xl-1.0-tensorrt": {
-  "2026-11-17": {
-   "downloads": 239,
-   "likes": 155
-  },
   "2026-11-18": {
    "downloads": 226,
    "likes": 155
@@ -31031,13 +31089,13 @@
   "2026-12-01": {
    "downloads": 156,
    "likes": 155
+  },
+  "2026-12-02": {
+   "downloads": 162,
+   "likes": 155
   }
  },
  "stabilityai/stable-diffusion-xl-base-1.0": {
-  "2026-11-17": {
-   "downloads": 4795926,
-   "likes": 8482
-  },
   "2026-11-18": {
    "downloads": 4794303,
    "likes": 8486
@@ -31093,13 +31151,13 @@
   "2026-12-01": {
    "downloads": 4700984,
    "likes": 8531
+  },
+  "2026-12-02": {
+   "downloads": 4686869,
+   "likes": 8417
   }
  },
  "stabilityai/stable-video-diffusion-img2vid-xt": {
-  "2026-11-17": {
-   "downloads": 188505,
-   "likes": 3489
-  },
   "2026-11-18": {
    "downloads": 202254,
    "likes": 3491
@@ -31155,6 +31213,10 @@
   "2026-12-01": {
    "downloads": 305364,
    "likes": 3506
+  },
+  "2026-12-02": {
+   "downloads": 299468,
+   "likes": 3409
   }
  },
  "strata-engine/Inkling-2-Mini-Strata": {
@@ -31193,6 +31255,10 @@
   "2026-12-01": {
    "downloads": 6428,
    "likes": 448
+  },
+  "2026-12-02": {
+   "downloads": 6709,
+   "likes": 333
   }
  },
  "surogate/Surogate3.7-35B-A3B": {
@@ -31425,23 +31491,7 @@
    "likes": 61
   }
  },
- "tencent/Hy-Memory-30B-A3B-FP8": {
-  "2026-11-17": {
-   "downloads": 1369,
-   "likes": 15
-  }
- },
- "tencent/Hy-Memory-30B-A3B-GGUF": {
-  "2026-11-17": {
-   "downloads": 36767,
-   "likes": 27
-  }
- },
  "tencent/Hy-Nomas": {
-  "2026-11-17": {
-   "downloads": 95552,
-   "likes": 156
-  },
   "2026-11-18": {
    "downloads": 98160,
    "likes": 156
@@ -31452,20 +31502,12 @@
   }
  },
  "tencent/Hy-Nomas-Diffusers": {
-  "2026-11-17": {
-   "downloads": 188,
-   "likes": 14
-  },
   "2026-11-18": {
    "downloads": 189,
    "likes": 14
   }
  },
  "tencent/Hy-SimulMT-30B-A3B": {
-  "2026-11-17": {
-   "downloads": 1161,
-   "likes": 47
-  },
   "2026-11-18": {
    "downloads": 1179,
    "likes": 48
@@ -31476,10 +31518,6 @@
   }
  },
  "tencent/Hy-SimulMT-30B-A3B-FP8": {
-  "2026-11-17": {
-   "downloads": 1405,
-   "likes": 461
-  },
   "2026-11-18": {
    "downloads": 1415,
    "likes": 461
@@ -31490,10 +31528,6 @@
   }
  },
  "tencent/Hy-SimulMT-30B-A3B-GGUF": {
-  "2026-11-17": {
-   "downloads": 4667,
-   "likes": 13
-  },
   "2026-11-18": {
    "downloads": 4914,
    "likes": 14
@@ -31504,10 +31538,6 @@
   }
  },
  "tencent/Hy-SimulMT-30B-A3B-Interleave": {
-  "2026-11-17": {
-   "downloads": 713,
-   "likes": 17
-  },
   "2026-11-18": {
    "downloads": 730,
    "likes": 17
@@ -31518,10 +31548,6 @@
   }
  },
  "tencent/Hy-SimulMT-30B-A3B-Interleave-FP8": {
-  "2026-11-17": {
-   "downloads": 293,
-   "likes": 6
-  },
   "2026-11-18": {
    "downloads": 298,
    "likes": 6
@@ -31532,10 +31558,6 @@
   }
  },
  "tencent/Hy-SimulMT-30B-A3B-Interleave-GGUF": {
-  "2026-11-17": {
-   "downloads": 4810,
-   "likes": 13
-  },
   "2026-11-18": {
    "downloads": 5690,
    "likes": 13
@@ -31750,10 +31772,6 @@
   }
  },
  "tencent/KaLM-Embedding-Gemma3-12B-2511": {
-  "2026-11-17": {
-   "downloads": 9951,
-   "likes": 105
-  },
   "2026-11-18": {
    "downloads": 10193,
    "likes": 105
@@ -31794,10 +31812,6 @@
   }
  },
  "tencent/Qwen3-8B-DSpine-b16": {
-  "2026-11-17": {
-   "downloads": 1279,
-   "likes": 34
-  },
   "2026-11-18": {
    "downloads": 1259,
    "likes": 34
@@ -31808,10 +31822,6 @@
   }
  },
  "tencent/Qwen3.8-27B-DSpine-b16": {
-  "2026-11-17": {
-   "downloads": 6361,
-   "likes": 314
-  },
   "2026-11-18": {
    "downloads": 6662,
    "likes": 316
@@ -31819,6 +31829,18 @@
   "2026-11-19": {
    "downloads": 6918,
    "likes": 317
+  }
+ },
+ "tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B": {
+  "2026-12-02": {
+   "downloads": 12,
+   "likes": 3
+  }
+ },
+ "tencent/Tencent-Yuanbao-Reranker-v1.5-2B": {
+  "2026-12-02": {
+   "downloads": 17,
+   "likes": 3
   }
  },
  "tencent/TiMiHOKGameTranslator": {
@@ -31836,10 +31858,6 @@
   }
  },
  "tencent/Unicom-Unified-Multimodal-Modeling-via-Compressed-Continuous-Semantic-Representations": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 8
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 8
@@ -31873,6 +31891,10 @@
   "2026-11-23": {
    "downloads": 0,
    "likes": 2
+  },
+  "2026-12-02": {
+   "downloads": 3206,
+   "likes": 4
   }
  },
  "tencent/WeMM-Ecom-0.8B-GPTQ": {
@@ -32121,6 +32143,10 @@
   "2026-12-01": {
    "downloads": 2414,
    "likes": 25
+  },
+  "2026-12-02": {
+   "downloads": 2608,
+   "likes": 27
   }
  },
  "tencent/WeMM-Video-2B-AWQ": {
@@ -32139,6 +32165,10 @@
   "2026-12-01": {
    "downloads": 303,
    "likes": 6
+  },
+  "2026-12-02": {
+   "downloads": 337,
+   "likes": 3
   }
  },
  "tencent/WeMM-Video-2B-FP8": {
@@ -32157,6 +32187,10 @@
   "2026-12-01": {
    "downloads": 211,
    "likes": 6
+  },
+  "2026-12-02": {
+   "downloads": 244,
+   "likes": 4
   }
  },
  "tencent/WeMM-Video-2B-GGUF": {
@@ -32175,6 +32209,10 @@
   "2026-12-01": {
    "downloads": 18800,
    "likes": 8
+  },
+  "2026-12-02": {
+   "downloads": 21857,
+   "likes": 9
   }
  },
  "tencent/WeMM-Video-2B-NVFP4": {
@@ -32192,6 +32230,10 @@
   },
   "2026-12-01": {
    "downloads": 193,
+   "likes": 4
+  },
+  "2026-12-02": {
+   "downloads": 228,
    "likes": 4
   }
  },
@@ -32261,6 +32303,10 @@
   "2026-12-01": {
    "downloads": 25888,
    "likes": 7
+  },
+  "2026-12-02": {
+   "downloads": 28302,
+   "likes": 7
   }
  },
  "tencent/WeMM-Video-35BA3B-NVFP4": {
@@ -32278,6 +32324,10 @@
   },
   "2026-12-01": {
    "downloads": 1016,
+   "likes": 7
+  },
+  "2026-12-02": {
+   "downloads": 1091,
    "likes": 7
   }
  },
@@ -32297,6 +32347,10 @@
   "2026-12-01": {
    "downloads": 1247,
    "likes": 13
+  },
+  "2026-12-02": {
+   "downloads": 1343,
+   "likes": 9
   }
  },
  "tencent/WeMM-Video-4B-AWQ": {
@@ -32314,6 +32368,10 @@
   },
   "2026-12-01": {
    "downloads": 428,
+   "likes": 1
+  },
+  "2026-12-02": {
+   "downloads": 510,
    "likes": 1
   }
  },
@@ -32333,6 +32391,10 @@
   "2026-12-01": {
    "downloads": 236,
    "likes": 4
+  },
+  "2026-12-02": {
+   "downloads": 263,
+   "likes": 4
   }
  },
  "tencent/WeMM-Video-4B-GGUF": {
@@ -32351,6 +32413,10 @@
   "2026-12-01": {
    "downloads": 13981,
    "likes": 9
+  },
+  "2026-12-02": {
+   "downloads": 15683,
+   "likes": 7
   }
  },
  "tencent/WeMM-Video-4B-NVFP4": {
@@ -32368,6 +32434,10 @@
   },
   "2026-12-01": {
    "downloads": 193,
+   "likes": 3
+  },
+  "2026-12-02": {
+   "downloads": 223,
    "likes": 3
   }
  },
@@ -32387,6 +32457,10 @@
   "2026-12-01": {
    "downloads": 1807,
    "likes": 20
+  },
+  "2026-12-02": {
+   "downloads": 1968,
+   "likes": 17
   }
  },
  "tencent/WeMM-Video-9B-AWQ": {
@@ -32405,6 +32479,10 @@
   "2026-12-01": {
    "downloads": 603,
    "likes": 6
+  },
+  "2026-12-02": {
+   "downloads": 654,
+   "likes": 4
   }
  },
  "tencent/WeMM-Video-9B-FP8": {
@@ -32423,6 +32501,10 @@
   "2026-12-01": {
    "downloads": 586,
    "likes": 7
+  },
+  "2026-12-02": {
+   "downloads": 633,
+   "likes": 5
   }
  },
  "tencent/WeMM-Video-9B-GGUF": {
@@ -32441,6 +32523,10 @@
   "2026-12-01": {
    "downloads": 19056,
    "likes": 9
+  },
+  "2026-12-02": {
+   "downloads": 21259,
+   "likes": 5
   }
  },
  "tencent/WeMM-Video-9B-NVFP4": {
@@ -32458,6 +32544,10 @@
   },
   "2026-12-01": {
    "downloads": 213,
+   "likes": 1
+  },
+  "2026-12-02": {
+   "downloads": 246,
    "likes": 1
   }
  },
@@ -32514,10 +32604,6 @@
   }
  },
  "tencent/WeVisCut": {
-  "2026-11-17": {
-   "downloads": 16597,
-   "likes": 31
-  },
   "2026-11-18": {
    "downloads": 16629,
    "likes": 31
@@ -32538,10 +32624,6 @@
   }
  },
  "tencent/WeVisOne-VL-2B": {
-  "2026-11-17": {
-   "downloads": 17211,
-   "likes": 87
-  },
   "2026-11-18": {
    "downloads": 17471,
    "likes": 88
@@ -32552,10 +32634,6 @@
   }
  },
  "tencent/WeVisOne-VL-4B": {
-  "2026-11-17": {
-   "downloads": 32617,
-   "likes": 127
-  },
   "2026-11-18": {
    "downloads": 34854,
    "likes": 128
@@ -32565,17 +32643,7 @@
    "likes": 128
   }
  },
- "tencent/Youtu-LLM-2B": {
-  "2026-11-17": {
-   "downloads": 3838,
-   "likes": 242
-  }
- },
  "tencent/Youtu-LLM-A7B-Base": {
-  "2026-11-17": {
-   "downloads": 2141,
-   "likes": 42
-  },
   "2026-11-18": {
    "downloads": 2159,
    "likes": 42
@@ -32586,10 +32654,6 @@
   }
  },
  "tencent/Youtu-Parsing-Omni": {
-  "2026-11-17": {
-   "downloads": 2613,
-   "likes": 133
-  },
   "2026-11-18": {
    "downloads": 2598,
    "likes": 133
@@ -32677,6 +32741,10 @@
   "2026-12-01": {
    "downloads": 4780921,
    "likes": 203
+  },
+  "2026-12-02": {
+   "downloads": 4555919,
+   "likes": 194
   }
  },
  "thinkingmachines/Inkling-2-Mini": {
@@ -32727,13 +32795,13 @@
   "2026-12-01": {
    "downloads": 264829,
    "likes": 7133
+  },
+  "2026-12-02": {
+   "downloads": 286752,
+   "likes": 3882
   }
  },
  "thinkingmachines/Inkling-2-Small": {
-  "2026-11-17": {
-   "downloads": 18359,
-   "likes": 438
-  },
   "2026-11-18": {
    "downloads": 30082,
    "likes": 488
@@ -32798,10 +32866,6 @@
   }
  },
  "timm/mobilenetv3_small_100.lamb_in1k": {
-  "2026-11-17": {
-   "downloads": 8407642,
-   "likes": 160
-  },
   "2026-11-18": {
    "downloads": 8149224,
    "likes": 160
@@ -32891,13 +32955,13 @@
   "2026-12-01": {
    "downloads": 4564134,
    "likes": 1885
+  },
+  "2026-12-02": {
+   "downloads": 4862336,
+   "likes": 1700
   }
  },
  "unsloth/Qwen3.8-27B-GGUF": {
-  "2026-11-17": {
-   "downloads": 6827598,
-   "likes": 6132
-  },
   "2026-11-18": {
    "downloads": 6998076,
    "likes": 6182
@@ -32953,13 +33017,13 @@
   "2026-12-01": {
    "downloads": 8584848,
    "likes": 7328
+  },
+  "2026-12-02": {
+   "downloads": 8653791,
+   "likes": 6099
   }
  },
  "unsloth/Qwen3.8-Flash-Next-GGUF": {
-  "2026-11-17": {
-   "downloads": 2789699,
-   "likes": 1840
-  },
   "2026-11-18": {
    "downloads": 2902027,
    "likes": 1865
@@ -32995,6 +33059,10 @@
   "2026-12-01": {
    "downloads": 5570165,
    "likes": 2041
+  },
+  "2026-12-02": {
+   "downloads": 5841918,
+   "likes": 1793
   }
  },
  "unsloth/gemma-4-26B-A4B-it-GGUF": {
@@ -33033,23 +33101,19 @@
   "2026-12-01": {
    "downloads": 5288298,
    "likes": 1355
+  },
+  "2026-12-02": {
+   "downloads": 5280111,
+   "likes": 1339
   }
  },
  "vyrekai/minimax-h3-image-comfyui-workflows": {
-  "2026-11-17": {
-   "downloads": 0,
-   "likes": 68
-  },
   "2026-11-18": {
    "downloads": 0,
    "likes": 77
   }
  },
  "xai-org/grok-1": {
-  "2026-11-17": {
-   "downloads": 2385,
-   "likes": 2483
-  },
   "2026-11-18": {
    "downloads": 2374,
    "likes": 2483
@@ -33105,13 +33169,13 @@
   "2026-12-01": {
    "downloads": 1948,
    "likes": 2487
+  },
+  "2026-12-02": {
+   "downloads": 1938,
+   "likes": 2463
   }
  },
  "xai-org/grok-2": {
-  "2026-11-17": {
-   "downloads": 5911,
-   "likes": 1211
-  },
   "2026-11-18": {
    "downloads": 5405,
    "likes": 1212
@@ -33167,19 +33231,13 @@
   "2026-12-01": {
    "downloads": 2963,
    "likes": 1225
-  }
- },
- "xtools-at/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic": {
-  "2026-11-17": {
-   "downloads": 21167,
-   "likes": 214
+  },
+  "2026-12-02": {
+   "downloads": 2991,
+   "likes": 1206
   }
  },
  "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic": {
-  "2026-11-17": {
-   "downloads": 32356,
-   "likes": 9441
-  },
   "2026-11-18": {
    "downloads": 35450,
    "likes": 9584
@@ -33238,10 +33296,6 @@
   }
  },
  "yuxinlu1/gemma-4-12B-coder-fable5-composer2.5-v1-GGUF": {
-  "2026-11-17": {
-   "downloads": 109464,
-   "likes": 3015
-  },
   "2026-11-18": {
    "downloads": 108208,
    "likes": 3019
@@ -33297,13 +33351,13 @@
   "2026-12-01": {
    "downloads": 99613,
    "likes": 3033
+  },
+  "2026-12-02": {
+   "downloads": 97604,
+   "likes": 3008
   }
  },
  "zai-org/AutoGLM-Phone-9B": {
-  "2026-11-17": {
-   "downloads": 3485,
-   "likes": 447
-  },
   "2026-11-18": {
    "downloads": 2689,
    "likes": 448
@@ -33359,13 +33413,13 @@
   "2026-12-01": {
    "downloads": 2743,
    "likes": 448
+  },
+  "2026-12-02": {
+   "downloads": 2711,
+   "likes": 448
   }
  },
  "zai-org/AutoGLM-Phone-9B-Multilingual": {
-  "2026-11-17": {
-   "downloads": 2512,
-   "likes": 244
-  },
   "2026-11-18": {
    "downloads": 2546,
    "likes": 244
@@ -33421,13 +33475,13 @@
   "2026-12-01": {
    "downloads": 2573,
    "likes": 243
+  },
+  "2026-12-02": {
+   "downloads": 2558,
+   "likes": 244
   }
  },
  "zai-org/GLM-4.1V-9B-Thinking": {
-  "2026-11-17": {
-   "downloads": 40874,
-   "likes": 792
-  },
   "2026-11-18": {
    "downloads": 40206,
    "likes": 792
@@ -33483,13 +33537,13 @@
   "2026-12-01": {
    "downloads": 33046,
    "likes": 795
+  },
+  "2026-12-02": {
+   "downloads": 33050,
+   "likes": 791
   }
  },
  "zai-org/GLM-4.7": {
-  "2026-11-17": {
-   "downloads": 52566,
-   "likes": 2074
-  },
   "2026-11-18": {
    "downloads": 55159,
    "likes": 2074
@@ -33545,13 +33599,13 @@
   "2026-12-01": {
    "downloads": 47084,
    "likes": 2074
+  },
+  "2026-12-02": {
+   "downloads": 45973,
+   "likes": 1951
   }
  },
  "zai-org/GLM-4.7-Flash": {
-  "2026-11-17": {
-   "downloads": 1158857,
-   "likes": 1905
-  },
   "2026-11-18": {
    "downloads": 1200551,
    "likes": 1905
@@ -33607,13 +33661,13 @@
   "2026-12-01": {
    "downloads": 1010663,
    "likes": 1921
+  },
+  "2026-12-02": {
+   "downloads": 1017810,
+   "likes": 1860
   }
  },
  "zai-org/GLM-5": {
-  "2026-11-17": {
-   "downloads": 1171164,
-   "likes": 2142
-  },
   "2026-11-18": {
    "downloads": 1165476,
    "likes": 2142
@@ -33669,13 +33723,13 @@
   "2026-12-01": {
    "downloads": 177129,
    "likes": 2146
+  },
+  "2026-12-02": {
+   "downloads": 175636,
+   "likes": 2009
   }
  },
  "zai-org/GLM-5-FP8": {
-  "2026-11-17": {
-   "downloads": 49527,
-   "likes": 184
-  },
   "2026-11-18": {
    "downloads": 50002,
    "likes": 184
@@ -33731,13 +33785,13 @@
   "2026-12-01": {
    "downloads": 39137,
    "likes": 184
+  },
+  "2026-12-02": {
+   "downloads": 37252,
+   "likes": 180
   }
  },
  "zai-org/GLM-5.1": {
-  "2026-11-17": {
-   "downloads": 746250,
-   "likes": 1851
-  },
   "2026-11-18": {
    "downloads": 742272,
    "likes": 1851
@@ -33793,13 +33847,13 @@
   "2026-12-01": {
    "downloads": 111743,
    "likes": 1853
+  },
+  "2026-12-02": {
+   "downloads": 113354,
+   "likes": 1839
   }
  },
  "zai-org/GLM-5.1-FP8": {
-  "2026-11-17": {
-   "downloads": 21700,
-   "likes": 122
-  },
   "2026-11-18": {
    "downloads": 22279,
    "likes": 122
@@ -33855,13 +33909,13 @@
   "2026-12-01": {
    "downloads": 23768,
    "likes": 122
+  },
+  "2026-12-02": {
+   "downloads": 24478,
+   "likes": 121
   }
  },
  "zai-org/GLM-5.2": {
-  "2026-11-17": {
-   "downloads": 304451,
-   "likes": 5207
-  },
   "2026-11-18": {
    "downloads": 311347,
    "likes": 5209
@@ -33917,13 +33971,13 @@
   "2026-12-01": {
    "downloads": 978765,
    "likes": 5228
+  },
+  "2026-12-02": {
+   "downloads": 948748,
+   "likes": 5107
   }
  },
  "zai-org/GLM-5.2-FP8": {
-  "2026-11-17": {
-   "downloads": 83346,
-   "likes": 269
-  },
   "2026-11-18": {
    "downloads": 78340,
    "likes": 269
@@ -33979,13 +34033,13 @@
   "2026-12-01": {
    "downloads": 47127,
    "likes": 269
+  },
+  "2026-12-02": {
+   "downloads": 46938,
+   "likes": 269
   }
  },
  "zai-org/GLM-5.3": {
-  "2026-11-17": {
-   "downloads": 1720630,
-   "likes": 2472
-  },
   "2026-11-18": {
    "downloads": 1681133,
    "likes": 2490
@@ -34041,13 +34095,13 @@
   "2026-12-01": {
    "downloads": 627013,
    "likes": 2583
+  },
+  "2026-12-02": {
+   "downloads": 633591,
+   "likes": 2493
   }
  },
  "zai-org/GLM-5.3-BF16": {
-  "2026-11-17": {
-   "downloads": 40313,
-   "likes": 64
-  },
   "2026-11-18": {
    "downloads": 40010,
    "likes": 64
@@ -34103,13 +34157,13 @@
   "2026-12-01": {
    "downloads": 24828,
    "likes": 69
+  },
+  "2026-12-02": {
+   "downloads": 21675,
+   "likes": 67
   }
  },
  "zai-org/GLM-5.3-Flash": {
-  "2026-11-17": {
-   "downloads": 6386210,
-   "likes": 3251
-  },
   "2026-11-18": {
    "downloads": 6378401,
    "likes": 3262
@@ -34165,13 +34219,13 @@
   "2026-12-01": {
    "downloads": 5699553,
    "likes": 3385
+  },
+  "2026-12-02": {
+   "downloads": 5642127,
+   "likes": 3217
   }
  },
  "zai-org/GLM-5.3-Flash-BF16": {
-  "2026-11-17": {
-   "downloads": 28728,
-   "likes": 86
-  },
   "2026-11-18": {
    "downloads": 26182,
    "likes": 86
@@ -34227,13 +34281,13 @@
   "2026-12-01": {
    "downloads": 17765,
    "likes": 92
+  },
+  "2026-12-02": {
+   "downloads": 29624,
+   "likes": 91
   }
  },
  "zai-org/GLM-ASR-Nano-2512": {
-  "2026-11-17": {
-   "downloads": 21094,
-   "likes": 389
-  },
   "2026-11-18": {
    "downloads": 22157,
    "likes": 389
@@ -34289,13 +34343,13 @@
   "2026-12-01": {
    "downloads": 22965,
    "likes": 389
+  },
+  "2026-12-02": {
+   "downloads": 22823,
+   "likes": 389
   }
  },
  "zai-org/GLM-Image": {
-  "2026-11-17": {
-   "downloads": 16933,
-   "likes": 1129
-  },
   "2026-11-18": {
    "downloads": 17508,
    "likes": 1129
@@ -34351,13 +34405,13 @@
   "2026-12-01": {
    "downloads": 25154,
    "likes": 1134
+  },
+  "2026-12-02": {
+   "downloads": 25329,
+   "likes": 1097
   }
  },
  "zai-org/GLM-OCR": {
-  "2026-11-17": {
-   "downloads": 1796757,
-   "likes": 2228
-  },
   "2026-11-18": {
    "downloads": 1793613,
    "likes": 2229
@@ -34413,13 +34467,13 @@
   "2026-12-01": {
    "downloads": 2439411,
    "likes": 2259
+  },
+  "2026-12-02": {
+   "downloads": 2476705,
+   "likes": 2221
   }
  },
  "zai-org/GLM-TTS": {
-  "2026-11-17": {
-   "downloads": 679,
-   "likes": 352
-  },
   "2026-11-18": {
    "downloads": 661,
    "likes": 352
@@ -34475,13 +34529,13 @@
   "2026-12-01": {
    "downloads": 536,
    "likes": 353
+  },
+  "2026-12-02": {
+   "downloads": 488,
+   "likes": 353
   }
  },
  "zai-org/SCAIL-2": {
-  "2026-11-17": {
-   "downloads": 16950,
-   "likes": 358
-  },
   "2026-11-18": {
    "downloads": 16996,
    "likes": 358
@@ -34537,13 +34591,13 @@
   "2026-12-01": {
    "downloads": 11487,
    "likes": 364
+  },
+  "2026-12-02": {
+   "downloads": 11509,
+   "likes": 362
   }
  },
  "zai-org/chatglm-6b": {
-  "2026-11-17": {
-   "downloads": 1860,
-   "likes": 2932
-  },
   "2026-11-18": {
    "downloads": 1663,
    "likes": 2932
@@ -34599,6 +34653,10 @@
   "2026-12-01": {
    "downloads": 1726,
    "likes": 2932
+  },
+  "2026-12-02": {
+   "downloads": 1701,
+   "likes": 2881
   }
  }
 }

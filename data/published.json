@@ -266,6 +266,10 @@
    "published_at": "2026-10-08",
    "slug": "LiquidAI__d1-3B"
   },
+  "LumineResearch/Lumine2": {
+   "published_at": "2026-12-02",
+   "slug": "LumineResearch__Lumine2"
+  },
   "MATLOWAI/minimax-h3-fused-turbo-int8-convrot": {
    "published_at": "2026-09-05",
    "slug": "MATLOWAI__minimax-h3-fused-turbo-int8-convrot"
@@ -522,6 +526,14 @@
    "published_at": "2026-09-25",
    "slug": "akhilaaa3__Jev-Omni"
   },
+  "alesha-pro/Looped-Qwen3.8-Flash-Next": {
+   "published_at": "2026-12-02",
+   "slug": "alesha-pro__Looped-Qwen3.8-Flash-Next"
+  },
+  "allenai/DR-Tulu2-4B": {
+   "published_at": "2026-12-02",
+   "slug": "allenai__DR-Tulu2-4B"
+  },
   "allenai/olmicro-2.7b-base": {
    "published_at": "2026-12-01",
    "slug": "allenai__olmicro-2.7b-base"
@@ -714,6 +726,10 @@
    "published_at": "2026-10-14",
    "slug": "fishaudio__drama-3"
   },
+  "google/cellgemma-e4b": {
+   "published_at": "2026-12-02",
+   "slug": "google__cellgemma-e4b"
+  },
   "google/embeddinggemma-2": {
    "published_at": "2026-10-06",
    "slug": "google__embeddinggemma-2"
@@ -725,6 +741,10 @@
   "google/timesfm-3.0-pytorch": {
    "published_at": "2026-09-05",
    "slug": "google__timesfm-3.0-pytorch"
+  },
+  "harness-hub/Inkling-2-Mini-pi-adapted": {
+   "published_at": "2026-12-02",
+   "slug": "harness-hub__Inkling-2-Mini-pi-adapted"
   },
   "harness-hub/Qwen3.8-27B-pi-adapted": {
    "published_at": "2026-11-18",
@@ -765,6 +785,10 @@
   "ibm-granite/granite-docling-v2-2b-mlx": {
    "published_at": "2026-12-01",
    "slug": "ibm-granite__granite-docling-v2-2b-mlx"
+  },
+  "ibm-granite/granite-docling-v2-500m-mlx": {
+   "published_at": "2026-12-02",
+   "slug": "ibm-granite__granite-docling-v2-500m-mlx"
   },
   "ibm-granite/granite-speech-5.0-2b": {
    "published_at": "2026-10-21",
@@ -1197,6 +1221,10 @@
   "sensenova/SenseNova-Loop-9B-Preview": {
    "published_at": "2026-11-02",
    "slug": "sensenova__SenseNova-Loop-9B-Preview"
+  },
+  "sliderforthewin/Looped-Qwen3.8-27B": {
+   "published_at": "2026-12-02",
+   "slug": "sliderforthewin__Looped-Qwen3.8-27B"
   },
   "speridlabs/idol": {
    "published_at": "2026-10-31",
